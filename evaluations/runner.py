@@ -16,7 +16,8 @@ from evaluations.metrics.sql_correctness import (
     check_average_order_value_queries,
     check_completed_payment_revenue,
 )
-import time
+from datetime import datetime, timezone, time
+from pathlib import Path
 
 async def evaluate_case(app, case):
     print(f"\nEvaluating: {case['id']}")
@@ -125,13 +126,6 @@ def parse_database_result(content):
             "success":False,
             "error":"Could not parse database response"
         }
-from datetime import datetime,timezone
-from pathlib import Path 
-
-
-from datetime import datetime, timezone
-from pathlib import Path
-
 
 def save_evaluation_report(results):
     reports_dir = Path(__file__).parent / "reports"
