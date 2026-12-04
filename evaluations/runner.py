@@ -16,7 +16,8 @@ from evaluations.metrics.sql_correctness import (
     check_average_order_value_queries,
     check_completed_payment_revenue,
 )
-from datetime import datetime, timezone, time
+from datetime import datetime, timezone
+import time
 from pathlib import Path
 
 async def evaluate_case(app, case):
