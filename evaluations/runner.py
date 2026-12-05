@@ -8,14 +8,13 @@ from agent.graph import build_graph
 from agent.mcp_connect import mcp_client
 import json
 from evaluations.metrics.result_accuracy import compare_results
-from evaluations.metrics.sql_correctness import check_expected_tables
 from evaluations.metrics.sql_correctness import (
     check_expected_tables,
     check_gross_sales_expression,
-    check_average_order_value_expression,
     check_average_order_value_queries,
     check_completed_payment_revenue,
 )
+
 from datetime import datetime, timezone
 import time
 from pathlib import Path
@@ -130,43 +129,45 @@ def parse_database_result(content):
 
 
 def evaluate_overall_status(result):
-    # Result accuracy must exist and every comparison must pass.
     accuracy = result.get("accuracy", {})
 
     accuracy_passed = (
         bool(accuracy)
         and all(
-            check.get("passed", False)
-            for check in accuracy.values()
+            item.get("passed", False)
+            for item in accuracy.values()
         )
     )
 
-    # SQL table coverage.
-    sql_passed = result.get(
-        "sql_evaluation", {}
-    ).get("passed", False)
+    sql_passed = (
+        result.get("sql_evaluation", {})
+        .get("passed", False)
+    )
 
-    # Semantic evaluation is optional for now.
     semantic = result.get("semantic_evaluation")
 
     semantic_passed = (
-        semantic is None
-        or semantic.get("passed", False)
+        semantic.get("passed")
+        if semantic is not None
+        else None
     )
 
-    # At least one database query must succeed.
     database_passed = any(
-        db_result.get("success", False)
-        for db_result in result.get("database_results", [])
+        item.get("success", False)
+        for item in result.get("database_results", [])
     )
+
+    required_checks = [
+        accuracy_passed,
+        sql_passed,
+        database_passed
+    ]
+
+    if semantic_passed is not None:
+        required_checks.append(semantic_passed)
 
     return {
-        "passed": all([
-            accuracy_passed,
-            sql_passed,
-            semantic_passed,
-            database_passed
-        ]),
+        "passed": all(required_checks),
         "checks": {
             "result_accuracy": accuracy_passed,
             "sql_correctness": sql_passed,
@@ -182,18 +183,25 @@ def save_evaluation_report(results):
 
     timestamp = datetime.now(timezone.utc)
 
+    # Calculate overall status for every evaluation case
+    for result in results:
+        result["overall_status"] = evaluate_overall_status(result)
+
     report = {
         "evaluation_run": {
             "timestamp": timestamp.isoformat(),
             "total_cases": len(results),
+
             "passed": sum(
                 1 for result in results
-                if result["accuracy"]
-                and all(
-                    check["passed"]
-                    for check in result["accuracy"].values()
-                )
+                if result["overall_status"]["passed"]
             ),
+
+            "failed": sum(
+                1 for result in results
+                if not result["overall_status"]["passed"]
+            ),
+
             "total_execution_time_seconds": round(
                 sum(
                     result["execution_time_seconds"]
@@ -202,6 +210,7 @@ def save_evaluation_report(results):
                 3
             )
         },
+
         "results": results
     }
 
@@ -217,6 +226,8 @@ def save_evaluation_report(results):
         json.dump(report, file, indent=4, ensure_ascii=False)
 
     print(f"\nEvaluation report saved: {report_path}")
+    print(f"Overall passed: {report['evaluation_run']['passed']}")
+    print(f"Overall failed: {report['evaluation_run']['failed']}")
 
 async def main():
     dataset = load_golden_dataset()
