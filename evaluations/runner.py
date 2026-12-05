@@ -128,6 +128,54 @@ def parse_database_result(content):
             "error":"Could not parse database response"
         }
 
+
+def evaluate_overall_status(result):
+    # Result accuracy must exist and every comparison must pass.
+    accuracy = result.get("accuracy", {})
+
+    accuracy_passed = (
+        bool(accuracy)
+        and all(
+            check.get("passed", False)
+            for check in accuracy.values()
+        )
+    )
+
+    # SQL table coverage.
+    sql_passed = result.get(
+        "sql_evaluation", {}
+    ).get("passed", False)
+
+    # Semantic evaluation is optional for now.
+    semantic = result.get("semantic_evaluation")
+
+    semantic_passed = (
+        semantic is None
+        or semantic.get("passed", False)
+    )
+
+    # At least one database query must succeed.
+    database_passed = any(
+        db_result.get("success", False)
+        for db_result in result.get("database_results", [])
+    )
+
+    return {
+        "passed": all([
+            accuracy_passed,
+            sql_passed,
+            semantic_passed,
+            database_passed
+        ]),
+        "checks": {
+            "result_accuracy": accuracy_passed,
+            "sql_correctness": sql_passed,
+            "semantic_correctness": semantic_passed,
+            "database_execution": database_passed
+        }
+    }
+
+    
 def save_evaluation_report(results):
     reports_dir = Path(__file__).parent / "reports"
     reports_dir.mkdir(parents=True, exist_ok=True)
