@@ -6,6 +6,7 @@ from pydantic import BaseModel,Field
 from langchain_core.messages import HumanMessage,AIMessage,ToolMessage 
 from agent.mcp_connect import mcp_client 
 from agent.graph import build_graph 
+from typing import Any
 
 logging.basicConfig(level = logging.INFO)
 logger = logging.getLogger(__name__)
@@ -16,6 +17,13 @@ class AnalyticsRequest(BaseModel):
         max_length = 1000,
         description = "Natural-language analytics question",
     )
+
+class AnalyticsResponse(BaseModel):
+    question:str
+    answer:str
+    sql_queries:list[str]
+    database_results: list[dict[str,Any]]
+    retry_count:int
     
 def get_message_text(content):
     if isinstance(content,str):
@@ -62,7 +70,9 @@ async def health_check():
         "service":"AI Data Analyst API"
     }
     
-@app.post("/api/analytics/ask")
+@app.post(
+    "/api/analytics/ask",
+    response_model = AnalyticsResponse,)
 async def ask_analytics(request:AnalyticsRequest):
     try:
         result = await app.state.analyst_graph.ainvoke(
@@ -84,9 +94,10 @@ async def ask_analytics(request:AnalyticsRequest):
             if isinstance(message,AIMessage):
                 for tool_call in message.tool_calls:
                     if tool_call.get("name") == "run_readonly_query":
-                        sql_queries.append(
-                            tool_call.get("args", {}).get("sql")
-                        )
+                        sql = tool_call.get("args",{}).get("sql")
+                        
+                        if sql:
+                            sql_queries.append(sql)
                         
             elif isinstance(message,ToolMessage):
                 if message.name == "run_readonly_query":
