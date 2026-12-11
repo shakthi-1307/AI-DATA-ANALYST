@@ -85,7 +85,7 @@ async def ask_analytics(request:AnalyticsRequest):
                 for tool_call in message.tool_calls:
                     if tool_call.get("name") == "run_readonly_query":
                         sql_queries.append(
-                            tool_call.get("args",{}).get("query")
+                            tool_call.get("args", {}).get("sql")
                         )
                         
             elif isinstance(message,ToolMessage):
