@@ -1,6 +1,8 @@
 
 import { useState } from 'react'
 import './App.css'
+import ReactMarkdown from 'react-markdown'
+import remarkGfm from 'remark-gfm'
 
 interface DatabaseResult {
   success: boolean
@@ -213,7 +215,9 @@ function App() {
                   <strong>AI Analysis</strong>
                 </div>
                 <div className="answer-content">
-                  {response.answer}
+                  <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                    {response.answer}
+                  </ReactMarkdown>
                 </div>
               </div>
 
