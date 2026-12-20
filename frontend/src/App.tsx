@@ -3,6 +3,7 @@ import { useState } from 'react'
 import './App.css'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
+import ChartPanel from './components/ChartPanel'
 
 interface DatabaseResult {
   success: boolean
@@ -227,6 +228,12 @@ function App() {
                 <span>{response.retry_count} retries</span>
               </div>
 
+              <ChartPanel data={databaseRows} />
+
+              <div className="result-card">
+                <div className="card-heading">
+                  <strong>Query results</strong>
+                
               <div className="result-card">
                 <div className="card-heading">
                   <strong>Query results</strong>
