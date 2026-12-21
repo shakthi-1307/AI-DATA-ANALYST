@@ -233,7 +233,6 @@ function App() {
               <div className="result-card">
                 <div className="card-heading">
                   <strong>Query results</strong>
-                
               <div className="result-card">
                 <div className="card-heading">
                   <strong>Query results</strong>
