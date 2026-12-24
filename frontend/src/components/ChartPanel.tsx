@@ -1,6 +1,9 @@
+
 import {
   BarChart,
   Bar,
+  LineChart,
+  Line,
   XAxis,
   YAxis,
   CartesianGrid,
@@ -31,39 +34,60 @@ function ChartPanel({ data }: ChartPanelProps) {
     data.every((row) => isNumeric(row[column])),
   )
 
-  const categoryColumn = columns.find((column) =>
+  const labelColumn = columns.find((column) =>
     column !== numericColumn &&
     data.every((row) =>
       typeof row[column] === 'string' && !isNumeric(row[column]),
     ),
   )
 
-  if (!numericColumn || !categoryColumn) return null
+  if (!numericColumn || !labelColumn) return null
+
+  const isTimeSeries =
+    /date|month|year|week|quarter|period|time/i.test(labelColumn)
 
   const chartData = data.map((row) => ({
-    category: String(row[categoryColumn]),
+    label: String(row[labelColumn]),
     value: Number(row[numericColumn]),
   }))
 
   return (
     <div className="result-card">
       <div className="card-heading">
-        <strong>Data visualization</strong>
+        <strong>
+          {isTimeSeries ? 'Trend analysis' : 'Data visualization'}
+        </strong>
       </div>
 
       <ResponsiveContainer width="100%" height={300}>
-        <BarChart data={chartData}>
-          <CartesianGrid strokeDasharray="3 3" />
-          <XAxis dataKey="category" />
-          <YAxis />
-          <Tooltip />
-          <Bar
-            dataKey="value"
-            name={numericColumn.replaceAll('_', ' ')}
-            fill="#6258df"
-            radius={[6, 6, 0, 0]}
-          />
-        </BarChart>
+        {isTimeSeries ? (
+          <LineChart data={chartData}>
+            <CartesianGrid strokeDasharray="3 3" />
+            <XAxis dataKey="label" />
+            <YAxis />
+            <Tooltip />
+            <Line
+              type="monotone"
+              dataKey="value"
+              name={numericColumn.replaceAll('_', ' ')}
+              stroke="#6258df"
+              strokeWidth={3}
+            />
+          </LineChart>
+        ) : (
+          <BarChart data={chartData}>
+            <CartesianGrid strokeDasharray="3 3" />
+            <XAxis dataKey="label" />
+            <YAxis />
+            <Tooltip />
+            <Bar
+              dataKey="value"
+              name={numericColumn.replaceAll('_', ' ')}
+              fill="#6258df"
+              radius={[6, 6, 0, 0]}
+            />
+          </BarChart>
+        )}
       </ResponsiveContainer>
     </div>
   )
