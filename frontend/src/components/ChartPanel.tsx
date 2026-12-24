@@ -1,5 +1,6 @@
 
 import {
+  ResponsiveContainer,
   BarChart,
   Bar,
   LineChart,
@@ -8,8 +9,7 @@ import {
   YAxis,
   CartesianGrid,
   Tooltip,
-  ResponsiveContainer,
-} from 'recharts'
+} from "recharts";
 
 interface ChartPanelProps {
   data: Record<string, unknown>[]
@@ -51,6 +51,8 @@ function ChartPanel({ data }: ChartPanelProps) {
     value: Number(row[numericColumn]),
   }))
 
+  const isRanking = chartData.length > 5 && !isTimeSeries;
+
   return (
     <div className="result-card">
       <div className="card-heading">
@@ -75,16 +77,30 @@ function ChartPanel({ data }: ChartPanelProps) {
             />
           </LineChart>
         ) : (
-          <BarChart data={chartData}>
+          <BarChart
+            data={chartData}
+            layout={isRanking ? "vertical" : "horizontal"}
+          >
             <CartesianGrid strokeDasharray="3 3" />
-            <XAxis dataKey="label" />
-            <YAxis />
+
+            <XAxis
+              type={isRanking ? "number" : "category"}
+              dataKey={isRanking ? "value" : "label"}
+            />
+
+            <YAxis
+              type={isRanking ? "category" : "number"}
+              dataKey={isRanking ? "label" : "value"}
+              width={isRanking ? 120 : 60}
+            />
+
             <Tooltip />
+
             <Bar
               dataKey="value"
-              name={numericColumn.replaceAll('_', ' ')}
-              fill="#6258df"
-              radius={[6, 6, 0, 0]}
+              name={numericColumn.replace(/_/g, " ")}
+              fill="#6366f1"
+              radius={4}
             />
           </BarChart>
         )}
