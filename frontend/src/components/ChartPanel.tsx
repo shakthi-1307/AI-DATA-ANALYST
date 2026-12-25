@@ -11,6 +11,8 @@ import {
   Tooltip,
 } from "recharts";
 
+import { useState } from "react";
+
 interface ChartPanelProps {
   data: Record<string, unknown>[]
 }
@@ -26,6 +28,11 @@ function isNumeric(value: unknown): boolean {
 }
 
 function ChartPanel({ data }: ChartPanelProps) {
+
+  const [selectedChart, setSelectedChart] = useState<
+  "auto" | "bar" | "line" | "horizontal"
+    >("auto");
+  
   if (data.length < 2) return null
 
   const columns = Object.keys(data[0])
@@ -53,6 +60,27 @@ function ChartPanel({ data }: ChartPanelProps) {
 
   const isRanking = chartData.length > 5 && !isTimeSeries;
 
+  const activeChart =
+  selectedChart === "auto"
+    ? isTimeSeries
+      ? "line"
+      : isRanking
+        ? "horizontal"
+        : "bar"
+      : selectedChart;
+  
+  <div className="chart-controls">
+    {(["auto", "bar", "line", "horizontal"] as const).map((type) => (
+      <button
+        key={type}
+        className={selectedChart === type ? "chart-active" : ""}
+        onClick={() => setSelectedChart(type)}
+      >
+        {type.charAt(0).toUpperCase() + type.slice(1)}
+      </button>
+    ))}
+  </div>
+
   return (
     <div className="result-card">
       <div className="card-heading">
@@ -62,7 +90,7 @@ function ChartPanel({ data }: ChartPanelProps) {
       </div>
 
       <ResponsiveContainer width="100%" height={300}>
-        {isTimeSeries ? (
+        {activeChart === "line" ? (
           <LineChart data={chartData}>
             <CartesianGrid strokeDasharray="3 3" />
             <XAxis dataKey="label" />
@@ -79,7 +107,7 @@ function ChartPanel({ data }: ChartPanelProps) {
         ) : (
           <BarChart
             data={chartData}
-            layout={isRanking ? "vertical" : "horizontal"}
+            layout={activeChart === "horizontal" ? "vertical" : "horizontal"}
           >
             <CartesianGrid strokeDasharray="3 3" />
 
