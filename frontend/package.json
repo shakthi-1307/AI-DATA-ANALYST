@@ -1,7 +1,7 @@
 {
-  "name": "frontend",
+  "name": "ai-data-analyst",
   "private": true,
-  "version": "0.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,8 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "axios": "^1.21.1",
-    "lucide-react": "^1.74.0",
+    "@fontsource-variable/besley": "^6.0.0",
+    "@fontsource-variable/public-sans": "^6.0.1",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "react-markdown": "^10.1.0",
@@ -19,13 +19,11 @@
     "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^22.15.0",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
     "@vitejs/plugin-react": "^5.0.0",
     "oxlint": "^1.0.0",
-    "tailwindcss": "^4.3.5",
     "typescript": "~5.9.3",
     "vite": "^7.0.0"
   }

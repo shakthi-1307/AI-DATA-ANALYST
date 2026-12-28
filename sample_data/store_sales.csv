@@ -1,0 +1,2471 @@
+Order ID,Order Date,City,Category,Product,Channel,Quantity,Unit Price,Discount,Returned
+ORD-00001,2026-01-01,Delhi,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00002,2026-01-01,Hyderabad,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00003,2026-01-01,Mumbai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00004,2026-01-02,Bangalore,Fashion,Running shoes,Store,1,₹2999,0%,Yes
+ORD-00005,2026-01-02,Bangalore,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-00006,2026-01-02,Bangalore,Electronics,Keyboard,App,3,₹1799,0%,No
+ORD-00007,2026-01-03,Delhi,Electronics,Headphones,Store,2,₹2499,10%,No
+ORD-00008,2026-01-03,Bangalore,Home,Mixer,App,2,₹4299,0%,No
+ORD-00009,2026-01-03,Hyderabad,Books,Novel,Website,1,₹399,0%,No
+ORD-00010,2026-01-03,Chennai,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-00011,2026-01-03,Hyderabad,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00012,2026-01-04,Delhi,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-00013,2026-01-04,Chennai,Books,Cookbook,App,1,₹699,0%,No
+ORD-00014,2026-01-04,Mumbai,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-00015,2026-01-05,Delhi,Fashion,Running shoes,App,2,₹2999,10%,No
+ORD-00016,2026-01-05,Chennai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00017,2026-01-05,Mumbai,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-00018,2026-01-05,Mumbai,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-00019,2026-01-06,Chennai,Electronics,Smart watch,Website,1,₹5999,15%,No
+ORD-00020,2026-01-06,Bangalore,Fashion,Running shoes,App,3,₹2999,5%,No
+ORD-00021,2026-01-06,Bangalore,Fashion,Running shoes,Store,1,₹2999,5%,No
+ORD-00022,2026-01-06,Bangalore,Books,Notebook pack,Store,1,₹349,0%,No
+ORD-00023,2026-01-06,Mumbai,Fashion,Running shoes,Website,1,₹2999,10%,No
+ORD-00024,2026-01-06,Hyderabad,Electronics,Keyboard,Store,2,₹1799,10%,No
+ORD-00025,2026-01-06,Bangalore,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-00026,2026-01-07,Mumbai,Home,Table lamp,Store,2,₹1299,0%,No
+ORD-00027,2026-01-07,Chennai,Fashion,Denim jacket,App,2,₹2199,15%,No
+ORD-00028,2026-01-07,Bangalore,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00029,2026-01-07,Bangalore,Books,Novel,App,1,₹399,15%,No
+ORD-00030,2026-01-07,Pune,Books,Novel,Website,3,₹399,5%,No
+ORD-00031,2026-01-07,Chennai,Fashion,Running shoes,Website,2,₹2999,0%,No
+ORD-00032,2026-01-08,Chennai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00033,2026-01-08,Delhi,Home,Mixer,App,1,₹4299,15%,No
+ORD-00034,2026-01-08,Mumbai,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-00035,2026-01-08,Chennai,Home,Mixer,App,1,₹4299,5%,No
+ORD-00036,2026-01-08,Delhi,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-00037,2026-01-08,Chennai,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-00038,2026-01-09,Pune,Books,Notebook pack,Website,2,₹349,0%,No
+ORD-00039,2026-01-09,Bangalore,Home,Cookware set,Store,1,₹3499,15%,No
+ORD-00040,2026-01-09,Delhi,Fashion,Denim jacket,Website,2,₹2199,15%,No
+ORD-00041,2026-01-09,Hyderabad,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-00042,2026-01-10,Bangalore,Books,Cookbook,Store,1,₹699,15%,No
+ORD-00043,2026-01-10,Chennai,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-00044,2026-01-10,Chennai,Fashion,Backpack,Store,2,₹1599,0%,No
+ORD-00045,2026-01-10,Bangalore,Fashion,Denim jacket,App,1,₹2199,10%,No
+ORD-00046,2026-01-10,Mumbai,Home,Table lamp,Website,1,₹1299,10%,No
+ORD-00047,2026-01-10,Hyderabad,Electronics,Smart watch,App,4,₹5999,0%,No
+ORD-00048,2026-01-11,Mumbai,Books,Novel,App,2,₹399,10%,No
+ORD-00049,2026-01-11,Bangalore,Electronics,Smart watch,App,4,₹5999,0%,No
+ORD-00050,2026-01-11,Mumbai,Electronics,Keyboard,Website,1,₹1799,5%,No
+ORD-00051,2026-01-11,Chennai,Home,Table lamp,App,1,₹1299,5%,No
+ORD-00052,2026-01-11,Delhi,Home,Mixer,Website,1,₹4299,0%,No
+ORD-00053,2026-01-12,Delhi,Books,Notebook pack,App,3,₹349,5%,No
+ORD-00054,2026-01-12,Bangalore,Electronics,Smart watch,App,1,₹5999,5%,Yes
+ORD-00055,2026-01-12,Mumbai,Home,Cookware set,App,2,₹3499,10%,No
+ORD-00056,2026-01-12,Pune,Fashion,Denim jacket,App,2,₹2199,5%,No
+ORD-00057,2026-01-13,Hyderabad,Fashion,Denim jacket,Website,3,₹2199,0%,No
+ORD-00058,2026-01-13,Chennai,Home,Mixer,App,1,₹4299,15%,No
+ORD-00059,2026-01-13,Hyderabad,Home,Cookware set,Website,2,₹3499,15%,No
+ORD-00060,2026-01-13,Hyderabad,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-00061,2026-01-13,Hyderabad,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-00062,2026-01-13,Mumbai,Books,Notebook pack,Store,2,₹349,0%,No
+ORD-00063,2026-01-13,Pune,Electronics,Keyboard,App,2,₹1799,15%,No
+ORD-00064,2026-01-14,Chennai,Books,Notebook pack,App,1,₹349,10%,No
+ORD-00065,2026-01-14,Mumbai,Home,Mixer,Website,3,₹4299,10%,No
+ORD-00066,2026-01-14,Mumbai,Fashion,Backpack,App,2,₹1599,0%,No
+ORD-00067,2026-01-14,Bangalore,Fashion,Denim jacket,Store,2,₹2199,0%,No
+ORD-00068,2026-01-14,Pune,Books,Novel,Website,1,₹399,15%,No
+ORD-00069,2026-01-14,Bangalore,Fashion,Running shoes,App,1,₹2999,5%,No
+ORD-00070,2026-01-15,Mumbai,Fashion,Running shoes,Website,1,₹2999,5%,No
+ORD-00071,2026-01-15,Bangalore,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-00072,2026-01-15,Bangalore,Home,Mixer,App,1,₹4299,0%,No
+ORD-00073,2026-01-16,Bangalore,Home,Cookware set,App,1,₹3499,5%,No
+ORD-00074,2026-01-16,Mumbai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00075,2026-01-17,Pune,Books,Cookbook,Store,3,₹699,0%,No
+ORD-00076,2026-01-17,Bangalore,Books,Cookbook,App,3,₹699,5%,No
+ORD-00077,2026-01-17,Pune,Books,Novel,Store,1,₹399,15%,No
+ORD-00078,2026-01-17,Bangalore,Fashion,Backpack,App,2,₹1599,15%,Yes
+ORD-00079,2026-01-17,Mumbai,Home,Cookware set,App,2,₹3499,15%,No
+ORD-00080,2026-01-18,Mumbai,Electronics,Headphones,Website,3,₹2499,10%,No
+ORD-00081,2026-01-18,Mumbai,Electronics,Headphones,App,2,₹2499,10%,No
+ORD-00082,2026-01-18,Bangalore,Fashion,Backpack,App,2,₹1599,0%,No
+ORD-00083,2026-01-18,Mumbai,Electronics,Keyboard,Website,1,₹1799,0%,Yes
+ORD-00084,2026-01-18,Bangalore,Home,Mixer,Store,2,₹4299,0%,No
+ORD-00085,2026-01-19,Bangalore,Fashion,Backpack,App,3,₹1599,0%,No
+ORD-00086,2026-01-19,Bangalore,Fashion,Running shoes,App,2,₹2999,10%,No
+ORD-00087,2026-01-19,Delhi,Books,Novel,Website,1,₹399,5%,No
+ORD-00088,2026-01-19,Pune,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-00089,2026-01-19,Bangalore,Fashion,Running shoes,Website,4,₹2999,15%,No
+ORD-00090,2026-01-20,Bangalore,Electronics,Headphones,Website,2,₹2499,0%,No
+ORD-00091,2026-01-20,Bangalore,Home,Mixer,App,1,₹4299,0%,No
+ORD-00092,2026-01-20,Hyderabad,Books,Notebook pack,App,1,₹349,10%,No
+ORD-00093,2026-01-21,Pune,Home,Cookware set,Store,1,₹3499,5%,No
+ORD-00094,2026-01-21,Pune,Fashion,Running shoes,Website,1,₹2999,5%,No
+ORD-00095,2026-01-21,Delhi,Home,Mixer,Store,1,₹4299,0%,No
+ORD-00096,2026-01-21,Mumbai,Fashion,Denim jacket,Website,1,₹2199,15%,No
+ORD-00097,2026-01-21,Mumbai,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-00098,2026-01-22,Bangalore,Home,Cookware set,Website,3,₹3499,15%,No
+ORD-00099,2026-01-22,Pune,Home,Cookware set,App,2,₹3499,0%,No
+ORD-00100,2026-01-22,Chennai,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00101,2026-01-22,Chennai,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-00102,2026-01-22,Mumbai,Fashion,Denim jacket,App,1,₹2199,10%,No
+ORD-00103,2026-01-22,Bangalore,Electronics,Headphones,App,3,₹2499,0%,No
+ORD-00104,2026-01-22,Bangalore,Home,Mixer,Website,1,₹4299,15%,No
+ORD-00105,2026-01-23,Bangalore,Books,Novel,Store,4,₹399,15%,No
+ORD-00106,2026-01-23,Chennai,Home,Mixer,Store,1,₹4299,0%,No
+ORD-00107,2026-01-23,Mumbai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-00108,2026-01-23,Mumbai,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-00109,2026-01-23,Hyderabad,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-00110,2026-01-23,Bangalore,Books,Cookbook,Website,1,₹699,10%,No
+ORD-00111,2026-01-23,Bangalore,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-00112,2026-01-23,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00113,2026-01-23,Bangalore,Electronics,Keyboard,App,4,₹1799,10%,No
+ORD-00114,2026-01-23,Mumbai,Electronics,Smart watch,App,2,₹5999,10%,No
+ORD-00115,2026-01-24,Bangalore,Home,Cookware set,App,1,₹3499,5%,No
+ORD-00116,2026-01-24,Mumbai,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-00117,2026-01-24,Chennai,Fashion,Denim jacket,App,2,₹2199,10%,No
+ORD-00118,2026-01-24,Bangalore,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00119,2026-01-24,Bangalore,Electronics,Smart watch,Website,2,₹5999,15%,Yes
+ORD-00120,2026-01-24,Delhi,Electronics,Smart watch,Website,2,₹5999,15%,No
+ORD-00121,2026-01-24,Bangalore,Fashion,Running shoes,Website,1,₹2999,0%,Yes
+ORD-00122,2026-01-24,Bangalore,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-00123,2026-01-25,Bangalore,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-00124,2026-01-25,Mumbai,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-00125,2026-01-25,Mumbai,Fashion,Backpack,App,4,₹1599,10%,Yes
+ORD-00126,2026-01-25,Bangalore,Books,Novel,Store,2,₹399,10%,No
+ORD-00127,2026-01-25,Mumbai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-00128,2026-01-25,Chennai,Fashion,Running shoes,Website,2,₹2999,5%,No
+ORD-00129,2026-01-25,Delhi,Fashion,Denim jacket,Website,1,₹2199,15%,No
+ORD-00130,2026-01-25,Chennai,Home,Mixer,Store,3,₹4299,10%,No
+ORD-00131,2026-01-25,Bangalore,Books,Notebook pack,Store,2,₹349,10%,No
+ORD-00132,2026-01-26,Pune,Books,Notebook pack,Website,2,₹349,15%,No
+ORD-00133,2026-01-26,Pune,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-00134,2026-01-27,Chennai,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00135,2026-01-27,Delhi,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-00136,2026-01-27,Mumbai,Electronics,Headphones,App,3,₹2499,0%,No
+ORD-00137,2026-01-27,Hyderabad,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-00138,2026-01-27,Mumbai,Fashion,Denim jacket,App,3,₹2199,5%,No
+ORD-00139,2026-01-28,Bangalore,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00140,2026-01-28,Mumbai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-00141,2026-01-28,Mumbai,Books,Novel,Website,2,₹399,0%,No
+ORD-00142,2026-01-28,Mumbai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00143,2026-01-28,Mumbai,Electronics,Smart watch,App,2,₹5999,5%,No
+ORD-00144,2026-01-28,Delhi,Electronics,Keyboard,Website,1,₹1799,5%,No
+ORD-00145,2026-01-28,Hyderabad,Books,Novel,App,1,₹399,5%,No
+ORD-00146,2026-01-29,Delhi,Home,Table lamp,Website,1,₹1299,5%,No
+ORD-00147,2026-01-29,Pune,Books,Novel,Website,1,₹399,0%,Yes
+ORD-00148,2026-01-29,Delhi,Fashion,Denim jacket,Store,3,₹2199,0%,No
+ORD-00149,2026-01-30,Bangalore,Books,Novel,Website,4,₹399,0%,Yes
+ORD-00150,2026-01-30,Bangalore,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00151,2026-01-30,Hyderabad,Fashion,Denim jacket,App,1,₹2199,5%,No
+ORD-00152,2026-01-30,Pune,Electronics,Headphones,Store,1,₹2499,15%,No
+ORD-00153,2026-01-30,Bangalore,Home,Table lamp,App,4,₹1299,5%,No
+ORD-00154,2026-01-30,Bangalore,Home,Table lamp,Website,3,₹1299,5%,No
+ORD-00155,2026-01-31,Mumbai,Books,Novel,Website,2,₹399,15%,No
+ORD-00156,2026-01-31,Hyderabad,Home,Cookware set,App,3,₹3499,10%,No
+ORD-00157,2026-01-31,Delhi,Home,Table lamp,App,2,₹1299,0%,No
+ORD-00158,2026-01-31,Mumbai,Electronics,Smart watch,Store,2,₹5999,0%,No
+ORD-00159,2026-01-31,Chennai,Books,Cookbook,Store,3,₹699,5%,No
+ORD-00160,2026-01-31,Mumbai,Fashion,Backpack,App,4,₹1599,5%,No
+ORD-00161,2026-02-01,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00162,2026-02-01,Delhi,Home,Table lamp,App,4,₹1299,5%,No
+ORD-00163,2026-02-02,Bangalore,Fashion,Denim jacket,App,2,₹2199,0%,No
+ORD-00164,2026-02-02,Bangalore,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-00165,2026-02-02,Hyderabad,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-00166,2026-02-02,Pune,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-00167,2026-02-02,Hyderabad,Home,Cookware set,Website,3,₹3499,0%,No
+ORD-00168,2026-02-02,Bangalore,Fashion,Running shoes,App,2,₹2999,10%,No
+ORD-00169,2026-02-03,Chennai,Home,Mixer,App,1,₹4299,10%,No
+ORD-00170,2026-02-03,Bangalore,Fashion,Denim jacket,Website,3,₹2199,5%,Yes
+ORD-00171,2026-02-03,Bangalore,Home,Mixer,Website,4,₹4299,15%,No
+ORD-00172,2026-02-03,Mumbai,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-00173,2026-02-04,Chennai,Electronics,Smart watch,App,1,₹5999,0%,Yes
+ORD-00174,2026-02-04,Mumbai,Home,Cookware set,Website,1,₹3499,10%,No
+ORD-00175,2026-02-04,Bangalore,Books,Notebook pack,Store,1,₹349,0%,No
+ORD-00176,2026-02-04,Bangalore,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00177,2026-02-05,Mumbai,Fashion,Backpack,App,2,₹1599,15%,No
+ORD-00178,2026-02-05,Bangalore,Electronics,Headphones,App,2,₹2499,10%,No
+ORD-00179,2026-02-05,Bangalore,Home,Mixer,Store,1,₹4299,0%,No
+ORD-00180,2026-02-05,Bangalore,Fashion,Backpack,Store,2,₹1599,0%,No
+ORD-00181,2026-02-05,Delhi,Electronics,Keyboard,App,2,₹1799,15%,No
+ORD-00182,2026-02-05,Mumbai,Home,Mixer,App,2,₹4299,5%,No
+ORD-00183,2026-02-05,Chennai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00184,2026-02-05,Mumbai,Fashion,Denim jacket,Store,2,₹2199,0%,No
+ORD-00185,2026-02-05,Chennai,Home,Mixer,App,1,₹4299,0%,No
+ORD-00186,2026-02-05,Bangalore,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-00187,2026-02-06,Bangalore,Electronics,Smart watch,Store,2,₹5999,0%,No
+ORD-00188,2026-02-06,Mumbai,Books,Novel,Website,2,₹399,10%,No
+ORD-00189,2026-02-06,Delhi,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-00190,2026-02-06,Chennai,Fashion,Backpack,App,1,₹1599,5%,No
+ORD-00191,2026-02-07,Delhi,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-00192,2026-02-07,Hyderabad,Home,Table lamp,Store,1,₹1299,15%,No
+ORD-00193,2026-02-07,Pune,Books,Cookbook,Website,4,₹699,0%,No
+ORD-00194,2026-02-07,Bangalore,Home,Mixer,App,1,₹4299,10%,No
+ORD-00195,2026-02-08,Delhi,Books,Notebook pack,App,4,₹349,10%,No
+ORD-00196,2026-02-08,Pune,Books,Cookbook,Store,1,₹699,0%,No
+ORD-00197,2026-02-08,Bangalore,Fashion,Backpack,Store,2,₹1599,5%,No
+ORD-00198,2026-02-08,Delhi,Electronics,Headphones,Website,2,₹2499,10%,Yes
+ORD-00199,2026-02-08,Mumbai,Electronics,Smart watch,Store,1,₹5999,15%,No
+ORD-00200,2026-02-08,Bangalore,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00201,2026-02-09,Chennai,Home,Cookware set,App,1,₹3499,0%,No
+ORD-00202,2026-02-09,Delhi,Books,Cookbook,App,2,₹699,0%,No
+ORD-00203,2026-02-09,Mumbai,Books,Novel,App,2,₹399,5%,No
+ORD-00204,2026-02-10,Bangalore,Books,Novel,Website,1,₹399,0%,No
+ORD-00205,2026-02-10,Mumbai,Electronics,Keyboard,Website,3,₹1799,0%,No
+ORD-00206,2026-02-10,Mumbai,Home,Mixer,App,1,₹4299,10%,No
+ORD-00207,2026-02-10,Delhi,Home,Table lamp,Website,2,₹1299,15%,No
+ORD-00208,2026-02-10,Bangalore,Books,Cookbook,App,2,₹699,0%,No
+ORD-00209,2026-02-11,Mumbai,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00210,2026-02-11,Hyderabad,Home,Mixer,App,2,₹4299,0%,No
+ORD-00211,2026-02-11,Hyderabad,Fashion,Denim jacket,Website,1,₹2199,15%,No
+ORD-00212,2026-02-11,Bangalore,Home,Mixer,Website,1,₹4299,0%,Yes
+ORD-00213,2026-02-11,Bangalore,Books,Notebook pack,Website,4,₹349,10%,No
+ORD-00214,2026-02-11,Hyderabad,Home,Cookware set,App,1,₹3499,0%,Yes
+ORD-00215,2026-02-11,Chennai,Books,Notebook pack,Store,2,₹349,0%,No
+ORD-00216,2026-02-12,Delhi,Fashion,Running shoes,App,1,₹2999,5%,Yes
+ORD-00217,2026-02-12,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00218,2026-02-12,Pune,Fashion,Denim jacket,Store,2,₹2199,0%,No
+ORD-00219,2026-02-12,Bangalore,Electronics,Keyboard,App,1,₹1799,5%,No
+ORD-00220,2026-02-13,Mumbai,Home,Table lamp,Store,2,₹1299,0%,No
+ORD-00221,2026-02-13,Bangalore,Home,Table lamp,Website,1,₹1299,10%,No
+ORD-00222,2026-02-13,Mumbai,Books,Cookbook,Store,2,₹699,0%,No
+ORD-00223,2026-02-13,Chennai,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-00224,2026-02-13,Hyderabad,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-00225,2026-02-13,Mumbai,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00226,2026-02-13,Bangalore,Electronics,Keyboard,Store,1,₹1799,10%,No
+ORD-00227,2026-02-13,Bangalore,Home,Mixer,Store,1,₹4299,0%,No
+ORD-00228,2026-02-14,Bangalore,Fashion,Backpack,App,2,₹1599,5%,No
+ORD-00229,2026-02-14,Hyderabad,Books,Cookbook,Website,2,₹699,5%,No
+ORD-00230,2026-02-14,Bangalore,Electronics,Headphones,Store,1,₹2499,10%,No
+ORD-00231,2026-02-15,Bangalore,Electronics,Keyboard,App,1,₹1799,10%,No
+ORD-00232,2026-02-15,Hyderabad,Electronics,Keyboard,Website,3,₹1799,0%,No
+ORD-00233,2026-02-15,Chennai,Books,Notebook pack,Website,1,₹349,5%,No
+ORD-00234,2026-02-15,Mumbai,Home,Table lamp,Website,1,₹1299,10%,No
+ORD-00235,2026-02-15,Hyderabad,Fashion,Denim jacket,Website,3,₹2199,5%,No
+ORD-00236,2026-02-15,Bangalore,Electronics,Smart watch,Website,2,₹5999,15%,No
+ORD-00237,2026-02-16,Mumbai,Home,Mixer,App,1,₹4299,0%,No
+ORD-00238,2026-02-16,Mumbai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-00239,2026-02-16,Hyderabad,Fashion,Backpack,App,1,₹1599,15%,No
+ORD-00240,2026-02-16,Mumbai,Books,Notebook pack,Store,2,₹349,0%,No
+ORD-00241,2026-02-16,Mumbai,Books,Notebook pack,App,1,₹349,15%,No
+ORD-00242,2026-02-16,Chennai,Electronics,Headphones,Website,3,₹2499,0%,No
+ORD-00243,2026-02-16,Chennai,Electronics,Keyboard,Store,2,₹1799,0%,No
+ORD-00244,2026-02-17,Mumbai,Home,Table lamp,Website,3,₹1299,15%,No
+ORD-00245,2026-02-17,Bangalore,Books,Novel,Website,1,₹399,0%,No
+ORD-00246,2026-02-17,Hyderabad,Electronics,Keyboard,Store,3,₹1799,0%,No
+ORD-00247,2026-02-17,Bangalore,Books,Cookbook,Website,1,₹699,10%,No
+ORD-00248,2026-02-17,Bangalore,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-00249,2026-02-17,Bangalore,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-00250,2026-02-17,Pune,Fashion,Denim jacket,Website,3,₹2199,0%,No
+ORD-00251,2026-02-18,Bangalore,Home,Cookware set,App,1,₹3499,0%,No
+ORD-00252,2026-02-18,Bangalore,Home,Mixer,Website,4,₹4299,5%,No
+ORD-00253,2026-02-18,Pune,Home,Mixer,Store,1,₹4299,15%,Yes
+ORD-00254,2026-02-18,Pune,Home,Table lamp,App,3,₹1299,0%,No
+ORD-00255,2026-02-18,Pune,Electronics,Smart watch,App,4,₹5999,10%,No
+ORD-00256,2026-02-18,Chennai,Books,Cookbook,App,1,₹699,10%,Yes
+ORD-00257,2026-02-19,Chennai,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-00258,2026-02-19,Mumbai,Home,Mixer,Store,1,₹4299,5%,No
+ORD-00259,2026-02-19,Chennai,Books,Novel,Website,1,₹399,0%,No
+ORD-00260,2026-02-20,Chennai,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00261,2026-02-20,Mumbai,Fashion,Backpack,Store,4,₹1599,5%,No
+ORD-00262,2026-02-20,Hyderabad,Fashion,Running shoes,Store,1,₹2999,5%,No
+ORD-00263,2026-02-20,Delhi,Electronics,Headphones,Website,3,₹2499,0%,Yes
+ORD-00264,2026-02-21,Mumbai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00265,2026-02-21,Chennai,Fashion,Backpack,Website,2,₹1599,10%,No
+ORD-00266,2026-02-21,Mumbai,Books,Novel,App,1,₹399,0%,No
+ORD-00267,2026-02-21,Pune,Fashion,Denim jacket,App,3,₹2199,0%,No
+ORD-00268,2026-02-21,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00269,2026-02-22,Mumbai,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-00270,2026-02-22,Bangalore,Books,Novel,Store,1,₹399,10%,No
+ORD-00271,2026-02-22,Delhi,Home,Cookware set,App,2,₹3499,10%,No
+ORD-00272,2026-02-22,Bangalore,Electronics,Smart watch,Store,2,₹5999,0%,Yes
+ORD-00273,2026-02-23,Delhi,Books,Cookbook,App,1,₹699,5%,No
+ORD-00274,2026-02-23,Delhi,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-00275,2026-02-23,Chennai,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-00276,2026-02-23,Mumbai,Fashion,Running shoes,App,1,₹2999,10%,No
+ORD-00277,2026-02-23,Bangalore,Home,Mixer,Website,4,₹4299,0%,No
+ORD-00278,2026-02-23,Delhi,Electronics,Keyboard,Store,2,₹1799,10%,No
+ORD-00279,2026-02-23,Mumbai,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-00280,2026-02-23,Bangalore,Home,Cookware set,App,4,₹3499,0%,No
+ORD-00281,2026-02-23,Chennai,Electronics,Smart watch,Store,1,₹5999,10%,No
+ORD-00282,2026-02-23,Mumbai,Fashion,Denim jacket,Store,3,₹2199,10%,No
+ORD-00283,2026-02-24,Hyderabad,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-00284,2026-02-24,Chennai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-00285,2026-02-24,Hyderabad,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-00286,2026-02-24,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00287,2026-02-24,Hyderabad,Books,Cookbook,Website,2,₹699,10%,No
+ORD-00288,2026-02-24,Hyderabad,Electronics,Keyboard,App,2,₹1799,10%,No
+ORD-00289,2026-02-24,Delhi,Home,Mixer,Store,2,₹4299,10%,No
+ORD-00290,2026-02-24,Delhi,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-00291,2026-02-25,Delhi,Fashion,Denim jacket,Website,1,₹2199,10%,Yes
+ORD-00292,2026-02-25,Chennai,Electronics,Headphones,Website,2,₹2499,10%,No
+ORD-00293,2026-02-25,Mumbai,Books,Cookbook,Website,2,₹699,15%,No
+ORD-00294,2026-02-25,Hyderabad,Fashion,Denim jacket,App,1,₹2199,10%,No
+ORD-00295,2026-02-25,Mumbai,Electronics,Headphones,Store,1,₹2499,15%,No
+ORD-00296,2026-02-26,Delhi,Fashion,Backpack,App,1,₹1599,10%,No
+ORD-00297,2026-02-26,Chennai,Home,Cookware set,Store,3,₹3499,0%,No
+ORD-00298,2026-02-26,Chennai,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-00299,2026-02-26,Chennai,Electronics,Headphones,App,2,₹2499,15%,No
+ORD-00300,2026-02-26,Delhi,Fashion,Denim jacket,App,1,₹2199,10%,No
+ORD-00301,2026-02-26,Chennai,Home,Table lamp,Website,1,₹1299,5%,No
+ORD-00302,2026-02-27,Chennai,Home,Cookware set,Store,2,₹3499,10%,No
+ORD-00303,2026-02-27,Bangalore,Fashion,Denim jacket,App,3,₹2199,0%,No
+ORD-00304,2026-02-27,Delhi,Home,Mixer,App,2,₹4299,0%,No
+ORD-00305,2026-02-27,Delhi,Home,Table lamp,Website,1,₹1299,10%,No
+ORD-00306,2026-02-27,Delhi,Fashion,Backpack,Store,1,₹1599,0%,Yes
+ORD-00307,2026-02-28,Chennai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00308,2026-02-28,Delhi,Home,Mixer,Store,1,₹4299,5%,No
+ORD-00309,2026-02-28,Chennai,Fashion,Denim jacket,App,1,₹2199,0%,Yes
+ORD-00310,2026-02-28,Bangalore,Electronics,Smart watch,Store,1,₹5999,10%,No
+ORD-00311,2026-03-01,Mumbai,Home,Mixer,App,1,₹4299,10%,No
+ORD-00312,2026-03-01,Chennai,Fashion,Backpack,App,1,₹1599,0%,Yes
+ORD-00313,2026-03-01,Mumbai,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00314,2026-03-01,Delhi,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00315,2026-03-01,Mumbai,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-00316,2026-03-02,Chennai,Home,Table lamp,Website,3,₹1299,15%,No
+ORD-00317,2026-03-02,Delhi,Electronics,Smart watch,Store,3,₹5999,10%,No
+ORD-00318,2026-03-02,Bangalore,Electronics,Keyboard,Store,2,₹1799,0%,No
+ORD-00319,2026-03-02,Bangalore,Home,Mixer,Website,1,₹4299,5%,No
+ORD-00320,2026-03-02,Mumbai,Electronics,Smart watch,App,1,₹5999,10%,No
+ORD-00321,2026-03-02,Hyderabad,Electronics,Headphones,App,2,₹2499,10%,No
+ORD-00322,2026-03-03,Chennai,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00323,2026-03-03,Bangalore,Home,Cookware set,App,2,₹3499,0%,No
+ORD-00324,2026-03-03,Delhi,Electronics,Smart watch,Store,1,₹5999,5%,No
+ORD-00325,2026-03-03,Chennai,Home,Cookware set,App,1,₹3499,0%,No
+ORD-00326,2026-03-03,Chennai,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-00327,2026-03-03,Chennai,Home,Mixer,App,1,₹4299,0%,No
+ORD-00328,2026-03-04,Delhi,Fashion,Denim jacket,App,2,₹2199,0%,No
+ORD-00329,2026-03-04,Pune,Electronics,Smart watch,Store,1,₹5999,5%,No
+ORD-00330,2026-03-04,Chennai,Books,Cookbook,App,2,₹699,0%,No
+ORD-00331,2026-03-04,Pune,Books,Novel,App,1,₹399,0%,No
+ORD-00332,2026-03-05,Delhi,Electronics,Keyboard,Website,2,₹1799,5%,No
+ORD-00333,2026-03-05,Chennai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00334,2026-03-05,Delhi,Books,Notebook pack,App,2,₹349,15%,No
+ORD-00335,2026-03-05,Hyderabad,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00336,2026-03-05,Mumbai,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00337,2026-03-05,Mumbai,Electronics,Headphones,Store,1,₹2499,15%,No
+ORD-00338,2026-03-05,Bangalore,Fashion,Backpack,Website,2,₹1599,0%,No
+ORD-00339,2026-03-05,Delhi,Fashion,Backpack,Website,2,₹1599,10%,Yes
+ORD-00340,2026-03-06,Pune,Electronics,Keyboard,App,2,₹1799,10%,No
+ORD-00341,2026-03-06,Mumbai,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-00342,2026-03-06,Bangalore,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-00343,2026-03-06,Hyderabad,Books,Cookbook,App,1,₹699,15%,No
+ORD-00344,2026-03-07,Bangalore,Books,Novel,App,1,₹399,0%,No
+ORD-00345,2026-03-07,Chennai,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-00346,2026-03-07,Hyderabad,Home,Mixer,Website,1,₹4299,10%,No
+ORD-00347,2026-03-07,Chennai,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-00348,2026-03-08,Mumbai,Home,Table lamp,Store,3,₹1299,10%,No
+ORD-00349,2026-03-08,Bangalore,Books,Cookbook,App,2,₹699,0%,No
+ORD-00350,2026-03-08,Hyderabad,Home,Mixer,App,4,₹4299,5%,No
+ORD-00351,2026-03-08,Pune,Electronics,Keyboard,App,1,₹1799,15%,No
+ORD-00352,2026-03-08,Hyderabad,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-00353,2026-03-08,Bangalore,Home,Mixer,Store,2,₹4299,0%,No
+ORD-00354,2026-03-09,Hyderabad,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-00355,2026-03-09,Mumbai,Fashion,Running shoes,Website,3,₹2999,5%,Yes
+ORD-00356,2026-03-09,Delhi,Electronics,Keyboard,App,4,₹1799,15%,No
+ORD-00357,2026-03-09,Chennai,Books,Cookbook,Store,1,₹699,0%,No
+ORD-00358,2026-03-10,Chennai,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-00359,2026-03-10,Bangalore,Electronics,Keyboard,App,2,₹1799,15%,No
+ORD-00360,2026-03-10,Bangalore,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-00361,2026-03-10,Bangalore,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00362,2026-03-10,Bangalore,Electronics,Keyboard,App,4,₹1799,0%,Yes
+ORD-00363,2026-03-10,Bangalore,Books,Cookbook,App,1,₹699,0%,No
+ORD-00364,2026-03-11,Bangalore,Books,Cookbook,App,1,₹699,0%,No
+ORD-00365,2026-03-11,Mumbai,Books,Cookbook,App,1,₹699,5%,No
+ORD-00366,2026-03-11,Mumbai,Electronics,Smart watch,Website,3,₹5999,0%,No
+ORD-00367,2026-03-12,Bangalore,Home,Mixer,Website,1,₹4299,10%,No
+ORD-00368,2026-03-12,Delhi,Fashion,Running shoes,Website,1,₹2999,5%,Yes
+ORD-00369,2026-03-13,Mumbai,Books,Notebook pack,App,1,₹349,0%,No
+ORD-00370,2026-03-13,Chennai,Home,Mixer,Website,1,₹4299,5%,No
+ORD-00371,2026-03-13,Bangalore,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-00372,2026-03-13,Hyderabad,Electronics,Headphones,Store,2,₹2499,10%,No
+ORD-00373,2026-03-13,Mumbai,Books,Cookbook,Store,1,₹699,10%,No
+ORD-00374,2026-03-13,Mumbai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-00375,2026-03-13,Mumbai,Home,Mixer,Website,3,₹4299,0%,No
+ORD-00376,2026-03-13,Hyderabad,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00377,2026-03-14,Bangalore,Fashion,Denim jacket,Store,1,₹2199,10%,Yes
+ORD-00378,2026-03-14,Bangalore,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00379,2026-03-14,Delhi,Home,Mixer,App,1,₹4299,10%,No
+ORD-00380,2026-03-14,Mumbai,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-00381,2026-03-14,Hyderabad,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00382,2026-03-14,Pune,Electronics,Smart watch,Store,1,₹5999,5%,No
+ORD-00383,2026-03-14,Delhi,Electronics,Headphones,Website,2,₹2499,15%,No
+ORD-00384,2026-03-14,Pune,Electronics,Headphones,Store,2,₹2499,5%,No
+ORD-00385,2026-03-15,Chennai,Books,Cookbook,Website,1,₹699,5%,No
+ORD-00386,2026-03-15,Delhi,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00387,2026-03-15,Mumbai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-00388,2026-03-15,Mumbai,Fashion,Backpack,Website,2,₹1599,5%,No
+ORD-00389,2026-03-15,Chennai,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-00390,2026-03-15,Mumbai,Fashion,Backpack,App,1,₹1599,15%,No
+ORD-00391,2026-03-15,Mumbai,Electronics,Keyboard,App,2,₹1799,15%,No
+ORD-00392,2026-03-16,Chennai,Home,Cookware set,Website,1,₹3499,15%,No
+ORD-00393,2026-03-16,Delhi,Fashion,Running shoes,App,1,₹2999,0%,Yes
+ORD-00394,2026-03-16,Bangalore,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00395,2026-03-16,Chennai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-00396,2026-03-16,Mumbai,Electronics,Headphones,App,3,₹2499,0%,Yes
+ORD-00397,2026-03-17,Pune,Home,Table lamp,Website,4,₹1299,0%,No
+ORD-00398,2026-03-17,Pune,Home,Mixer,App,1,₹4299,0%,No
+ORD-00399,2026-03-17,Hyderabad,Home,Mixer,Store,1,₹4299,15%,No
+ORD-00400,2026-03-17,Mumbai,Fashion,Backpack,Website,2,₹1599,15%,No
+ORD-00401,2026-03-18,Hyderabad,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00402,2026-03-18,Delhi,Fashion,Denim jacket,Store,1,₹2199,10%,No
+ORD-00403,2026-03-19,Bangalore,Fashion,Running shoes,Website,2,₹2999,0%,No
+ORD-00404,2026-03-19,Mumbai,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-00405,2026-03-19,Bangalore,Books,Cookbook,Website,1,₹699,0%,No
+ORD-00406,2026-03-19,Mumbai,Fashion,Denim jacket,App,1,₹2199,5%,No
+ORD-00407,2026-03-19,Chennai,Fashion,Denim jacket,Website,2,₹2199,0%,Yes
+ORD-00408,2026-03-19,Mumbai,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-00409,2026-03-19,Delhi,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00410,2026-03-19,Mumbai,Home,Mixer,App,1,₹4299,15%,No
+ORD-00411,2026-03-19,Hyderabad,Home,Mixer,Website,1,₹4299,15%,No
+ORD-00412,2026-03-20,Chennai,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-00413,2026-03-20,Delhi,Electronics,Keyboard,Website,4,₹1799,5%,No
+ORD-00414,2026-03-20,Hyderabad,Electronics,Smart watch,App,1,₹5999,5%,Yes
+ORD-00415,2026-03-20,Chennai,Fashion,Backpack,App,2,₹1599,0%,No
+ORD-00416,2026-03-20,Delhi,Books,Notebook pack,Website,1,₹349,15%,No
+ORD-00417,2026-03-20,Chennai,Electronics,Smart watch,Store,2,₹5999,0%,No
+ORD-00418,2026-03-20,Bangalore,Home,Cookware set,App,1,₹3499,5%,No
+ORD-00419,2026-03-20,Mumbai,Home,Cookware set,Website,3,₹3499,0%,Yes
+ORD-00420,2026-03-20,Mumbai,Electronics,Smart watch,Website,1,₹5999,5%,No
+ORD-00421,2026-03-21,Mumbai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00422,2026-03-21,Chennai,Electronics,Headphones,App,1,₹2499,15%,No
+ORD-00423,2026-03-21,Delhi,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00424,2026-03-21,Delhi,Home,Cookware set,App,1,₹3499,15%,No
+ORD-00425,2026-03-21,Chennai,Home,Cookware set,App,1,₹3499,5%,No
+ORD-00426,2026-03-21,Mumbai,Fashion,Running shoes,Store,1,₹2999,15%,No
+ORD-00427,2026-03-22,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00428,2026-03-22,Bangalore,Books,Notebook pack,Website,4,₹349,15%,No
+ORD-00429,2026-03-23,Mumbai,Books,Notebook pack,Website,1,₹349,5%,No
+ORD-00430,2026-03-23,Mumbai,Fashion,Running shoes,Store,2,₹2999,15%,No
+ORD-00431,2026-03-23,Hyderabad,Home,Mixer,Website,1,₹4299,0%,No
+ORD-00432,2026-03-23,Pune,Home,Cookware set,Website,3,₹3499,0%,No
+ORD-00433,2026-03-23,Bangalore,Fashion,Running shoes,Website,2,₹2999,15%,No
+ORD-00434,2026-03-23,Delhi,Fashion,Backpack,Website,3,₹1599,10%,No
+ORD-00435,2026-03-24,Mumbai,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-00436,2026-03-24,Chennai,Electronics,Headphones,Website,2,₹2499,15%,No
+ORD-00437,2026-03-24,Bangalore,Home,Cookware set,App,1,₹3499,15%,No
+ORD-00438,2026-03-24,Bangalore,Fashion,Running shoes,Website,2,₹2999,10%,No
+ORD-00439,2026-03-25,Mumbai,Fashion,Running shoes,App,1,₹2999,5%,No
+ORD-00440,2026-03-25,Chennai,Home,Mixer,App,2,₹4299,15%,No
+ORD-00441,2026-03-25,Bangalore,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-00442,2026-03-25,Bangalore,Electronics,Keyboard,Website,2,₹1799,5%,No
+ORD-00443,2026-03-25,Delhi,Books,Novel,Store,3,₹399,0%,No
+ORD-00444,2026-03-25,Hyderabad,Electronics,Keyboard,Store,3,₹1799,15%,No
+ORD-00445,2026-03-25,Mumbai,Home,Mixer,Website,1,₹4299,15%,No
+ORD-00446,2026-03-26,Bangalore,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-00447,2026-03-26,Bangalore,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-00448,2026-03-26,Bangalore,Books,Notebook pack,App,1,₹349,5%,No
+ORD-00449,2026-03-26,Hyderabad,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-00450,2026-03-26,Chennai,Fashion,Backpack,Website,4,₹1599,10%,No
+ORD-00451,2026-03-27,Hyderabad,Books,Cookbook,Website,2,₹699,10%,No
+ORD-00452,2026-03-27,Bangalore,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-00453,2026-03-27,Mumbai,Electronics,Headphones,App,3,₹2499,0%,No
+ORD-00454,2026-03-27,Hyderabad,Electronics,Smart watch,App,1,₹5999,15%,Yes
+ORD-00455,2026-03-27,Delhi,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-00456,2026-03-27,Hyderabad,Home,Cookware set,Store,1,₹3499,5%,Yes
+ORD-00457,2026-03-28,Bangalore,Books,Cookbook,Store,1,₹699,15%,No
+ORD-00458,2026-03-28,Mumbai,Electronics,Smart watch,App,1,₹5999,0%,Yes
+ORD-00459,2026-03-28,Mumbai,Home,Table lamp,App,1,₹1299,15%,No
+ORD-00460,2026-03-28,Mumbai,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-00461,2026-03-28,Hyderabad,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-00462,2026-03-28,Bangalore,Fashion,Running shoes,Store,1,₹2999,15%,No
+ORD-00463,2026-03-28,Chennai,Books,Novel,Store,1,₹399,5%,No
+ORD-00464,2026-03-29,Hyderabad,Home,Table lamp,Store,2,₹1299,0%,No
+ORD-00465,2026-03-29,Delhi,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-00466,2026-03-29,Mumbai,Fashion,Denim jacket,App,2,₹2199,0%,Yes
+ORD-00467,2026-03-29,Mumbai,Electronics,Smart watch,Website,1,₹5999,15%,No
+ORD-00468,2026-03-29,Hyderabad,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00469,2026-03-29,Hyderabad,Electronics,Keyboard,Website,1,₹1799,10%,No
+ORD-00470,2026-03-29,Hyderabad,Home,Table lamp,App,1,₹1299,10%,No
+ORD-00471,2026-03-29,Bangalore,Fashion,Backpack,App,1,₹1599,15%,No
+ORD-00472,2026-03-30,Mumbai,Books,Notebook pack,App,3,₹349,5%,No
+ORD-00473,2026-03-30,Hyderabad,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-00474,2026-03-30,Hyderabad,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-00475,2026-03-30,Hyderabad,Home,Cookware set,Store,2,₹3499,10%,No
+ORD-00476,2026-03-31,Chennai,Books,Cookbook,App,1,₹699,5%,No
+ORD-00477,2026-03-31,Chennai,Books,Cookbook,Website,2,₹699,5%,No
+ORD-00478,2026-03-31,Bangalore,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-00479,2026-03-31,Chennai,Fashion,Denim jacket,App,3,₹2199,10%,No
+ORD-00480,2026-03-31,Delhi,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00481,2026-04-01,Delhi,Electronics,Smart watch,Store,1,₹5999,5%,No
+ORD-00482,2026-04-01,Delhi,Home,Mixer,Website,1,₹4299,5%,No
+ORD-00483,2026-04-01,Mumbai,Home,Mixer,Store,1,₹4299,0%,No
+ORD-00484,2026-04-01,Chennai,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-00485,2026-04-01,Hyderabad,Fashion,Running shoes,Website,2,₹2999,5%,No
+ORD-00486,2026-04-01,Delhi,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-00487,2026-04-02,Mumbai,Home,Mixer,Store,1,₹4299,0%,No
+ORD-00488,2026-04-02,Chennai,Home,Mixer,Website,1,₹4299,0%,No
+ORD-00489,2026-04-02,Hyderabad,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-00490,2026-04-02,Mumbai,Home,Table lamp,App,2,₹1299,0%,No
+ORD-00491,2026-04-02,Delhi,Books,Novel,Store,1,₹399,0%,No
+ORD-00492,2026-04-03,Mumbai,Home,Table lamp,App,1,₹1299,5%,No
+ORD-00493,2026-04-03,Bangalore,Electronics,Smart watch,Website,2,₹5999,5%,No
+ORD-00494,2026-04-03,Bangalore,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00495,2026-04-03,Bangalore,Books,Notebook pack,Website,1,₹349,15%,No
+ORD-00496,2026-04-03,Chennai,Electronics,Headphones,App,2,₹2499,10%,Yes
+ORD-00497,2026-04-03,Mumbai,Home,Mixer,App,1,₹4299,0%,No
+ORD-00498,2026-04-03,Mumbai,Home,Table lamp,Store,2,₹1299,0%,No
+ORD-00499,2026-04-03,Hyderabad,Books,Cookbook,App,4,₹699,0%,No
+ORD-00500,2026-04-04,Hyderabad,Electronics,Headphones,Website,2,₹2499,0%,No
+ORD-00501,2026-04-04,Chennai,Fashion,Denim jacket,Website,2,₹2199,10%,No
+ORD-00502,2026-04-04,Mumbai,Home,Cookware set,Store,2,₹3499,0%,No
+ORD-00503,2026-04-04,Delhi,Electronics,Smart watch,Store,1,₹5999,0%,Yes
+ORD-00504,2026-04-04,Mumbai,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-00505,2026-04-04,Mumbai,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-00506,2026-04-04,Chennai,Fashion,Running shoes,Website,1,₹2999,10%,Yes
+ORD-00507,2026-04-05,Bangalore,Home,Mixer,Store,2,₹4299,0%,No
+ORD-00508,2026-04-05,Delhi,Fashion,Backpack,Store,1,₹1599,0%,Yes
+ORD-00509,2026-04-05,Pune,Electronics,Keyboard,App,2,₹1799,15%,No
+ORD-00510,2026-04-05,Delhi,Fashion,Backpack,App,1,₹1599,5%,No
+ORD-00511,2026-04-06,Mumbai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00512,2026-04-06,Mumbai,Books,Notebook pack,App,2,₹349,0%,No
+ORD-00513,2026-04-06,Bangalore,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00514,2026-04-06,Mumbai,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-00515,2026-04-06,Delhi,Fashion,Backpack,App,1,₹1599,15%,No
+ORD-00516,2026-04-06,Hyderabad,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-00517,2026-04-06,Bangalore,Fashion,Backpack,App,1,₹1599,5%,Yes
+ORD-00518,2026-04-07,Delhi,Home,Cookware set,App,4,₹3499,0%,No
+ORD-00519,2026-04-07,Delhi,Books,Novel,App,2,₹399,15%,No
+ORD-00520,2026-04-07,Bangalore,Electronics,Smart watch,App,2,₹5999,10%,No
+ORD-00521,2026-04-07,Mumbai,Electronics,Headphones,Website,2,₹2499,10%,No
+ORD-00522,2026-04-07,Hyderabad,Electronics,Keyboard,Website,1,₹1799,5%,No
+ORD-00523,2026-04-07,Mumbai,Fashion,Denim jacket,Store,1,₹2199,15%,No
+ORD-00524,2026-04-07,Chennai,Fashion,Backpack,Store,1,₹1599,10%,No
+ORD-00525,2026-04-08,Bangalore,Fashion,Running shoes,Website,1,₹2999,10%,No
+ORD-00526,2026-04-08,Pune,Electronics,Keyboard,App,1,₹1799,5%,No
+ORD-00527,2026-04-08,Chennai,Books,Cookbook,Website,1,₹699,5%,No
+ORD-00528,2026-04-08,Delhi,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-00529,2026-04-09,Bangalore,Home,Mixer,Store,1,₹4299,0%,No
+ORD-00530,2026-04-09,Mumbai,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-00531,2026-04-09,Pune,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00532,2026-04-09,Chennai,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-00533,2026-04-09,Bangalore,Home,Mixer,Website,1,₹4299,0%,No
+ORD-00534,2026-04-09,Chennai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00535,2026-04-09,Chennai,Electronics,Smart watch,Website,1,₹5999,15%,No
+ORD-00536,2026-04-10,Bangalore,Fashion,Running shoes,App,1,₹2999,10%,No
+ORD-00537,2026-04-10,Hyderabad,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00538,2026-04-10,Mumbai,Home,Table lamp,App,2,₹1299,10%,No
+ORD-00539,2026-04-10,Delhi,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00540,2026-04-10,Bangalore,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-00541,2026-04-10,Bangalore,Electronics,Smart watch,Website,2,₹5999,15%,No
+ORD-00542,2026-04-10,Chennai,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-00543,2026-04-11,Mumbai,Books,Cookbook,Website,3,₹699,10%,No
+ORD-00544,2026-04-11,Bangalore,Books,Novel,Website,1,₹399,0%,No
+ORD-00545,2026-04-11,Chennai,Home,Table lamp,Website,3,₹1299,0%,No
+ORD-00546,2026-04-11,Bangalore,Electronics,Headphones,Website,2,₹2499,5%,No
+ORD-00547,2026-04-12,Chennai,Home,Mixer,Website,2,₹4299,15%,No
+ORD-00548,2026-04-12,Mumbai,Home,Table lamp,App,1,₹1299,10%,No
+ORD-00549,2026-04-12,Mumbai,Books,Cookbook,Website,1,₹699,5%,No
+ORD-00550,2026-04-12,Bangalore,Electronics,Keyboard,Website,1,₹1799,5%,No
+ORD-00551,2026-04-12,Bangalore,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-00552,2026-04-13,Hyderabad,Electronics,Headphones,App,3,₹2499,0%,No
+ORD-00553,2026-04-13,Bangalore,Electronics,Headphones,Website,1,₹2499,10%,No
+ORD-00554,2026-04-13,Bangalore,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-00555,2026-04-13,Delhi,Fashion,Running shoes,Store,1,₹2999,15%,No
+ORD-00556,2026-04-14,Hyderabad,Home,Mixer,Store,2,₹4299,5%,No
+ORD-00557,2026-04-14,Mumbai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00558,2026-04-15,Bangalore,Fashion,Running shoes,Website,1,₹2999,5%,Yes
+ORD-00559,2026-04-15,Bangalore,Fashion,Running shoes,Website,1,₹2999,5%,No
+ORD-00560,2026-04-15,Mumbai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00561,2026-04-15,Delhi,Fashion,Running shoes,App,1,₹2999,0%,Yes
+ORD-00562,2026-04-15,Chennai,Books,Novel,App,1,₹399,0%,No
+ORD-00563,2026-04-15,Delhi,Home,Table lamp,Store,3,₹1299,0%,No
+ORD-00564,2026-04-16,Pune,Home,Cookware set,Website,2,₹3499,5%,No
+ORD-00565,2026-04-16,Bangalore,Fashion,Running shoes,App,2,₹2999,5%,No
+ORD-00566,2026-04-16,Delhi,Electronics,Keyboard,App,1,₹1799,5%,No
+ORD-00567,2026-04-16,Delhi,Fashion,Denim jacket,App,1,₹2199,5%,No
+ORD-00568,2026-04-16,Mumbai,Home,Mixer,Website,2,₹4299,15%,No
+ORD-00569,2026-04-16,Mumbai,Home,Mixer,Store,2,₹4299,10%,No
+ORD-00570,2026-04-16,Bangalore,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-00571,2026-04-16,Delhi,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00572,2026-04-16,Delhi,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-00573,2026-04-17,Hyderabad,Home,Mixer,App,1,₹4299,10%,Yes
+ORD-00574,2026-04-17,Delhi,Electronics,Headphones,Website,2,₹2499,10%,No
+ORD-00575,2026-04-17,Chennai,Home,Table lamp,Store,1,₹1299,5%,No
+ORD-00576,2026-04-17,Delhi,Books,Notebook pack,App,1,₹349,5%,No
+ORD-00577,2026-04-18,Bangalore,Fashion,Backpack,Website,2,₹1599,0%,No
+ORD-00578,2026-04-18,Chennai,Home,Mixer,App,4,₹4299,10%,No
+ORD-00579,2026-04-18,Mumbai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-00580,2026-04-19,Chennai,Home,Mixer,Website,1,₹4299,0%,No
+ORD-00581,2026-04-19,Bangalore,Books,Novel,App,2,₹399,0%,No
+ORD-00582,2026-04-19,Delhi,Books,Novel,Store,3,₹399,15%,No
+ORD-00583,2026-04-19,Bangalore,Fashion,Denim jacket,Store,1,₹2199,5%,No
+ORD-00584,2026-04-19,Mumbai,Electronics,Smart watch,Website,1,₹5999,5%,No
+ORD-00585,2026-04-20,Bangalore,Fashion,Denim jacket,Website,2,₹2199,0%,No
+ORD-00586,2026-04-20,Hyderabad,Fashion,Running shoes,Website,1,₹2999,5%,No
+ORD-00587,2026-04-20,Delhi,Electronics,Headphones,Website,2,₹2499,0%,No
+ORD-00588,2026-04-20,Delhi,Home,Mixer,Website,2,₹4299,0%,No
+ORD-00589,2026-04-20,Pune,Fashion,Denim jacket,Store,3,₹2199,0%,No
+ORD-00590,2026-04-20,Chennai,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-00591,2026-04-20,Mumbai,Electronics,Headphones,App,3,₹2499,0%,No
+ORD-00592,2026-04-20,Mumbai,Home,Cookware set,Website,1,₹3499,15%,No
+ORD-00593,2026-04-21,Delhi,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-00594,2026-04-21,Hyderabad,Fashion,Running shoes,Store,2,₹2999,5%,Yes
+ORD-00595,2026-04-21,Mumbai,Home,Cookware set,App,1,₹3499,15%,No
+ORD-00596,2026-04-21,Delhi,Home,Mixer,Store,1,₹4299,0%,No
+ORD-00597,2026-04-21,Bangalore,Books,Cookbook,Website,1,₹699,0%,No
+ORD-00598,2026-04-21,Delhi,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-00599,2026-04-22,Hyderabad,Fashion,Backpack,App,1,₹1599,15%,No
+ORD-00600,2026-04-22,Mumbai,Fashion,Running shoes,Website,4,₹2999,15%,No
+ORD-00601,2026-04-22,Delhi,Fashion,Denim jacket,Store,1,₹2199,10%,No
+ORD-00602,2026-04-22,Mumbai,Fashion,Denim jacket,Website,2,₹2199,0%,Yes
+ORD-00603,2026-04-23,Delhi,Electronics,Keyboard,Store,4,₹1799,10%,No
+ORD-00604,2026-04-23,Delhi,Books,Novel,Website,1,₹399,10%,No
+ORD-00605,2026-04-23,Bangalore,Home,Table lamp,App,2,₹1299,5%,No
+ORD-00606,2026-04-23,Chennai,Fashion,Backpack,App,1,₹1599,5%,No
+ORD-00607,2026-04-23,Pune,Books,Cookbook,App,1,₹699,0%,No
+ORD-00608,2026-04-23,Chennai,Books,Novel,App,2,₹399,5%,No
+ORD-00609,2026-04-23,Chennai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00610,2026-04-23,Chennai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00611,2026-04-24,Chennai,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-00612,2026-04-24,Hyderabad,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-00613,2026-04-24,Bangalore,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00614,2026-04-24,Mumbai,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-00615,2026-04-24,Delhi,Books,Cookbook,App,2,₹699,0%,No
+ORD-00616,2026-04-24,Mumbai,Fashion,Denim jacket,Store,3,₹2199,10%,Yes
+ORD-00617,2026-04-25,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00618,2026-04-25,Chennai,Fashion,Backpack,App,2,₹1599,0%,No
+ORD-00619,2026-04-26,Bangalore,Home,Table lamp,Website,1,₹1299,15%,No
+ORD-00620,2026-04-26,Chennai,Home,Mixer,App,2,₹4299,0%,No
+ORD-00621,2026-04-26,Hyderabad,Books,Notebook pack,Website,2,₹349,0%,No
+ORD-00622,2026-04-26,Chennai,Home,Cookware set,Store,2,₹3499,10%,No
+ORD-00623,2026-04-26,Bangalore,Fashion,Running shoes,Website,1,₹2999,15%,No
+ORD-00624,2026-04-26,Mumbai,Electronics,Keyboard,Store,1,₹1799,5%,No
+ORD-00625,2026-04-26,Hyderabad,Electronics,Keyboard,App,2,₹1799,15%,No
+ORD-00626,2026-04-27,Delhi,Electronics,Smart watch,Website,2,₹5999,10%,No
+ORD-00627,2026-04-27,Mumbai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-00628,2026-04-27,Bangalore,Fashion,Denim jacket,Website,1,₹2199,0%,Yes
+ORD-00629,2026-04-27,Delhi,Electronics,Keyboard,App,2,₹1799,10%,No
+ORD-00630,2026-04-27,Mumbai,Electronics,Smart watch,Website,3,₹5999,15%,No
+ORD-00631,2026-04-27,Bangalore,Home,Cookware set,App,1,₹3499,5%,Yes
+ORD-00632,2026-04-27,Chennai,Books,Notebook pack,Website,1,₹349,0%,No
+ORD-00633,2026-04-27,Mumbai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-00634,2026-04-28,Hyderabad,Books,Cookbook,App,1,₹699,0%,No
+ORD-00635,2026-04-28,Pune,Home,Table lamp,App,2,₹1299,5%,No
+ORD-00636,2026-04-28,Mumbai,Home,Cookware set,App,2,₹3499,10%,No
+ORD-00637,2026-04-28,Delhi,Home,Mixer,App,2,₹4299,5%,No
+ORD-00638,2026-04-28,Delhi,Home,Mixer,Website,1,₹4299,0%,No
+ORD-00639,2026-04-28,Mumbai,Home,Cookware set,App,2,₹3499,0%,No
+ORD-00640,2026-04-28,Hyderabad,Electronics,Keyboard,Website,3,₹1799,10%,No
+ORD-00641,2026-04-28,Bangalore,Home,Mixer,Website,2,₹4299,0%,Yes
+ORD-00642,2026-04-29,Delhi,Home,Mixer,App,1,₹4299,5%,No
+ORD-00643,2026-04-29,Mumbai,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00644,2026-04-29,Bangalore,Books,Novel,Website,1,₹399,0%,No
+ORD-00645,2026-04-29,Mumbai,Electronics,Smart watch,Website,3,₹5999,15%,No
+ORD-00646,2026-04-29,Mumbai,Fashion,Backpack,Store,3,₹1599,0%,No
+ORD-00647,2026-04-29,Delhi,Home,Table lamp,Website,1,₹1299,15%,No
+ORD-00648,2026-04-29,Pune,Home,Table lamp,Website,2,₹1299,15%,No
+ORD-00649,2026-04-29,Mumbai,Electronics,Keyboard,App,4,₹1799,0%,No
+ORD-00650,2026-04-29,Chennai,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-00651,2026-04-29,Delhi,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00652,2026-04-29,Hyderabad,Fashion,Denim jacket,App,3,₹2199,5%,No
+ORD-00653,2026-04-29,Mumbai,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-00654,2026-04-30,Hyderabad,Home,Cookware set,App,1,₹3499,0%,No
+ORD-00655,2026-04-30,Pune,Books,Novel,App,2,₹399,0%,No
+ORD-00656,2026-04-30,Bangalore,Fashion,Denim jacket,App,1,₹2199,15%,No
+ORD-00657,2026-04-30,Delhi,Fashion,Denim jacket,Website,2,₹2199,0%,No
+ORD-00658,2026-04-30,Hyderabad,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-00659,2026-04-30,Bangalore,Fashion,Running shoes,Website,1,₹2999,10%,No
+ORD-00660,2026-04-30,Pune,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-00661,2026-05-01,Bangalore,Home,Cookware set,App,1,₹3499,10%,No
+ORD-00662,2026-05-01,Mumbai,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00663,2026-05-01,Delhi,Fashion,Backpack,Store,2,₹1599,5%,No
+ORD-00664,2026-05-01,Hyderabad,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-00665,2026-05-01,Chennai,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-00666,2026-05-01,Hyderabad,Home,Cookware set,App,1,₹3499,15%,No
+ORD-00667,2026-05-02,Mumbai,Fashion,Backpack,Website,4,₹1599,0%,No
+ORD-00668,2026-05-02,Chennai,Home,Mixer,App,2,₹4299,0%,No
+ORD-00669,2026-05-02,Mumbai,Electronics,Keyboard,App,1,₹1799,5%,No
+ORD-00670,2026-05-03,Hyderabad,Electronics,Smart watch,Website,1,₹5999,0%,Yes
+ORD-00671,2026-05-03,Delhi,Books,Notebook pack,Website,2,₹349,0%,No
+ORD-00672,2026-05-04,Delhi,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-00673,2026-05-04,Chennai,Home,Table lamp,App,4,₹1299,10%,No
+ORD-00674,2026-05-05,Delhi,Books,Cookbook,Store,1,₹699,0%,No
+ORD-00675,2026-05-05,Mumbai,Books,Cookbook,Website,2,₹699,10%,No
+ORD-00676,2026-05-05,Hyderabad,Fashion,Backpack,Store,1,₹1599,10%,No
+ORD-00677,2026-05-05,Mumbai,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00678,2026-05-05,Pune,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00679,2026-05-06,Hyderabad,Fashion,Backpack,App,1,₹1599,10%,No
+ORD-00680,2026-05-06,Bangalore,Electronics,Smart watch,App,3,₹5999,15%,No
+ORD-00681,2026-05-06,Pune,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-00682,2026-05-06,Bangalore,Fashion,Denim jacket,App,1,₹2199,10%,No
+ORD-00683,2026-05-06,Mumbai,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-00684,2026-05-06,Chennai,Electronics,Keyboard,Store,1,₹1799,5%,No
+ORD-00685,2026-05-06,Delhi,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00686,2026-05-07,Bangalore,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00687,2026-05-07,Mumbai,Electronics,Headphones,Website,2,₹2499,0%,No
+ORD-00688,2026-05-07,Mumbai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-00689,2026-05-07,Delhi,Home,Cookware set,App,1,₹3499,10%,No
+ORD-00690,2026-05-07,Mumbai,Electronics,Keyboard,Store,1,₹1799,5%,No
+ORD-00691,2026-05-07,Delhi,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-00692,2026-05-08,Mumbai,Books,Notebook pack,Store,3,₹349,15%,No
+ORD-00693,2026-05-08,Mumbai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00694,2026-05-08,Chennai,Home,Table lamp,App,2,₹1299,15%,No
+ORD-00695,2026-05-08,Mumbai,Fashion,Denim jacket,Website,4,₹2199,0%,Yes
+ORD-00696,2026-05-09,Mumbai,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-00697,2026-05-09,Mumbai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00698,2026-05-09,Pune,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-00699,2026-05-09,Bangalore,Home,Table lamp,App,2,₹1299,0%,No
+ORD-00700,2026-05-09,Bangalore,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-00701,2026-05-09,Bangalore,Home,Table lamp,Store,2,₹1299,0%,No
+ORD-00702,2026-05-10,Chennai,Books,Novel,Store,1,₹399,10%,No
+ORD-00703,2026-05-10,Delhi,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00704,2026-05-10,Bangalore,Fashion,Denim jacket,Store,3,₹2199,0%,Yes
+ORD-00705,2026-05-10,Delhi,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00706,2026-05-10,Hyderabad,Fashion,Backpack,Website,2,₹1599,0%,Yes
+ORD-00707,2026-05-11,Chennai,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-00708,2026-05-11,Delhi,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-00709,2026-05-11,Pune,Electronics,Keyboard,Store,2,₹1799,10%,No
+ORD-00710,2026-05-11,Bangalore,Home,Mixer,Store,4,₹4299,0%,No
+ORD-00711,2026-05-11,Pune,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-00712,2026-05-11,Chennai,Electronics,Keyboard,Website,3,₹1799,5%,No
+ORD-00713,2026-05-11,Bangalore,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-00714,2026-05-12,Mumbai,Home,Mixer,Website,1,₹4299,10%,No
+ORD-00715,2026-05-12,Pune,Fashion,Denim jacket,App,2,₹2199,5%,No
+ORD-00716,2026-05-12,Bangalore,Electronics,Keyboard,Website,4,₹1799,0%,No
+ORD-00717,2026-05-12,Chennai,Books,Novel,App,1,₹399,15%,No
+ORD-00718,2026-05-12,Chennai,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-00719,2026-05-12,Mumbai,Books,Notebook pack,App,1,₹349,0%,No
+ORD-00720,2026-05-12,Mumbai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00721,2026-05-12,Pune,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00722,2026-05-13,Mumbai,Books,Notebook pack,Website,1,₹349,0%,No
+ORD-00723,2026-05-13,Chennai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00724,2026-05-13,Mumbai,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-00725,2026-05-13,Delhi,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-00726,2026-05-13,Chennai,Home,Cookware set,Store,2,₹3499,0%,No
+ORD-00727,2026-05-13,Chennai,Electronics,Headphones,Website,3,₹2499,10%,Yes
+ORD-00728,2026-05-13,Mumbai,Electronics,Keyboard,Store,1,₹1799,0%,Yes
+ORD-00729,2026-05-13,Hyderabad,Electronics,Headphones,App,1,₹2499,5%,No
+ORD-00730,2026-05-13,Chennai,Fashion,Backpack,Website,1,₹1599,5%,No
+ORD-00731,2026-05-13,Mumbai,Electronics,Headphones,Website,2,₹2499,15%,No
+ORD-00732,2026-05-14,Bangalore,Electronics,Keyboard,Store,2,₹1799,15%,No
+ORD-00733,2026-05-14,Delhi,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-00734,2026-05-14,Bangalore,Electronics,Headphones,Website,2,₹2499,5%,No
+ORD-00735,2026-05-14,Chennai,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-00736,2026-05-14,Delhi,Fashion,Backpack,Website,3,₹1599,0%,No
+ORD-00737,2026-05-14,Hyderabad,Fashion,Running shoes,Website,3,₹2999,15%,No
+ORD-00738,2026-05-14,Chennai,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-00739,2026-05-15,Bangalore,Fashion,Backpack,Store,3,₹1599,0%,No
+ORD-00740,2026-05-15,Hyderabad,Fashion,Running shoes,App,1,₹2999,15%,No
+ORD-00741,2026-05-15,Chennai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00742,2026-05-15,Chennai,Books,Cookbook,Store,1,₹699,0%,No
+ORD-00743,2026-05-15,Chennai,Home,Mixer,App,1,₹4299,15%,Yes
+ORD-00744,2026-05-16,Bangalore,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-00745,2026-05-16,Delhi,Fashion,Denim jacket,Website,1,₹2199,5%,No
+ORD-00746,2026-05-16,Delhi,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-00747,2026-05-16,Mumbai,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-00748,2026-05-16,Mumbai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00749,2026-05-16,Chennai,Fashion,Running shoes,Store,2,₹2999,0%,Yes
+ORD-00750,2026-05-16,Chennai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00751,2026-05-16,Hyderabad,Books,Notebook pack,Website,1,₹349,5%,No
+ORD-00752,2026-05-17,Pune,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00753,2026-05-17,Pune,Home,Mixer,App,1,₹4299,15%,No
+ORD-00754,2026-05-17,Bangalore,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-00755,2026-05-17,Mumbai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00756,2026-05-17,Pune,Fashion,Backpack,Website,4,₹1599,0%,No
+ORD-00757,2026-05-17,Delhi,Electronics,Keyboard,App,1,₹1799,10%,No
+ORD-00758,2026-05-17,Bangalore,Books,Novel,Store,2,₹399,15%,No
+ORD-00759,2026-05-18,Mumbai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00760,2026-05-18,Mumbai,Home,Mixer,App,1,₹4299,0%,No
+ORD-00761,2026-05-19,Delhi,Fashion,Backpack,App,1,₹1599,5%,No
+ORD-00762,2026-05-20,Hyderabad,Electronics,Smart watch,App,2,₹5999,5%,No
+ORD-00763,2026-05-20,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00764,2026-05-20,Hyderabad,Fashion,Backpack,Website,1,₹1599,0%,Yes
+ORD-00765,2026-05-20,Mumbai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00766,2026-05-20,Mumbai,Fashion,Backpack,Store,2,₹1599,15%,Yes
+ORD-00767,2026-05-20,Bangalore,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-00768,2026-05-20,Mumbai,Home,Table lamp,Website,1,₹1299,15%,No
+ORD-00769,2026-05-21,Chennai,Fashion,Running shoes,Website,3,₹2999,0%,No
+ORD-00770,2026-05-21,Bangalore,Fashion,Running shoes,Website,1,₹2999,0%,Yes
+ORD-00771,2026-05-21,Mumbai,Books,Cookbook,Store,1,₹699,5%,No
+ORD-00772,2026-05-21,Mumbai,Home,Mixer,Store,1,₹4299,5%,No
+ORD-00773,2026-05-21,Mumbai,Electronics,Smart watch,Website,2,₹5999,5%,Yes
+ORD-00774,2026-05-21,Delhi,Fashion,Denim jacket,App,1,₹2199,15%,No
+ORD-00775,2026-05-21,Chennai,Books,Notebook pack,Website,2,₹349,0%,No
+ORD-00776,2026-05-21,Bangalore,Home,Cookware set,App,1,₹3499,0%,No
+ORD-00777,2026-05-21,Delhi,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00778,2026-05-21,Pune,Electronics,Keyboard,App,3,₹1799,10%,No
+ORD-00779,2026-05-22,Delhi,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-00780,2026-05-22,Hyderabad,Fashion,Running shoes,Website,2,₹2999,0%,No
+ORD-00781,2026-05-22,Delhi,Electronics,Smart watch,App,2,₹5999,5%,No
+ORD-00782,2026-05-22,Hyderabad,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-00783,2026-05-22,Delhi,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-00784,2026-05-23,Chennai,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-00785,2026-05-23,Hyderabad,Electronics,Keyboard,Website,3,₹1799,10%,No
+ORD-00786,2026-05-23,Delhi,Fashion,Denim jacket,Website,2,₹2199,0%,No
+ORD-00787,2026-05-23,Delhi,Home,Mixer,App,1,₹4299,15%,No
+ORD-00788,2026-05-23,Chennai,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-00789,2026-05-23,Delhi,Electronics,Smart watch,Store,1,₹5999,15%,No
+ORD-00790,2026-05-23,Chennai,Electronics,Smart watch,App,1,₹5999,10%,No
+ORD-00791,2026-05-23,Bangalore,Electronics,Smart watch,App,1,₹5999,10%,No
+ORD-00792,2026-05-23,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00793,2026-05-23,Bangalore,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00794,2026-05-23,Chennai,Books,Novel,App,4,₹399,15%,No
+ORD-00795,2026-05-23,Pune,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-00796,2026-05-24,Mumbai,Home,Table lamp,App,2,₹1299,0%,No
+ORD-00797,2026-05-24,Bangalore,Fashion,Denim jacket,Store,1,₹2199,10%,No
+ORD-00798,2026-05-24,Hyderabad,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-00799,2026-05-24,Hyderabad,Electronics,Headphones,App,2,₹2499,5%,No
+ORD-00800,2026-05-24,Bangalore,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00801,2026-05-24,Delhi,Home,Cookware set,App,2,₹3499,10%,No
+ORD-00802,2026-05-24,Pune,Home,Table lamp,Website,1,₹1299,5%,No
+ORD-00803,2026-05-24,Chennai,Home,Mixer,Store,3,₹4299,0%,No
+ORD-00804,2026-05-24,Delhi,Fashion,Denim jacket,Website,1,₹2199,15%,No
+ORD-00805,2026-05-24,Bangalore,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-00806,2026-05-25,Bangalore,Books,Novel,Website,2,₹399,10%,No
+ORD-00807,2026-05-25,Delhi,Books,Notebook pack,Website,1,₹349,15%,No
+ORD-00808,2026-05-25,Mumbai,Books,Notebook pack,App,1,₹349,5%,No
+ORD-00809,2026-05-25,Bangalore,Fashion,Running shoes,App,3,₹2999,15%,No
+ORD-00810,2026-05-25,Mumbai,Home,Table lamp,Website,1,₹1299,10%,No
+ORD-00811,2026-05-25,Mumbai,Fashion,Denim jacket,App,2,₹2199,0%,Yes
+ORD-00812,2026-05-26,Bangalore,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-00813,2026-05-26,Delhi,Home,Cookware set,Website,1,₹3499,5%,No
+ORD-00814,2026-05-26,Pune,Books,Cookbook,App,1,₹699,10%,No
+ORD-00815,2026-05-27,Bangalore,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-00816,2026-05-27,Bangalore,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-00817,2026-05-27,Mumbai,Home,Mixer,App,1,₹4299,0%,No
+ORD-00818,2026-05-27,Bangalore,Books,Novel,Store,2,₹399,10%,No
+ORD-00819,2026-05-27,Pune,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00820,2026-05-27,Mumbai,Home,Table lamp,Store,1,₹1299,5%,No
+ORD-00821,2026-05-27,Hyderabad,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00822,2026-05-27,Chennai,Home,Table lamp,App,1,₹1299,10%,No
+ORD-00823,2026-05-28,Delhi,Home,Cookware set,App,2,₹3499,10%,No
+ORD-00824,2026-05-28,Mumbai,Fashion,Backpack,App,2,₹1599,10%,No
+ORD-00825,2026-05-28,Delhi,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-00826,2026-05-28,Chennai,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-00827,2026-05-28,Bangalore,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-00828,2026-05-29,Bangalore,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-00829,2026-05-29,Bangalore,Books,Cookbook,App,1,₹699,0%,No
+ORD-00830,2026-05-29,Mumbai,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00831,2026-05-29,Chennai,Home,Cookware set,App,1,₹3499,15%,Yes
+ORD-00832,2026-05-29,Chennai,Home,Mixer,App,2,₹4299,0%,No
+ORD-00833,2026-05-29,Mumbai,Fashion,Backpack,Store,1,₹1599,15%,No
+ORD-00834,2026-05-29,Mumbai,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-00835,2026-05-29,Mumbai,Electronics,Smart watch,Store,4,₹5999,0%,No
+ORD-00836,2026-05-30,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00837,2026-05-30,Delhi,Fashion,Backpack,Store,1,₹1599,0%,Yes
+ORD-00838,2026-05-30,Chennai,Fashion,Running shoes,App,1,₹2999,5%,No
+ORD-00839,2026-05-30,Bangalore,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00840,2026-05-30,Chennai,Fashion,Denim jacket,App,1,₹2199,15%,No
+ORD-00841,2026-05-30,Mumbai,Fashion,Running shoes,App,3,₹2999,15%,No
+ORD-00842,2026-05-31,Hyderabad,Home,Mixer,Website,2,₹4299,15%,No
+ORD-00843,2026-05-31,Bangalore,Electronics,Smart watch,Store,4,₹5999,0%,No
+ORD-00844,2026-05-31,Delhi,Fashion,Denim jacket,App,2,₹2199,10%,No
+ORD-00845,2026-05-31,Delhi,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-00846,2026-05-31,Hyderabad,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00847,2026-05-31,Delhi,Fashion,Backpack,Store,2,₹1599,0%,No
+ORD-00848,2026-05-31,Hyderabad,Home,Mixer,Store,1,₹4299,5%,No
+ORD-00849,2026-05-31,Mumbai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00850,2026-05-31,Chennai,Fashion,Denim jacket,Website,1,₹2199,15%,No
+ORD-00851,2026-06-01,Pune,Books,Cookbook,Website,1,₹699,5%,No
+ORD-00852,2026-06-01,Bangalore,Books,Novel,App,2,₹399,0%,No
+ORD-00853,2026-06-01,Mumbai,Home,Mixer,Website,2,₹4299,5%,No
+ORD-00854,2026-06-01,Hyderabad,Books,Novel,App,3,₹399,10%,No
+ORD-00855,2026-06-02,Mumbai,Fashion,Denim jacket,Website,1,₹2199,15%,Yes
+ORD-00856,2026-06-02,Pune,Books,Cookbook,Website,1,₹699,0%,No
+ORD-00857,2026-06-02,Delhi,Fashion,Denim jacket,App,3,₹2199,5%,No
+ORD-00858,2026-06-03,Pune,Electronics,Smart watch,Store,1,₹5999,5%,No
+ORD-00859,2026-06-03,Mumbai,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-00860,2026-06-03,Mumbai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00861,2026-06-03,Pune,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-00862,2026-06-03,Delhi,Fashion,Denim jacket,Website,3,₹2199,0%,No
+ORD-00863,2026-06-03,Bangalore,Electronics,Keyboard,Website,2,₹1799,5%,No
+ORD-00864,2026-06-03,Mumbai,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00865,2026-06-04,Mumbai,Fashion,Running shoes,Store,1,₹2999,0%,Yes
+ORD-00866,2026-06-05,Mumbai,Books,Novel,App,1,₹399,0%,No
+ORD-00867,2026-06-05,Chennai,Electronics,Smart watch,Website,1,₹5999,5%,No
+ORD-00868,2026-06-05,Mumbai,Electronics,Smart watch,Website,4,₹5999,5%,No
+ORD-00869,2026-06-05,Chennai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00870,2026-06-05,Mumbai,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-00871,2026-06-05,Bangalore,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-00872,2026-06-05,Bangalore,Home,Cookware set,App,2,₹3499,0%,No
+ORD-00873,2026-06-05,Mumbai,Fashion,Running shoes,App,4,₹2999,0%,No
+ORD-00874,2026-06-06,Delhi,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-00875,2026-06-06,Chennai,Electronics,Headphones,App,1,₹2499,15%,No
+ORD-00876,2026-06-06,Chennai,Fashion,Backpack,App,1,₹1599,5%,No
+ORD-00877,2026-06-07,Chennai,Electronics,Headphones,Store,1,₹2499,15%,No
+ORD-00878,2026-06-07,Chennai,Electronics,Smart watch,Website,3,₹5999,0%,No
+ORD-00879,2026-06-07,Pune,Fashion,Denim jacket,Website,2,₹2199,0%,No
+ORD-00880,2026-06-07,Chennai,Electronics,Keyboard,App,4,₹1799,0%,No
+ORD-00881,2026-06-07,Chennai,Home,Cookware set,App,4,₹3499,10%,No
+ORD-00882,2026-06-07,Mumbai,Fashion,Denim jacket,Website,1,₹2199,0%,Yes
+ORD-00883,2026-06-08,Delhi,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-00884,2026-06-08,Hyderabad,Home,Table lamp,Website,2,₹1299,10%,No
+ORD-00885,2026-06-08,Bangalore,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-00886,2026-06-08,Chennai,Books,Novel,Website,2,₹399,0%,No
+ORD-00887,2026-06-08,Bangalore,Fashion,Running shoes,App,1,₹2999,15%,No
+ORD-00888,2026-06-08,Delhi,Electronics,Smart watch,Website,2,₹5999,5%,No
+ORD-00889,2026-06-08,Chennai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-00890,2026-06-08,Bangalore,Fashion,Running shoes,App,2,₹2999,10%,Yes
+ORD-00891,2026-06-08,Hyderabad,Electronics,Smart watch,Website,4,₹5999,10%,No
+ORD-00892,2026-06-09,Pune,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-00893,2026-06-09,Delhi,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-00894,2026-06-09,Hyderabad,Electronics,Headphones,Store,1,₹2499,10%,No
+ORD-00895,2026-06-09,Chennai,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-00896,2026-06-09,Pune,Electronics,Headphones,Website,2,₹2499,0%,No
+ORD-00897,2026-06-10,Mumbai,Electronics,Keyboard,App,1,₹1799,5%,No
+ORD-00898,2026-06-10,Pune,Home,Cookware set,Website,3,₹3499,0%,No
+ORD-00899,2026-06-10,Pune,Home,Table lamp,Store,2,₹1299,5%,No
+ORD-00900,2026-06-10,Bangalore,Electronics,Keyboard,Store,2,₹1799,0%,No
+ORD-00901,2026-06-10,Pune,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-00902,2026-06-10,Mumbai,Electronics,Keyboard,Store,2,₹1799,0%,No
+ORD-00903,2026-06-10,Delhi,Electronics,Headphones,Website,4,₹2499,0%,No
+ORD-00904,2026-06-10,Mumbai,Fashion,Backpack,App,1,₹1599,10%,No
+ORD-00905,2026-06-11,Bangalore,Electronics,Headphones,Store,1,₹2499,15%,No
+ORD-00906,2026-06-11,Chennai,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-00907,2026-06-11,Delhi,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-00908,2026-06-11,Pune,Fashion,Backpack,App,3,₹1599,0%,No
+ORD-00909,2026-06-12,Mumbai,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-00910,2026-06-12,Pune,Fashion,Backpack,Website,1,₹1599,0%,Yes
+ORD-00911,2026-06-12,Chennai,Electronics,Smart watch,Store,4,₹5999,0%,No
+ORD-00912,2026-06-12,Chennai,Home,Cookware set,Website,1,₹3499,5%,No
+ORD-00913,2026-06-13,Mumbai,Books,Notebook pack,Store,1,₹349,0%,No
+ORD-00914,2026-06-13,Bangalore,Fashion,Running shoes,Website,1,₹2999,5%,No
+ORD-00915,2026-06-13,Bangalore,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-00916,2026-06-13,Mumbai,Electronics,Headphones,Website,2,₹2499,15%,No
+ORD-00917,2026-06-13,Bangalore,Books,Notebook pack,App,1,₹349,0%,No
+ORD-00918,2026-06-13,Hyderabad,Fashion,Running shoes,Website,3,₹2999,10%,No
+ORD-00919,2026-06-13,Bangalore,Fashion,Backpack,Store,1,₹1599,5%,No
+ORD-00920,2026-06-13,Pune,Fashion,Running shoes,Store,2,₹2999,15%,No
+ORD-00921,2026-06-13,Delhi,Home,Cookware set,Store,3,₹3499,0%,No
+ORD-00922,2026-06-14,Mumbai,Home,Cookware set,Store,2,₹3499,5%,No
+ORD-00923,2026-06-14,Bangalore,Electronics,Keyboard,App,3,₹1799,0%,No
+ORD-00924,2026-06-14,Mumbai,Home,Mixer,App,2,₹4299,0%,No
+ORD-00925,2026-06-14,Mumbai,Home,Table lamp,App,2,₹1299,10%,No
+ORD-00926,2026-06-14,Hyderabad,Electronics,Headphones,Store,1,₹2499,10%,Yes
+ORD-00927,2026-06-14,Mumbai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-00928,2026-06-14,Bangalore,Books,Novel,Store,2,₹399,10%,No
+ORD-00929,2026-06-14,Pune,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-00930,2026-06-15,Bangalore,Electronics,Keyboard,App,2,₹1799,5%,No
+ORD-00931,2026-06-15,Delhi,Electronics,Headphones,Website,1,₹2499,10%,No
+ORD-00932,2026-06-15,Mumbai,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-00933,2026-06-15,Bangalore,Fashion,Denim jacket,Store,2,₹2199,15%,No
+ORD-00934,2026-06-15,Delhi,Electronics,Headphones,Website,3,₹2499,15%,No
+ORD-00935,2026-06-16,Bangalore,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00936,2026-06-16,Hyderabad,Electronics,Smart watch,Store,2,₹5999,0%,No
+ORD-00937,2026-06-16,Bangalore,Books,Notebook pack,Store,2,₹349,0%,No
+ORD-00938,2026-06-16,Bangalore,Electronics,Headphones,Store,2,₹2499,5%,No
+ORD-00939,2026-06-16,Delhi,Books,Cookbook,Website,1,₹699,10%,No
+ORD-00940,2026-06-16,Chennai,Home,Mixer,App,1,₹4299,5%,No
+ORD-00941,2026-06-16,Hyderabad,Electronics,Headphones,App,1,₹2499,15%,No
+ORD-00942,2026-06-16,Delhi,Electronics,Headphones,Store,3,₹2499,0%,No
+ORD-00943,2026-06-16,Hyderabad,Electronics,Headphones,Website,4,₹2499,15%,No
+ORD-00944,2026-06-16,Bangalore,Electronics,Headphones,Website,2,₹2499,5%,No
+ORD-00945,2026-06-16,Bangalore,Electronics,Headphones,App,4,₹2499,10%,No
+ORD-00946,2026-06-16,Bangalore,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-00947,2026-06-17,Mumbai,Fashion,Running shoes,Store,1,₹2999,15%,No
+ORD-00948,2026-06-17,Mumbai,Fashion,Denim jacket,Website,2,₹2199,5%,Yes
+ORD-00949,2026-06-17,Mumbai,Home,Table lamp,Website,1,₹1299,5%,No
+ORD-00950,2026-06-17,Bangalore,Home,Mixer,Website,1,₹4299,5%,No
+ORD-00951,2026-06-17,Hyderabad,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-00952,2026-06-18,Delhi,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-00953,2026-06-18,Hyderabad,Books,Cookbook,Store,3,₹699,5%,No
+ORD-00954,2026-06-18,Mumbai,Books,Novel,Website,1,₹399,0%,No
+ORD-00955,2026-06-19,Pune,Fashion,Backpack,Website,2,₹1599,0%,No
+ORD-00956,2026-06-19,Bangalore,Fashion,Running shoes,App,1,₹2999,10%,No
+ORD-00957,2026-06-20,Hyderabad,Electronics,Smart watch,Website,1,₹5999,0%,Yes
+ORD-00958,2026-06-20,Delhi,Electronics,Keyboard,App,2,₹1799,10%,No
+ORD-00959,2026-06-20,Chennai,Fashion,Denim jacket,Website,2,₹2199,10%,No
+ORD-00960,2026-06-20,Hyderabad,Books,Cookbook,Store,3,₹699,10%,No
+ORD-00961,2026-06-20,Bangalore,Electronics,Smart watch,Store,1,₹5999,0%,Yes
+ORD-00962,2026-06-20,Bangalore,Fashion,Denim jacket,Website,2,₹2199,15%,No
+ORD-00963,2026-06-21,Pune,Home,Mixer,Website,2,₹4299,15%,No
+ORD-00964,2026-06-21,Bangalore,Home,Mixer,Website,1,₹4299,0%,No
+ORD-00965,2026-06-21,Delhi,Electronics,Smart watch,App,3,₹5999,15%,No
+ORD-00966,2026-06-21,Mumbai,Electronics,Headphones,Store,1,₹2499,5%,No
+ORD-00967,2026-06-21,Hyderabad,Home,Cookware set,Website,1,₹3499,5%,Yes
+ORD-00968,2026-06-21,Mumbai,Home,Cookware set,Store,1,₹3499,15%,No
+ORD-00969,2026-06-22,Bangalore,Electronics,Smart watch,App,1,₹5999,5%,Yes
+ORD-00970,2026-06-22,Bangalore,Home,Table lamp,Store,1,₹1299,10%,No
+ORD-00971,2026-06-22,Chennai,Fashion,Backpack,App,1,₹1599,10%,No
+ORD-00972,2026-06-22,Mumbai,Electronics,Headphones,Store,1,₹2499,15%,No
+ORD-00973,2026-06-22,Bangalore,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-00974,2026-06-22,Bangalore,Home,Table lamp,App,2,₹1299,15%,No
+ORD-00975,2026-06-23,Mumbai,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-00976,2026-06-23,Hyderabad,Home,Cookware set,App,1,₹3499,15%,No
+ORD-00977,2026-06-23,Delhi,Fashion,Backpack,Store,1,₹1599,5%,No
+ORD-00978,2026-06-23,Chennai,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-00979,2026-06-23,Chennai,Books,Notebook pack,Store,2,₹349,5%,No
+ORD-00980,2026-06-23,Bangalore,Books,Cookbook,App,2,₹699,0%,No
+ORD-00981,2026-06-23,Chennai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-00982,2026-06-23,Hyderabad,Fashion,Backpack,Website,2,₹1599,0%,Yes
+ORD-00983,2026-06-24,Delhi,Home,Table lamp,App,1,₹1299,0%,No
+ORD-00984,2026-06-24,Chennai,Fashion,Denim jacket,Store,1,₹2199,15%,Yes
+ORD-00985,2026-06-24,Mumbai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-00986,2026-06-25,Pune,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-00987,2026-06-25,Mumbai,Books,Novel,Website,2,₹399,10%,No
+ORD-00988,2026-06-25,Bangalore,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-00989,2026-06-25,Delhi,Home,Mixer,Store,2,₹4299,5%,No
+ORD-00990,2026-06-25,Mumbai,Fashion,Backpack,Website,2,₹1599,15%,No
+ORD-00991,2026-06-25,Chennai,Fashion,Running shoes,App,1,₹2999,0%,Yes
+ORD-00992,2026-06-25,Mumbai,Fashion,Denim jacket,Store,1,₹2199,10%,No
+ORD-00993,2026-06-25,Chennai,Books,Notebook pack,App,2,₹349,0%,No
+ORD-00994,2026-06-25,Delhi,Electronics,Smart watch,App,1,₹5999,10%,No
+ORD-00995,2026-06-26,Delhi,Books,Novel,Website,1,₹399,0%,No
+ORD-00996,2026-06-27,Chennai,Fashion,Denim jacket,App,1,₹2199,10%,No
+ORD-00997,2026-06-27,Chennai,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-00998,2026-06-27,Bangalore,Home,Table lamp,Website,2,₹1299,5%,No
+ORD-00999,2026-06-27,Bangalore,Electronics,Headphones,Store,1,₹2499,5%,No
+ORD-01000,2026-06-28,Bangalore,Fashion,Denim jacket,Website,3,₹2199,5%,No
+ORD-01001,2026-06-28,Chennai,Home,Mixer,Website,1,₹4299,0%,No
+ORD-01002,2026-06-28,Pune,Electronics,Keyboard,Store,2,₹1799,5%,No
+ORD-01003,2026-06-28,Bangalore,Fashion,Running shoes,Website,2,₹2999,15%,Yes
+ORD-01004,2026-06-28,Delhi,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01005,2026-06-28,Bangalore,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-01006,2026-06-28,Chennai,Fashion,Backpack,Store,2,₹1599,10%,No
+ORD-01007,2026-06-28,Mumbai,Fashion,Denim jacket,Store,1,₹2199,15%,No
+ORD-01008,2026-06-28,Mumbai,Electronics,Keyboard,Website,4,₹1799,0%,No
+ORD-01009,2026-06-29,Delhi,Home,Mixer,Website,1,₹4299,15%,No
+ORD-01010,2026-06-29,Mumbai,Books,Cookbook,Store,2,₹699,0%,No
+ORD-01011,2026-06-29,Mumbai,Books,Cookbook,Store,3,₹699,15%,No
+ORD-01012,2026-06-29,Hyderabad,Electronics,Headphones,Store,2,₹2499,0%,No
+ORD-01013,2026-06-29,Delhi,Electronics,Smart watch,Website,3,₹5999,0%,Yes
+ORD-01014,2026-06-29,Chennai,Books,Novel,App,2,₹399,15%,No
+ORD-01015,2026-06-29,Mumbai,Electronics,Keyboard,App,4,₹1799,0%,No
+ORD-01016,2026-06-30,Mumbai,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01017,2026-06-30,Mumbai,Home,Mixer,App,1,₹4299,5%,No
+ORD-01018,2026-06-30,Bangalore,Fashion,Backpack,App,1,₹1599,15%,No
+ORD-01019,2026-06-30,Mumbai,Fashion,Running shoes,Website,2,₹2999,10%,No
+ORD-01020,2026-06-30,Bangalore,Electronics,Keyboard,Store,2,₹1799,0%,No
+ORD-01021,2026-07-01,Chennai,Fashion,Backpack,Website,2,₹1599,15%,Yes
+ORD-01022,2026-07-01,Delhi,Home,Table lamp,App,2,₹1299,15%,No
+ORD-01023,2026-07-01,Chennai,Fashion,Running shoes,Website,2,₹2999,0%,No
+ORD-01024,2026-07-01,Delhi,Books,Novel,App,1,₹399,0%,No
+ORD-01025,2026-07-02,Bangalore,Home,Table lamp,App,1,₹1299,10%,No
+ORD-01026,2026-07-02,Chennai,Electronics,Smart watch,App,3,₹5999,0%,No
+ORD-01027,2026-07-02,Mumbai,Home,Cookware set,Store,1,₹3499,10%,No
+ORD-01028,2026-07-02,Mumbai,Fashion,Running shoes,Website,2,₹2999,10%,No
+ORD-01029,2026-07-02,Delhi,Electronics,Keyboard,Store,2,₹1799,10%,No
+ORD-01030,2026-07-02,Chennai,Fashion,Running shoes,Website,1,₹2999,15%,Yes
+ORD-01031,2026-07-02,Hyderabad,Electronics,Smart watch,App,2,₹5999,15%,No
+ORD-01032,2026-07-02,Delhi,Home,Cookware set,App,3,₹3499,15%,No
+ORD-01033,2026-07-02,Mumbai,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-01034,2026-07-02,Pune,Books,Cookbook,Website,2,₹699,15%,No
+ORD-01035,2026-07-02,Chennai,Fashion,Denim jacket,App,1,₹2199,5%,Yes
+ORD-01036,2026-07-03,Mumbai,Home,Cookware set,Website,4,₹3499,15%,No
+ORD-01037,2026-07-03,Hyderabad,Home,Cookware set,Website,2,₹3499,15%,No
+ORD-01038,2026-07-03,Mumbai,Books,Cookbook,Store,3,₹699,15%,No
+ORD-01039,2026-07-03,Bangalore,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-01040,2026-07-04,Bangalore,Home,Table lamp,App,1,₹1299,10%,No
+ORD-01041,2026-07-04,Hyderabad,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-01042,2026-07-04,Bangalore,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-01043,2026-07-04,Chennai,Books,Cookbook,Website,1,₹699,0%,No
+ORD-01044,2026-07-04,Bangalore,Electronics,Keyboard,Website,3,₹1799,10%,No
+ORD-01045,2026-07-05,Chennai,Fashion,Denim jacket,Store,1,₹2199,15%,Yes
+ORD-01046,2026-07-05,Hyderabad,Home,Cookware set,Store,1,₹3499,10%,No
+ORD-01047,2026-07-05,Bangalore,Home,Mixer,App,4,₹4299,0%,No
+ORD-01048,2026-07-05,Chennai,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01049,2026-07-05,Bangalore,Home,Table lamp,Website,2,₹1299,5%,No
+ORD-01050,2026-07-05,Bangalore,Electronics,Smart watch,Store,1,₹5999,15%,No
+ORD-01051,2026-07-05,Bangalore,Fashion,Denim jacket,App,2,₹2199,15%,No
+ORD-01052,2026-07-05,Mumbai,Home,Cookware set,App,2,₹3499,0%,No
+ORD-01053,2026-07-06,Bangalore,Fashion,Denim jacket,App,1,₹2199,10%,No
+ORD-01054,2026-07-06,Bangalore,Fashion,Running shoes,Store,1,₹2999,5%,No
+ORD-01055,2026-07-06,Hyderabad,Books,Cookbook,App,1,₹699,0%,Yes
+ORD-01056,2026-07-07,Pune,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01057,2026-07-07,Mumbai,Books,Notebook pack,App,1,₹349,15%,No
+ORD-01058,2026-07-07,Pune,Fashion,Backpack,Store,2,₹1599,0%,No
+ORD-01059,2026-07-07,Mumbai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-01060,2026-07-07,Pune,Books,Novel,Store,1,₹399,5%,No
+ORD-01061,2026-07-07,Mumbai,Fashion,Running shoes,Store,4,₹2999,0%,Yes
+ORD-01062,2026-07-08,Bangalore,Fashion,Backpack,App,1,₹1599,15%,No
+ORD-01063,2026-07-08,Mumbai,Home,Table lamp,App,1,₹1299,0%,No
+ORD-01064,2026-07-08,Pune,Home,Table lamp,App,1,₹1299,10%,No
+ORD-01065,2026-07-08,Mumbai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-01066,2026-07-08,Hyderabad,Electronics,Headphones,Website,2,₹2499,0%,No
+ORD-01067,2026-07-08,Mumbai,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-01068,2026-07-08,Mumbai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01069,2026-07-08,Mumbai,Fashion,Running shoes,Store,1,₹2999,15%,No
+ORD-01070,2026-07-08,Mumbai,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-01071,2026-07-08,Delhi,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-01072,2026-07-09,Chennai,Home,Cookware set,App,2,₹3499,10%,No
+ORD-01073,2026-07-09,Chennai,Books,Novel,Website,1,₹399,0%,No
+ORD-01074,2026-07-09,Bangalore,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01075,2026-07-09,Delhi,Books,Notebook pack,Website,2,₹349,0%,No
+ORD-01076,2026-07-09,Pune,Electronics,Smart watch,Website,3,₹5999,5%,No
+ORD-01077,2026-07-10,Chennai,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-01078,2026-07-10,Bangalore,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-01079,2026-07-10,Delhi,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-01080,2026-07-10,Bangalore,Fashion,Backpack,Store,2,₹1599,0%,No
+ORD-01081,2026-07-10,Delhi,Electronics,Smart watch,App,2,₹5999,15%,No
+ORD-01082,2026-07-10,Chennai,Books,Novel,Store,2,₹399,10%,No
+ORD-01083,2026-07-10,Mumbai,Fashion,Denim jacket,App,2,₹2199,15%,Yes
+ORD-01084,2026-07-11,Chennai,Fashion,Denim jacket,App,4,₹2199,5%,No
+ORD-01085,2026-07-11,Hyderabad,Books,Notebook pack,App,3,₹349,15%,No
+ORD-01086,2026-07-11,Bangalore,Electronics,Smart watch,App,1,₹5999,10%,No
+ORD-01087,2026-07-11,Hyderabad,Fashion,Running shoes,Website,2,₹2999,10%,No
+ORD-01088,2026-07-11,Pune,Home,Cookware set,App,3,₹3499,5%,No
+ORD-01089,2026-07-11,Hyderabad,Home,Cookware set,App,3,₹3499,15%,No
+ORD-01090,2026-07-11,Hyderabad,Home,Mixer,Website,1,₹4299,15%,No
+ORD-01091,2026-07-12,Delhi,Home,Table lamp,App,1,₹1299,10%,No
+ORD-01092,2026-07-12,Chennai,Fashion,Running shoes,App,1,₹2999,5%,Yes
+ORD-01093,2026-07-12,Hyderabad,Books,Notebook pack,App,1,₹349,0%,No
+ORD-01094,2026-07-12,Delhi,Home,Cookware set,App,1,₹3499,10%,No
+ORD-01095,2026-07-13,Bangalore,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01096,2026-07-13,Mumbai,Fashion,Denim jacket,Store,4,₹2199,0%,No
+ORD-01097,2026-07-13,Mumbai,Home,Table lamp,App,2,₹1299,0%,No
+ORD-01098,2026-07-14,Hyderabad,Fashion,Denim jacket,App,1,₹2199,0%,Yes
+ORD-01099,2026-07-14,Mumbai,Electronics,Keyboard,Website,2,₹1799,10%,No
+ORD-01100,2026-07-14,Mumbai,Electronics,Keyboard,App,2,₹1799,15%,No
+ORD-01101,2026-07-14,Bangalore,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-01102,2026-07-14,Hyderabad,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-01103,2026-07-14,Bangalore,Fashion,Denim jacket,Website,2,₹2199,0%,No
+ORD-01104,2026-07-14,Mumbai,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-01105,2026-07-14,Mumbai,Books,Notebook pack,App,1,₹349,15%,No
+ORD-01106,2026-07-15,Mumbai,Fashion,Backpack,Website,1,₹1599,15%,No
+ORD-01107,2026-07-15,Chennai,Home,Table lamp,App,1,₹1299,15%,No
+ORD-01108,2026-07-15,Chennai,Electronics,Smart watch,Website,1,₹5999,5%,No
+ORD-01109,2026-07-15,Bangalore,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-01110,2026-07-15,Mumbai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-01111,2026-07-15,Mumbai,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-01112,2026-07-15,Bangalore,Home,Table lamp,App,2,₹1299,0%,No
+ORD-01113,2026-07-15,Mumbai,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-01114,2026-07-15,Bangalore,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-01115,2026-07-15,Bangalore,Home,Table lamp,Website,1,₹1299,5%,No
+ORD-01116,2026-07-15,Bangalore,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-01117,2026-07-16,Mumbai,Home,Mixer,Website,1,₹4299,10%,No
+ORD-01118,2026-07-16,Bangalore,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-01119,2026-07-16,Hyderabad,Books,Cookbook,Website,2,₹699,0%,No
+ORD-01120,2026-07-16,Mumbai,Fashion,Running shoes,Website,1,₹2999,5%,No
+ORD-01121,2026-07-16,Mumbai,Home,Mixer,Website,4,₹4299,5%,No
+ORD-01122,2026-07-16,Pune,Books,Cookbook,Website,2,₹699,15%,No
+ORD-01123,2026-07-17,Bangalore,Electronics,Headphones,Store,1,₹2499,15%,No
+ORD-01124,2026-07-17,Chennai,Home,Mixer,Store,1,₹4299,0%,No
+ORD-01125,2026-07-17,Bangalore,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-01126,2026-07-17,Bangalore,Home,Mixer,App,1,₹4299,15%,No
+ORD-01127,2026-07-18,Mumbai,Home,Cookware set,App,2,₹3499,15%,No
+ORD-01128,2026-07-20,Chennai,Electronics,Smart watch,Website,3,₹5999,15%,No
+ORD-01129,2026-07-20,Bangalore,Fashion,Backpack,Website,2,₹1599,5%,No
+ORD-01130,2026-07-20,Delhi,Home,Mixer,Store,1,₹4299,0%,No
+ORD-01131,2026-07-21,Bangalore,Home,Cookware set,Store,1,₹3499,5%,No
+ORD-01132,2026-07-21,Delhi,Books,Novel,Website,1,₹399,5%,No
+ORD-01133,2026-07-21,Hyderabad,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-01134,2026-07-21,Delhi,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-01135,2026-07-22,Bangalore,Fashion,Backpack,Website,1,₹1599,5%,No
+ORD-01136,2026-07-22,Delhi,Home,Cookware set,Store,1,₹3499,10%,No
+ORD-01137,2026-07-22,Bangalore,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01138,2026-07-22,Delhi,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01139,2026-07-22,Pune,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01140,2026-07-23,Mumbai,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-01141,2026-07-23,Chennai,Books,Notebook pack,Website,1,₹349,15%,No
+ORD-01142,2026-07-23,Pune,Fashion,Denim jacket,Website,2,₹2199,0%,No
+ORD-01143,2026-07-23,Chennai,Home,Mixer,Store,1,₹4299,0%,No
+ORD-01144,2026-07-23,Chennai,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01145,2026-07-23,Pune,Fashion,Running shoes,Website,1,₹2999,10%,Yes
+ORD-01146,2026-07-23,Mumbai,Electronics,Smart watch,App,3,₹5999,0%,No
+ORD-01147,2026-07-24,Hyderabad,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-01148,2026-07-24,Mumbai,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-01149,2026-07-24,Delhi,Books,Notebook pack,Store,1,₹349,10%,No
+ORD-01150,2026-07-24,Bangalore,Home,Cookware set,App,1,₹3499,5%,No
+ORD-01151,2026-07-24,Bangalore,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01152,2026-07-24,Pune,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01153,2026-07-25,Bangalore,Electronics,Smart watch,Store,1,₹5999,15%,No
+ORD-01154,2026-07-25,Mumbai,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-01155,2026-07-25,Mumbai,Books,Cookbook,Website,1,₹699,10%,No
+ORD-01156,2026-07-25,Delhi,Fashion,Denim jacket,Store,1,₹2199,10%,No
+ORD-01157,2026-07-25,Chennai,Fashion,Running shoes,Store,4,₹2999,0%,No
+ORD-01158,2026-07-25,Hyderabad,Fashion,Backpack,Website,1,₹1599,15%,No
+ORD-01159,2026-07-26,Delhi,Fashion,Denim jacket,App,1,₹2199,5%,No
+ORD-01160,2026-07-26,Delhi,Home,Table lamp,Store,1,₹1299,5%,No
+ORD-01161,2026-07-26,Pune,Fashion,Backpack,Website,3,₹1599,15%,No
+ORD-01162,2026-07-26,Bangalore,Electronics,Headphones,Website,1,₹2499,10%,Yes
+ORD-01163,2026-07-26,Delhi,Books,Cookbook,Store,1,₹699,0%,Yes
+ORD-01164,2026-07-26,Pune,Electronics,Smart watch,Store,2,₹5999,0%,Yes
+ORD-01165,2026-07-26,Mumbai,Home,Mixer,App,1,₹4299,5%,No
+ORD-01166,2026-07-26,Mumbai,Books,Novel,App,2,₹399,10%,No
+ORD-01167,2026-07-26,Delhi,Electronics,Smart watch,App,3,₹5999,10%,No
+ORD-01168,2026-07-27,Delhi,Electronics,Headphones,Website,3,₹2499,5%,No
+ORD-01169,2026-07-27,Chennai,Home,Cookware set,Store,1,₹3499,15%,No
+ORD-01170,2026-07-27,Bangalore,Fashion,Running shoes,Website,1,₹2999,15%,Yes
+ORD-01171,2026-07-27,Chennai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-01172,2026-07-27,Bangalore,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-01173,2026-07-28,Delhi,Fashion,Backpack,App,4,₹1599,15%,No
+ORD-01174,2026-07-28,Pune,Books,Notebook pack,Store,1,₹349,15%,No
+ORD-01175,2026-07-28,Mumbai,Fashion,Running shoes,Website,1,₹2999,5%,No
+ORD-01176,2026-07-28,Bangalore,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-01177,2026-07-28,Chennai,Home,Mixer,App,1,₹4299,10%,No
+ORD-01178,2026-07-28,Bangalore,Books,Novel,App,1,₹399,5%,No
+ORD-01179,2026-07-28,Chennai,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01180,2026-07-29,Bangalore,Fashion,Denim jacket,Website,1,₹2199,15%,No
+ORD-01181,2026-07-29,Mumbai,Books,Novel,Website,2,₹399,10%,No
+ORD-01182,2026-07-29,Mumbai,Electronics,Keyboard,Website,1,₹1799,10%,No
+ORD-01183,2026-07-29,Delhi,Home,Cookware set,Website,1,₹3499,5%,No
+ORD-01184,2026-07-29,Hyderabad,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-01185,2026-07-29,Chennai,Fashion,Denim jacket,App,1,₹2199,15%,No
+ORD-01186,2026-07-29,Pune,Home,Table lamp,App,1,₹1299,15%,No
+ORD-01187,2026-07-29,Mumbai,Home,Mixer,Store,3,₹4299,5%,No
+ORD-01188,2026-07-30,Mumbai,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-01189,2026-07-30,Mumbai,Electronics,Headphones,App,1,₹2499,5%,No
+ORD-01190,2026-07-30,Pune,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-01191,2026-07-30,Mumbai,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-01192,2026-07-30,Chennai,Home,Mixer,Store,2,₹4299,10%,No
+ORD-01193,2026-07-30,Delhi,Fashion,Backpack,Website,2,₹1599,5%,No
+ORD-01194,2026-07-30,Hyderabad,Books,Cookbook,Store,1,₹699,10%,No
+ORD-01195,2026-07-30,Delhi,Fashion,Backpack,Store,1,₹1599,0%,Yes
+ORD-01196,2026-07-31,Mumbai,Fashion,Denim jacket,App,1,₹2199,5%,No
+ORD-01197,2026-07-31,Pune,Home,Table lamp,Store,1,₹1299,10%,No
+ORD-01198,2026-07-31,Bangalore,Home,Table lamp,App,1,₹1299,0%,No
+ORD-01199,2026-07-31,Bangalore,Electronics,Headphones,Website,3,₹2499,0%,No
+ORD-01200,2026-07-31,Bangalore,Fashion,Denim jacket,App,2,₹2199,5%,No
+ORD-01201,2026-08-01,Bangalore,Books,Notebook pack,App,1,₹349,10%,No
+ORD-01202,2026-08-01,Mumbai,Fashion,Running shoes,Store,4,₹2999,0%,No
+ORD-01203,2026-08-01,Delhi,Books,Cookbook,App,2,₹699,15%,No
+ORD-01204,2026-08-01,Delhi,Fashion,Denim jacket,App,2,₹2199,0%,Yes
+ORD-01205,2026-08-01,Bangalore,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-01206,2026-08-01,Delhi,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-01207,2026-08-01,Pune,Fashion,Denim jacket,Website,2,₹2199,0%,No
+ORD-01208,2026-08-01,Pune,Electronics,Smart watch,App,3,₹5999,0%,No
+ORD-01209,2026-08-01,Mumbai,Fashion,Running shoes,Store,2,₹2999,10%,No
+ORD-01210,2026-08-01,Delhi,Electronics,Keyboard,Website,1,₹1799,10%,No
+ORD-01211,2026-08-01,Pune,Electronics,Headphones,App,1,₹2499,5%,No
+ORD-01212,2026-08-01,Mumbai,Books,Notebook pack,Website,4,₹349,15%,No
+ORD-01213,2026-08-02,Mumbai,Home,Cookware set,App,4,₹3499,0%,No
+ORD-01214,2026-08-02,Delhi,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-01215,2026-08-02,Chennai,Fashion,Running shoes,Website,2,₹2999,0%,No
+ORD-01216,2026-08-02,Delhi,Electronics,Headphones,Website,3,₹2499,0%,No
+ORD-01217,2026-08-02,Chennai,Fashion,Denim jacket,Website,1,₹2199,10%,Yes
+ORD-01218,2026-08-02,Mumbai,Home,Table lamp,App,1,₹1299,15%,No
+ORD-01219,2026-08-02,Bangalore,Home,Mixer,Store,3,₹4299,0%,No
+ORD-01220,2026-08-02,Bangalore,Electronics,Keyboard,App,1,₹1799,5%,No
+ORD-01221,2026-08-02,Delhi,Home,Cookware set,App,4,₹3499,0%,No
+ORD-01222,2026-08-03,Delhi,Fashion,Backpack,Store,3,₹1599,15%,No
+ORD-01223,2026-08-03,Chennai,Home,Mixer,Store,2,₹4299,15%,No
+ORD-01224,2026-08-03,Pune,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01225,2026-08-03,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01226,2026-08-03,Delhi,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01227,2026-08-03,Hyderabad,Home,Mixer,Website,1,₹4299,15%,No
+ORD-01228,2026-08-03,Mumbai,Fashion,Running shoes,Store,1,₹2999,10%,No
+ORD-01229,2026-08-03,Chennai,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-01230,2026-08-03,Mumbai,Electronics,Headphones,Website,3,₹2499,0%,No
+ORD-01231,2026-08-03,Chennai,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-01232,2026-08-04,Delhi,Fashion,Running shoes,Website,4,₹2999,0%,No
+ORD-01233,2026-08-04,Mumbai,Home,Mixer,App,1,₹4299,15%,No
+ORD-01234,2026-08-04,Mumbai,Fashion,Running shoes,App,1,₹2999,15%,No
+ORD-01235,2026-08-04,Pune,Home,Mixer,Store,2,₹4299,0%,No
+ORD-01236,2026-08-04,Delhi,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-01237,2026-08-04,Mumbai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-01238,2026-08-04,Mumbai,Books,Notebook pack,Store,1,₹349,5%,No
+ORD-01239,2026-08-04,Delhi,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-01240,2026-08-04,Chennai,Home,Mixer,Website,1,₹4299,10%,No
+ORD-01241,2026-08-04,Bangalore,Fashion,Running shoes,App,3,₹2999,0%,Yes
+ORD-01242,2026-08-05,Chennai,Books,Cookbook,App,1,₹699,15%,No
+ORD-01243,2026-08-05,Hyderabad,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01244,2026-08-05,Chennai,Home,Cookware set,Store,1,₹3499,5%,No
+ORD-01245,2026-08-05,Mumbai,Home,Mixer,Website,1,₹4299,0%,No
+ORD-01246,2026-08-06,Bangalore,Electronics,Smart watch,Store,2,₹5999,5%,No
+ORD-01247,2026-08-06,Bangalore,Fashion,Backpack,App,1,₹1599,5%,No
+ORD-01248,2026-08-06,Delhi,Electronics,Keyboard,App,3,₹1799,15%,No
+ORD-01249,2026-08-06,Pune,Home,Mixer,Store,1,₹4299,0%,No
+ORD-01250,2026-08-06,Mumbai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01251,2026-08-06,Hyderabad,Books,Novel,Website,1,₹399,5%,No
+ORD-01252,2026-08-06,Mumbai,Electronics,Keyboard,App,3,₹1799,0%,No
+ORD-01253,2026-08-06,Mumbai,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01254,2026-08-06,Delhi,Home,Cookware set,Website,4,₹3499,10%,No
+ORD-01255,2026-08-07,Chennai,Electronics,Headphones,Store,1,₹2499,15%,No
+ORD-01256,2026-08-07,Pune,Books,Novel,Website,2,₹399,15%,Yes
+ORD-01257,2026-08-07,Mumbai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-01258,2026-08-07,Mumbai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-01259,2026-08-07,Delhi,Fashion,Backpack,Store,1,₹1599,15%,Yes
+ORD-01260,2026-08-07,Pune,Home,Table lamp,App,4,₹1299,10%,No
+ORD-01261,2026-08-07,Mumbai,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-01262,2026-08-07,Delhi,Fashion,Running shoes,App,1,₹2999,5%,No
+ORD-01263,2026-08-08,Pune,Books,Cookbook,Store,1,₹699,0%,No
+ORD-01264,2026-08-08,Mumbai,Home,Mixer,Store,1,₹4299,15%,No
+ORD-01265,2026-08-08,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01266,2026-08-08,Mumbai,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-01267,2026-08-09,Mumbai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01268,2026-08-09,Delhi,Books,Novel,Store,1,₹399,0%,No
+ORD-01269,2026-08-09,Pune,Fashion,Running shoes,App,1,₹2999,10%,No
+ORD-01270,2026-08-09,Hyderabad,Electronics,Smart watch,App,2,₹5999,10%,No
+ORD-01271,2026-08-09,Hyderabad,Home,Cookware set,Store,1,₹3499,5%,No
+ORD-01272,2026-08-09,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01273,2026-08-09,Mumbai,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01274,2026-08-10,Delhi,Home,Table lamp,Website,4,₹1299,15%,No
+ORD-01275,2026-08-10,Chennai,Electronics,Headphones,App,3,₹2499,0%,No
+ORD-01276,2026-08-10,Mumbai,Home,Cookware set,Store,2,₹3499,15%,No
+ORD-01277,2026-08-10,Delhi,Books,Notebook pack,Store,4,₹349,0%,No
+ORD-01278,2026-08-10,Mumbai,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01279,2026-08-11,Hyderabad,Fashion,Running shoes,Store,2,₹2999,0%,No
+ORD-01280,2026-08-11,Mumbai,Electronics,Keyboard,App,2,₹1799,10%,No
+ORD-01281,2026-08-11,Pune,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-01282,2026-08-11,Delhi,Books,Cookbook,Store,2,₹699,0%,No
+ORD-01283,2026-08-11,Mumbai,Books,Cookbook,Store,1,₹699,10%,No
+ORD-01284,2026-08-11,Delhi,Electronics,Smart watch,App,2,₹5999,15%,No
+ORD-01285,2026-08-11,Pune,Fashion,Backpack,App,1,₹1599,10%,Yes
+ORD-01286,2026-08-11,Mumbai,Home,Table lamp,App,1,₹1299,0%,No
+ORD-01287,2026-08-12,Mumbai,Electronics,Headphones,App,1,₹2499,15%,No
+ORD-01288,2026-08-12,Delhi,Home,Table lamp,Website,2,₹1299,10%,No
+ORD-01289,2026-08-12,Delhi,Books,Notebook pack,Website,1,₹349,15%,No
+ORD-01290,2026-08-12,Chennai,Home,Mixer,Store,2,₹4299,0%,No
+ORD-01291,2026-08-12,Bangalore,Fashion,Backpack,Store,1,₹1599,10%,No
+ORD-01292,2026-08-12,Mumbai,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-01293,2026-08-12,Bangalore,Fashion,Running shoes,Store,1,₹2999,10%,No
+ORD-01294,2026-08-13,Mumbai,Electronics,Headphones,Website,2,₹2499,0%,No
+ORD-01295,2026-08-13,Chennai,Books,Notebook pack,Website,1,₹349,10%,No
+ORD-01296,2026-08-13,Mumbai,Electronics,Headphones,Website,3,₹2499,5%,Yes
+ORD-01297,2026-08-13,Hyderabad,Books,Cookbook,Website,1,₹699,10%,No
+ORD-01298,2026-08-13,Hyderabad,Fashion,Backpack,Website,2,₹1599,0%,No
+ORD-01299,2026-08-13,Delhi,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-01300,2026-08-13,Bangalore,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01301,2026-08-13,Mumbai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01302,2026-08-14,Bangalore,Electronics,Keyboard,Website,3,₹1799,0%,No
+ORD-01303,2026-08-14,Mumbai,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-01304,2026-08-14,Chennai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01305,2026-08-14,Bangalore,Books,Cookbook,Website,1,₹699,0%,No
+ORD-01306,2026-08-14,Hyderabad,Books,Cookbook,Store,2,₹699,15%,No
+ORD-01307,2026-08-15,Delhi,Home,Table lamp,App,1,₹1299,0%,No
+ORD-01308,2026-08-15,Chennai,Books,Novel,Store,2,₹399,5%,No
+ORD-01309,2026-08-15,Mumbai,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01310,2026-08-15,Mumbai,Home,Mixer,App,1,₹4299,5%,No
+ORD-01311,2026-08-16,Bangalore,Fashion,Backpack,App,1,₹1599,15%,No
+ORD-01312,2026-08-16,Pune,Electronics,Headphones,App,2,₹2499,5%,No
+ORD-01313,2026-08-16,Mumbai,Fashion,Running shoes,Store,3,₹2999,5%,No
+ORD-01314,2026-08-16,Pune,Home,Cookware set,Store,1,₹3499,15%,No
+ORD-01315,2026-08-17,Delhi,Home,Table lamp,Store,1,₹1299,5%,No
+ORD-01316,2026-08-17,Mumbai,Home,Mixer,Store,2,₹4299,0%,No
+ORD-01317,2026-08-17,Hyderabad,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-01318,2026-08-17,Mumbai,Fashion,Running shoes,Website,2,₹2999,0%,No
+ORD-01319,2026-08-17,Mumbai,Home,Mixer,Website,1,₹4299,15%,No
+ORD-01320,2026-08-18,Mumbai,Books,Novel,App,2,₹399,0%,No
+ORD-01321,2026-08-18,Bangalore,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01322,2026-08-18,Delhi,Home,Table lamp,Website,3,₹1299,10%,No
+ORD-01323,2026-08-18,Chennai,Books,Cookbook,App,1,₹699,0%,No
+ORD-01324,2026-08-18,Mumbai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01325,2026-08-18,Bangalore,Fashion,Denim jacket,Website,1,₹2199,5%,No
+ORD-01326,2026-08-19,Bangalore,Books,Notebook pack,Store,1,₹349,15%,No
+ORD-01327,2026-08-19,Chennai,Fashion,Backpack,Website,2,₹1599,0%,No
+ORD-01328,2026-08-19,Chennai,Books,Cookbook,App,1,₹699,0%,No
+ORD-01329,2026-08-19,Delhi,Books,Novel,App,2,₹399,10%,No
+ORD-01330,2026-08-19,Delhi,Electronics,Headphones,Website,3,₹2499,10%,No
+ORD-01331,2026-08-19,Chennai,Electronics,Keyboard,Website,3,₹1799,5%,No
+ORD-01332,2026-08-19,Pune,Fashion,Backpack,Website,1,₹1599,5%,No
+ORD-01333,2026-08-19,Hyderabad,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-01334,2026-08-19,Chennai,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-01335,2026-08-20,Mumbai,Electronics,Headphones,Website,4,₹2499,0%,No
+ORD-01336,2026-08-20,Hyderabad,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01337,2026-08-20,Mumbai,Fashion,Denim jacket,Website,1,₹2199,15%,No
+ORD-01338,2026-08-20,Delhi,Electronics,Headphones,Website,1,₹2499,0%,Yes
+ORD-01339,2026-08-20,Mumbai,Fashion,Running shoes,App,1,₹2999,10%,No
+ORD-01340,2026-08-20,Bangalore,Books,Cookbook,Website,1,₹699,10%,No
+ORD-01341,2026-08-21,Hyderabad,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-01342,2026-08-21,Hyderabad,Fashion,Running shoes,App,1,₹2999,5%,No
+ORD-01343,2026-08-21,Mumbai,Fashion,Denim jacket,Website,2,₹2199,10%,Yes
+ORD-01344,2026-08-21,Mumbai,Electronics,Smart watch,Store,1,₹5999,5%,Yes
+ORD-01345,2026-08-22,Pune,Electronics,Keyboard,Website,1,₹1799,10%,No
+ORD-01346,2026-08-22,Pune,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-01347,2026-08-22,Bangalore,Electronics,Keyboard,App,3,₹1799,15%,No
+ORD-01348,2026-08-22,Bangalore,Home,Cookware set,Website,1,₹3499,10%,No
+ORD-01349,2026-08-22,Mumbai,Electronics,Smart watch,Store,3,₹5999,5%,No
+ORD-01350,2026-08-23,Bangalore,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-01351,2026-08-23,Hyderabad,Home,Cookware set,Store,2,₹3499,0%,No
+ORD-01352,2026-08-23,Mumbai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01353,2026-08-24,Bangalore,Fashion,Running shoes,Website,3,₹2999,0%,Yes
+ORD-01354,2026-08-24,Delhi,Home,Mixer,App,3,₹4299,10%,No
+ORD-01355,2026-08-24,Delhi,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-01356,2026-08-24,Hyderabad,Books,Notebook pack,Store,1,₹349,10%,No
+ORD-01357,2026-08-24,Mumbai,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-01358,2026-08-24,Chennai,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-01359,2026-08-25,Delhi,Home,Mixer,App,2,₹4299,15%,No
+ORD-01360,2026-08-25,Chennai,Fashion,Running shoes,Website,3,₹2999,5%,No
+ORD-01361,2026-08-25,Bangalore,Electronics,Smart watch,App,1,₹5999,10%,No
+ORD-01362,2026-08-26,Delhi,Books,Notebook pack,App,1,₹349,5%,No
+ORD-01363,2026-08-26,Pune,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-01364,2026-08-26,Delhi,Home,Cookware set,App,1,₹3499,15%,No
+ORD-01365,2026-08-26,Chennai,Home,Mixer,App,1,₹4299,5%,No
+ORD-01366,2026-08-26,Mumbai,Books,Novel,Store,1,₹399,0%,No
+ORD-01367,2026-08-27,Mumbai,Fashion,Backpack,Website,1,₹1599,0%,Yes
+ORD-01368,2026-08-27,Chennai,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-01369,2026-08-27,Bangalore,Electronics,Headphones,Website,2,₹2499,5%,No
+ORD-01370,2026-08-27,Chennai,Books,Notebook pack,App,1,₹349,0%,No
+ORD-01371,2026-08-28,Bangalore,Fashion,Running shoes,Website,2,₹2999,15%,No
+ORD-01372,2026-08-28,Mumbai,Books,Cookbook,Website,1,₹699,0%,No
+ORD-01373,2026-08-28,Mumbai,Home,Mixer,App,2,₹4299,10%,No
+ORD-01374,2026-08-28,Pune,Fashion,Backpack,Store,1,₹1599,15%,No
+ORD-01375,2026-08-28,Hyderabad,Books,Notebook pack,Store,2,₹349,0%,No
+ORD-01376,2026-08-28,Pune,Home,Table lamp,Website,1,₹1299,15%,No
+ORD-01377,2026-08-28,Bangalore,Books,Notebook pack,Store,3,₹349,0%,No
+ORD-01378,2026-08-28,Delhi,Electronics,Keyboard,App,3,₹1799,0%,No
+ORD-01379,2026-08-29,Bangalore,Electronics,Keyboard,Store,2,₹1799,0%,No
+ORD-01380,2026-08-29,Mumbai,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-01381,2026-08-29,Hyderabad,Home,Mixer,App,2,₹4299,10%,No
+ORD-01382,2026-08-29,Bangalore,Fashion,Backpack,App,1,₹1599,0%,Yes
+ORD-01383,2026-08-29,Bangalore,Books,Cookbook,Store,2,₹699,0%,Yes
+ORD-01384,2026-08-29,Delhi,Books,Cookbook,Website,4,₹699,0%,No
+ORD-01385,2026-08-29,Mumbai,Home,Mixer,Store,1,₹4299,10%,No
+ORD-01386,2026-08-29,Hyderabad,Fashion,Running shoes,Website,2,₹2999,10%,No
+ORD-01387,2026-08-30,Delhi,Electronics,Keyboard,App,4,₹1799,15%,No
+ORD-01388,2026-08-30,Chennai,Books,Novel,App,2,₹399,5%,No
+ORD-01389,2026-08-30,Bangalore,Books,Cookbook,App,1,₹699,10%,No
+ORD-01390,2026-08-30,Pune,Home,Mixer,Website,3,₹4299,10%,No
+ORD-01391,2026-08-30,Chennai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-01392,2026-08-30,Mumbai,Books,Novel,Website,4,₹399,10%,No
+ORD-01393,2026-08-30,Mumbai,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-01394,2026-08-30,Chennai,Electronics,Smart watch,App,1,₹5999,15%,Yes
+ORD-01395,2026-08-30,Mumbai,Fashion,Running shoes,Website,2,₹2999,10%,No
+ORD-01396,2026-08-31,Delhi,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-01397,2026-08-31,Mumbai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-01398,2026-08-31,Delhi,Fashion,Backpack,Website,1,₹1599,5%,No
+ORD-01399,2026-08-31,Chennai,Home,Mixer,Store,1,₹4299,0%,No
+ORD-01400,2026-08-31,Bangalore,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01401,2026-09-01,Bangalore,Fashion,Backpack,Store,2,₹1599,5%,No
+ORD-01402,2026-09-01,Bangalore,Electronics,Keyboard,Website,1,₹1799,10%,No
+ORD-01403,2026-09-01,Mumbai,Home,Table lamp,Website,2,₹1299,10%,No
+ORD-01404,2026-09-01,Mumbai,Home,Table lamp,Store,1,₹1299,10%,No
+ORD-01405,2026-09-01,Mumbai,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-01406,2026-09-01,Pune,Home,Mixer,App,2,₹4299,0%,No
+ORD-01407,2026-09-01,Bangalore,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-01408,2026-09-01,Bangalore,Electronics,Smart watch,App,1,₹5999,10%,No
+ORD-01409,2026-09-01,Mumbai,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-01410,2026-09-02,Delhi,Home,Mixer,App,3,₹4299,10%,No
+ORD-01411,2026-09-02,Mumbai,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-01412,2026-09-02,Hyderabad,Fashion,Denim jacket,App,1,₹2199,0%,Yes
+ORD-01413,2026-09-02,Hyderabad,Electronics,Keyboard,Store,2,₹1799,15%,No
+ORD-01414,2026-09-02,Bangalore,Fashion,Backpack,Store,2,₹1599,15%,No
+ORD-01415,2026-09-02,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01416,2026-09-02,Mumbai,Books,Novel,Store,1,₹399,0%,No
+ORD-01417,2026-09-03,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01418,2026-09-03,Bangalore,Electronics,Keyboard,App,3,₹1799,5%,No
+ORD-01419,2026-09-03,Delhi,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-01420,2026-09-03,Mumbai,Books,Cookbook,App,3,₹699,0%,No
+ORD-01421,2026-09-03,Bangalore,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-01422,2026-09-03,Chennai,Home,Table lamp,App,1,₹1299,0%,No
+ORD-01423,2026-09-03,Mumbai,Books,Novel,App,1,₹399,0%,No
+ORD-01424,2026-09-03,Hyderabad,Electronics,Headphones,App,1,₹2499,10%,Yes
+ORD-01425,2026-09-03,Bangalore,Electronics,Smart watch,Website,3,₹5999,0%,No
+ORD-01426,2026-09-03,Chennai,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01427,2026-09-03,Chennai,Books,Novel,Store,1,₹399,0%,No
+ORD-01428,2026-09-03,Bangalore,Electronics,Keyboard,Store,2,₹1799,0%,Yes
+ORD-01429,2026-09-04,Mumbai,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-01430,2026-09-04,Chennai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-01431,2026-09-04,Bangalore,Home,Mixer,App,1,₹4299,0%,No
+ORD-01432,2026-09-04,Pune,Home,Cookware set,App,1,₹3499,15%,No
+ORD-01433,2026-09-04,Mumbai,Electronics,Keyboard,Website,3,₹1799,15%,No
+ORD-01434,2026-09-04,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01435,2026-09-04,Pune,Electronics,Headphones,Store,2,₹2499,15%,No
+ORD-01436,2026-09-04,Mumbai,Home,Cookware set,Website,4,₹3499,15%,No
+ORD-01437,2026-09-04,Pune,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-01438,2026-09-04,Bangalore,Home,Mixer,Store,1,₹4299,0%,No
+ORD-01439,2026-09-04,Mumbai,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-01440,2026-09-04,Bangalore,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01441,2026-09-04,Hyderabad,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-01442,2026-09-05,Pune,Fashion,Running shoes,Website,2,₹2999,5%,No
+ORD-01443,2026-09-05,Hyderabad,Books,Cookbook,Website,1,₹699,0%,No
+ORD-01444,2026-09-05,Pune,Fashion,Running shoes,Website,1,₹2999,10%,No
+ORD-01445,2026-09-05,Delhi,Home,Cookware set,Website,2,₹3499,10%,No
+ORD-01446,2026-09-05,Delhi,Electronics,Headphones,App,3,₹2499,0%,No
+ORD-01447,2026-09-06,Delhi,Electronics,Headphones,Store,3,₹2499,10%,No
+ORD-01448,2026-09-06,Delhi,Home,Cookware set,Store,2,₹3499,0%,No
+ORD-01449,2026-09-06,Bangalore,Fashion,Denim jacket,Store,2,₹2199,0%,No
+ORD-01450,2026-09-06,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01451,2026-09-06,Pune,Electronics,Smart watch,Store,1,₹5999,5%,No
+ORD-01452,2026-09-06,Pune,Books,Novel,Website,1,₹399,15%,No
+ORD-01453,2026-09-06,Bangalore,Fashion,Denim jacket,Website,2,₹2199,10%,No
+ORD-01454,2026-09-07,Mumbai,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-01455,2026-09-07,Chennai,Electronics,Headphones,Website,3,₹2499,15%,No
+ORD-01456,2026-09-07,Chennai,Fashion,Running shoes,App,1,₹2999,0%,Yes
+ORD-01457,2026-09-07,Delhi,Home,Table lamp,App,1,₹1299,10%,No
+ORD-01458,2026-09-07,Bangalore,Books,Novel,Website,1,₹399,0%,No
+ORD-01459,2026-09-07,Bangalore,Fashion,Running shoes,App,4,₹2999,0%,Yes
+ORD-01460,2026-09-07,Bangalore,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-01461,2026-09-07,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01462,2026-09-07,Pune,Books,Novel,Store,1,₹399,0%,No
+ORD-01463,2026-09-07,Hyderabad,Home,Table lamp,App,1,₹1299,0%,No
+ORD-01464,2026-09-08,Chennai,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01465,2026-09-08,Mumbai,Electronics,Keyboard,App,1,₹1799,10%,No
+ORD-01466,2026-09-08,Pune,Electronics,Keyboard,Website,1,₹1799,5%,No
+ORD-01467,2026-09-08,Delhi,Electronics,Keyboard,Website,1,₹1799,10%,No
+ORD-01468,2026-09-08,Hyderabad,Electronics,Smart watch,Website,4,₹5999,0%,No
+ORD-01469,2026-09-08,Delhi,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-01470,2026-09-08,Mumbai,Home,Cookware set,App,3,₹3499,0%,No
+ORD-01471,2026-09-08,Bangalore,Fashion,Backpack,App,2,₹1599,10%,No
+ORD-01472,2026-09-08,Pune,Fashion,Denim jacket,Website,1,₹2199,10%,Yes
+ORD-01473,2026-09-08,Delhi,Fashion,Denim jacket,Website,3,₹2199,10%,No
+ORD-01474,2026-09-08,Mumbai,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01475,2026-09-09,Pune,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01476,2026-09-09,Pune,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01477,2026-09-09,Chennai,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-01478,2026-09-09,Delhi,Fashion,Backpack,App,2,₹1599,5%,No
+ORD-01479,2026-09-09,Bangalore,Home,Table lamp,Store,2,₹1299,0%,No
+ORD-01480,2026-09-10,Mumbai,Books,Novel,Website,1,₹399,0%,No
+ORD-01481,2026-09-10,Pune,Fashion,Denim jacket,Website,1,₹2199,15%,No
+ORD-01482,2026-09-10,Pune,Electronics,Keyboard,App,1,₹1799,10%,No
+ORD-01483,2026-09-10,Bangalore,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01484,2026-09-10,Chennai,Electronics,Keyboard,App,1,₹1799,10%,No
+ORD-01485,2026-09-10,Mumbai,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-01486,2026-09-11,Hyderabad,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-01487,2026-09-11,Hyderabad,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-01488,2026-09-11,Mumbai,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01489,2026-09-11,Bangalore,Fashion,Backpack,Website,2,₹1599,10%,Yes
+ORD-01490,2026-09-11,Delhi,Books,Notebook pack,Website,1,₹349,0%,No
+ORD-01491,2026-09-11,Mumbai,Electronics,Keyboard,Store,1,₹1799,15%,Yes
+ORD-01492,2026-09-12,Pune,Electronics,Smart watch,Website,1,₹5999,5%,No
+ORD-01493,2026-09-12,Delhi,Books,Notebook pack,App,1,₹349,15%,No
+ORD-01494,2026-09-12,Chennai,Home,Table lamp,App,3,₹1299,0%,No
+ORD-01495,2026-09-12,Pune,Fashion,Backpack,Website,3,₹1599,15%,No
+ORD-01496,2026-09-12,Pune,Fashion,Backpack,App,2,₹1599,0%,No
+ORD-01497,2026-09-13,Delhi,Home,Mixer,Website,4,₹4299,15%,No
+ORD-01498,2026-09-13,Mumbai,Fashion,Running shoes,Website,2,₹2999,10%,No
+ORD-01499,2026-09-13,Chennai,Electronics,Headphones,Website,3,₹2499,5%,No
+ORD-01500,2026-09-13,Delhi,Home,Mixer,Website,2,₹4299,0%,No
+ORD-01501,2026-09-13,Hyderabad,Books,Notebook pack,App,1,₹349,5%,No
+ORD-01502,2026-09-13,Hyderabad,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-01503,2026-09-13,Chennai,Electronics,Keyboard,App,1,₹1799,15%,No
+ORD-01504,2026-09-13,Bangalore,Fashion,Denim jacket,App,2,₹2199,0%,No
+ORD-01505,2026-09-13,Chennai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-01506,2026-09-13,Chennai,Fashion,Backpack,App,2,₹1599,0%,No
+ORD-01507,2026-09-14,Chennai,Home,Mixer,App,4,₹4299,5%,No
+ORD-01508,2026-09-14,Hyderabad,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01509,2026-09-14,Chennai,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-01510,2026-09-14,Hyderabad,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01511,2026-09-14,Bangalore,Fashion,Denim jacket,Website,4,₹2199,10%,Yes
+ORD-01512,2026-09-14,Bangalore,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-01513,2026-09-14,Delhi,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01514,2026-09-14,Mumbai,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-01515,2026-09-14,Delhi,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01516,2026-09-14,Mumbai,Home,Table lamp,App,2,₹1299,15%,No
+ORD-01517,2026-09-15,Hyderabad,Fashion,Denim jacket,Website,3,₹2199,5%,No
+ORD-01518,2026-09-15,Hyderabad,Fashion,Backpack,Website,2,₹1599,5%,No
+ORD-01519,2026-09-15,Delhi,Home,Mixer,Store,3,₹4299,0%,No
+ORD-01520,2026-09-15,Mumbai,Books,Cookbook,App,1,₹699,15%,No
+ORD-01521,2026-09-15,Hyderabad,Electronics,Keyboard,App,1,₹1799,10%,No
+ORD-01522,2026-09-15,Hyderabad,Electronics,Keyboard,App,1,₹1799,15%,No
+ORD-01523,2026-09-15,Chennai,Fashion,Running shoes,App,2,₹2999,15%,No
+ORD-01524,2026-09-15,Bangalore,Fashion,Backpack,Store,1,₹1599,5%,No
+ORD-01525,2026-09-15,Bangalore,Home,Table lamp,Website,2,₹1299,10%,No
+ORD-01526,2026-09-16,Mumbai,Electronics,Headphones,App,3,₹2499,15%,No
+ORD-01527,2026-09-16,Bangalore,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-01528,2026-09-16,Bangalore,Electronics,Smart watch,Website,1,₹5999,15%,No
+ORD-01529,2026-09-16,Chennai,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-01530,2026-09-16,Mumbai,Books,Cookbook,Website,3,₹699,5%,No
+ORD-01531,2026-09-16,Mumbai,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-01532,2026-09-16,Mumbai,Home,Cookware set,Website,4,₹3499,5%,No
+ORD-01533,2026-09-17,Delhi,Fashion,Backpack,App,1,₹1599,5%,No
+ORD-01534,2026-09-17,Pune,Home,Mixer,Website,2,₹4299,15%,No
+ORD-01535,2026-09-17,Bangalore,Home,Mixer,Website,1,₹4299,15%,No
+ORD-01536,2026-09-17,Bangalore,Electronics,Smart watch,Store,2,₹5999,10%,No
+ORD-01537,2026-09-17,Delhi,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-01538,2026-09-17,Mumbai,Fashion,Backpack,Website,3,₹1599,5%,No
+ORD-01539,2026-09-17,Delhi,Fashion,Denim jacket,App,1,₹2199,5%,No
+ORD-01540,2026-09-18,Mumbai,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-01541,2026-09-18,Hyderabad,Fashion,Backpack,App,3,₹1599,0%,Yes
+ORD-01542,2026-09-18,Mumbai,Home,Table lamp,App,2,₹1299,0%,No
+ORD-01543,2026-09-18,Bangalore,Fashion,Backpack,Store,2,₹1599,15%,No
+ORD-01544,2026-09-18,Bangalore,Home,Mixer,Website,3,₹4299,15%,No
+ORD-01545,2026-09-19,Bangalore,Home,Table lamp,Store,1,₹1299,10%,No
+ORD-01546,2026-09-19,Delhi,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-01547,2026-09-19,Chennai,Books,Novel,Website,2,₹399,5%,No
+ORD-01548,2026-09-19,Chennai,Home,Table lamp,App,3,₹1299,0%,No
+ORD-01549,2026-09-19,Mumbai,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-01550,2026-09-19,Hyderabad,Fashion,Backpack,Store,1,₹1599,10%,Yes
+ORD-01551,2026-09-19,Chennai,Books,Notebook pack,App,1,₹349,0%,No
+ORD-01552,2026-09-19,Bangalore,Electronics,Keyboard,Website,2,₹1799,10%,No
+ORD-01553,2026-09-20,Bangalore,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-01554,2026-09-20,Pune,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-01555,2026-09-20,Bangalore,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-01556,2026-09-20,Chennai,Home,Mixer,Store,4,₹4299,5%,No
+ORD-01557,2026-09-20,Bangalore,Fashion,Denim jacket,App,2,₹2199,10%,No
+ORD-01558,2026-09-20,Chennai,Fashion,Backpack,Website,4,₹1599,0%,No
+ORD-01559,2026-09-20,Delhi,Books,Notebook pack,Store,1,₹349,5%,No
+ORD-01560,2026-09-20,Delhi,Home,Cookware set,App,3,₹3499,15%,Yes
+ORD-01561,2026-09-21,Mumbai,Fashion,Running shoes,Website,2,₹2999,0%,No
+ORD-01562,2026-09-21,Bangalore,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-01563,2026-09-21,Chennai,Books,Notebook pack,App,1,₹349,15%,No
+ORD-01564,2026-09-21,Chennai,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-01565,2026-09-21,Hyderabad,Books,Cookbook,App,1,₹699,5%,No
+ORD-01566,2026-09-21,Bangalore,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-01567,2026-09-21,Chennai,Electronics,Keyboard,App,1,₹1799,15%,Yes
+ORD-01568,2026-09-21,Delhi,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-01569,2026-09-21,Mumbai,Home,Table lamp,Store,1,₹1299,10%,No
+ORD-01570,2026-09-21,Bangalore,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01571,2026-09-22,Hyderabad,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-01572,2026-09-22,Bangalore,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-01573,2026-09-22,Mumbai,Fashion,Running shoes,Website,1,₹2999,0%,Yes
+ORD-01574,2026-09-22,Bangalore,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-01575,2026-09-22,Chennai,Fashion,Running shoes,Website,1,₹2999,0%,Yes
+ORD-01576,2026-09-22,Bangalore,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-01577,2026-09-22,Chennai,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-01578,2026-09-22,Hyderabad,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-01579,2026-09-22,Bangalore,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-01580,2026-09-23,Bangalore,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-01581,2026-09-23,Hyderabad,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-01582,2026-09-23,Mumbai,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-01583,2026-09-23,Mumbai,Fashion,Running shoes,Store,1,₹2999,5%,No
+ORD-01584,2026-09-23,Delhi,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01585,2026-09-23,Chennai,Fashion,Running shoes,Website,1,₹2999,5%,No
+ORD-01586,2026-09-24,Hyderabad,Fashion,Denim jacket,App,2,₹2199,5%,Yes
+ORD-01587,2026-09-24,Chennai,Home,Mixer,Website,1,₹4299,15%,No
+ORD-01588,2026-09-24,Bangalore,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-01589,2026-09-24,Hyderabad,Fashion,Backpack,Website,1,₹1599,5%,Yes
+ORD-01590,2026-09-24,Bangalore,Home,Cookware set,Store,1,₹3499,5%,No
+ORD-01591,2026-09-24,Pune,Home,Cookware set,Website,2,₹3499,10%,No
+ORD-01592,2026-09-24,Hyderabad,Home,Cookware set,Store,2,₹3499,10%,No
+ORD-01593,2026-09-25,Chennai,Home,Cookware set,Store,4,₹3499,15%,No
+ORD-01594,2026-09-25,Hyderabad,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-01595,2026-09-25,Bangalore,Fashion,Running shoes,App,1,₹2999,15%,Yes
+ORD-01596,2026-09-25,Hyderabad,Home,Cookware set,Store,3,₹3499,0%,No
+ORD-01597,2026-09-25,Delhi,Books,Notebook pack,Website,1,₹349,15%,No
+ORD-01598,2026-09-26,Hyderabad,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-01599,2026-09-26,Mumbai,Home,Mixer,Store,1,₹4299,5%,No
+ORD-01600,2026-09-26,Mumbai,Fashion,Running shoes,Website,4,₹2999,15%,No
+ORD-01601,2026-09-26,Delhi,Home,Table lamp,Website,1,₹1299,0%,Yes
+ORD-01602,2026-09-26,Mumbai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-01603,2026-09-26,Bangalore,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-01604,2026-09-26,Mumbai,Fashion,Denim jacket,Store,1,₹2199,5%,No
+ORD-01605,2026-09-26,Chennai,Home,Table lamp,App,1,₹1299,10%,No
+ORD-01606,2026-09-26,Mumbai,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-01607,2026-09-27,Mumbai,Books,Novel,App,2,₹399,10%,No
+ORD-01608,2026-09-27,Mumbai,Home,Cookware set,Store,1,₹3499,5%,Yes
+ORD-01609,2026-09-27,Hyderabad,Fashion,Denim jacket,Website,1,₹2199,15%,No
+ORD-01610,2026-09-27,Chennai,Home,Cookware set,App,1,₹3499,10%,No
+ORD-01611,2026-09-27,Pune,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-01612,2026-09-27,Chennai,Home,Mixer,App,1,₹4299,10%,No
+ORD-01613,2026-09-28,Hyderabad,Home,Mixer,App,1,₹4299,0%,No
+ORD-01614,2026-09-28,Mumbai,Books,Cookbook,Store,1,₹699,15%,No
+ORD-01615,2026-09-28,Mumbai,Electronics,Smart watch,Website,3,₹5999,0%,Yes
+ORD-01616,2026-09-28,Bangalore,Electronics,Headphones,Website,2,₹2499,0%,No
+ORD-01617,2026-09-29,Mumbai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-01618,2026-09-29,Bangalore,Fashion,Running shoes,Store,4,₹2999,0%,No
+ORD-01619,2026-09-29,Mumbai,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01620,2026-09-29,Chennai,Books,Novel,App,3,₹399,0%,No
+ORD-01621,2026-09-29,Hyderabad,Fashion,Running shoes,App,1,₹2999,10%,Yes
+ORD-01622,2026-09-29,Bangalore,Fashion,Running shoes,Store,1,₹2999,15%,No
+ORD-01623,2026-09-29,Chennai,Electronics,Smart watch,App,2,₹5999,5%,No
+ORD-01624,2026-09-29,Bangalore,Fashion,Running shoes,Website,2,₹2999,10%,No
+ORD-01625,2026-09-29,Delhi,Fashion,Running shoes,App,1,₹2999,15%,No
+ORD-01626,2026-09-30,Mumbai,Fashion,Denim jacket,App,1,₹2199,15%,No
+ORD-01627,2026-09-30,Hyderabad,Home,Mixer,Website,1,₹4299,0%,No
+ORD-01628,2026-09-30,Bangalore,Electronics,Headphones,Store,2,₹2499,0%,No
+ORD-01629,2026-09-30,Mumbai,Fashion,Running shoes,App,1,₹2999,15%,No
+ORD-01630,2026-09-30,Delhi,Books,Notebook pack,Website,1,₹349,10%,No
+ORD-01631,2026-10-01,Chennai,Fashion,Running shoes,Store,4,₹2999,10%,No
+ORD-01632,2026-10-01,Bangalore,Fashion,Backpack,Store,1,₹1599,10%,No
+ORD-01633,2026-10-01,Bangalore,Electronics,Keyboard,Website,2,₹1799,15%,No
+ORD-01634,2026-10-01,Pune,Books,Novel,App,3,₹399,10%,No
+ORD-01635,2026-10-01,Delhi,Fashion,Running shoes,Store,1,₹2999,10%,Yes
+ORD-01636,2026-10-01,Bangalore,Books,Cookbook,App,1,₹699,0%,No
+ORD-01637,2026-10-01,Bangalore,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01638,2026-10-01,Chennai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-01639,2026-10-01,Hyderabad,Fashion,Running shoes,Website,2,₹2999,0%,Yes
+ORD-01640,2026-10-01,Hyderabad,Electronics,Smart watch,App,3,₹5999,0%,No
+ORD-01641,2026-10-01,Pune,Books,Notebook pack,Website,1,₹349,10%,No
+ORD-01642,2026-10-01,Bangalore,Fashion,Denim jacket,Store,4,₹2199,0%,No
+ORD-01643,2026-10-02,Delhi,Electronics,Smart watch,Store,1,₹5999,10%,Yes
+ORD-01644,2026-10-02,Bangalore,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-01645,2026-10-02,Bangalore,Books,Novel,Website,3,₹399,0%,No
+ORD-01646,2026-10-02,Pune,Home,Table lamp,App,1,₹1299,0%,No
+ORD-01647,2026-10-02,Mumbai,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-01648,2026-10-02,Bangalore,Home,Mixer,App,1,₹4299,0%,No
+ORD-01649,2026-10-02,Delhi,Books,Novel,App,1,₹399,10%,No
+ORD-01650,2026-10-02,Bangalore,Home,Mixer,Store,3,₹4299,15%,No
+ORD-01651,2026-10-02,Bangalore,Home,Cookware set,Website,1,₹3499,15%,No
+ORD-01652,2026-10-03,Delhi,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01653,2026-10-03,Delhi,Books,Novel,App,2,₹399,0%,No
+ORD-01654,2026-10-03,Delhi,Books,Novel,App,1,₹399,0%,No
+ORD-01655,2026-10-03,Delhi,Electronics,Smart watch,App,3,₹5999,15%,No
+ORD-01656,2026-10-03,Bangalore,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-01657,2026-10-03,Mumbai,Fashion,Running shoes,Website,1,₹2999,15%,No
+ORD-01658,2026-10-03,Mumbai,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-01659,2026-10-03,Mumbai,Fashion,Running shoes,App,3,₹2999,0%,No
+ORD-01660,2026-10-03,Mumbai,Home,Cookware set,Store,2,₹3499,15%,No
+ORD-01661,2026-10-03,Mumbai,Electronics,Headphones,Store,1,₹2499,10%,No
+ORD-01662,2026-10-03,Chennai,Books,Cookbook,Website,1,₹699,10%,No
+ORD-01663,2026-10-03,Hyderabad,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01664,2026-10-04,Chennai,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-01665,2026-10-04,Delhi,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-01666,2026-10-04,Hyderabad,Fashion,Backpack,App,1,₹1599,15%,No
+ORD-01667,2026-10-04,Mumbai,Electronics,Smart watch,Store,1,₹5999,5%,No
+ORD-01668,2026-10-04,Mumbai,Books,Notebook pack,App,1,₹349,0%,No
+ORD-01669,2026-10-04,Pune,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-01670,2026-10-04,Delhi,Fashion,Running shoes,Website,4,₹2999,0%,No
+ORD-01671,2026-10-05,Delhi,Electronics,Smart watch,Store,1,₹5999,15%,No
+ORD-01672,2026-10-05,Bangalore,Fashion,Running shoes,Website,1,₹2999,15%,No
+ORD-01673,2026-10-05,Delhi,Books,Cookbook,Store,1,₹699,5%,No
+ORD-01674,2026-10-05,Bangalore,Books,Novel,App,3,₹399,0%,No
+ORD-01675,2026-10-05,Hyderabad,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-01676,2026-10-05,Bangalore,Home,Table lamp,Store,2,₹1299,5%,No
+ORD-01677,2026-10-05,Mumbai,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-01678,2026-10-05,Bangalore,Home,Cookware set,Website,1,₹3499,5%,No
+ORD-01679,2026-10-06,Hyderabad,Home,Cookware set,Store,1,₹3499,5%,No
+ORD-01680,2026-10-06,Delhi,Home,Mixer,Website,1,₹4299,10%,No
+ORD-01681,2026-10-06,Chennai,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-01682,2026-10-06,Pune,Home,Cookware set,Store,4,₹3499,15%,No
+ORD-01683,2026-10-06,Delhi,Home,Mixer,Website,1,₹4299,15%,No
+ORD-01684,2026-10-06,Hyderabad,Electronics,Keyboard,Store,3,₹1799,0%,No
+ORD-01685,2026-10-06,Delhi,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-01686,2026-10-06,Delhi,Electronics,Keyboard,Website,3,₹1799,5%,No
+ORD-01687,2026-10-06,Delhi,Home,Table lamp,Website,3,₹1299,5%,No
+ORD-01688,2026-10-06,Pune,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01689,2026-10-06,Hyderabad,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01690,2026-10-07,Chennai,Fashion,Running shoes,App,1,₹2999,5%,No
+ORD-01691,2026-10-07,Hyderabad,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01692,2026-10-07,Chennai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01693,2026-10-07,Delhi,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-01694,2026-10-07,Chennai,Home,Mixer,Website,3,₹4299,15%,No
+ORD-01695,2026-10-07,Pune,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-01696,2026-10-07,Hyderabad,Electronics,Keyboard,Website,1,₹1799,10%,No
+ORD-01697,2026-10-07,Pune,Electronics,Headphones,App,1,₹2499,5%,No
+ORD-01698,2026-10-07,Delhi,Fashion,Running shoes,App,2,₹2999,0%,No
+ORD-01699,2026-10-07,Pune,Home,Table lamp,Website,2,₹1299,10%,No
+ORD-01700,2026-10-07,Delhi,Electronics,Headphones,Website,4,₹2499,0%,No
+ORD-01701,2026-10-07,Chennai,Fashion,Backpack,App,1,₹1599,10%,Yes
+ORD-01702,2026-10-07,Bangalore,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-01703,2026-10-07,Hyderabad,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01704,2026-10-07,Mumbai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01705,2026-10-08,Bangalore,Fashion,Denim jacket,App,1,₹2199,5%,No
+ORD-01706,2026-10-08,Bangalore,Books,Notebook pack,App,1,₹349,0%,No
+ORD-01707,2026-10-08,Bangalore,Books,Notebook pack,App,2,₹349,5%,No
+ORD-01708,2026-10-08,Bangalore,Fashion,Backpack,Website,1,₹1599,15%,Yes
+ORD-01709,2026-10-08,Delhi,Electronics,Smart watch,Website,2,₹5999,15%,No
+ORD-01710,2026-10-08,Delhi,Electronics,Smart watch,Website,1,₹5999,15%,No
+ORD-01711,2026-10-08,Hyderabad,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01712,2026-10-08,Bangalore,Home,Mixer,Website,2,₹4299,0%,No
+ORD-01713,2026-10-08,Bangalore,Home,Mixer,App,1,₹4299,15%,No
+ORD-01714,2026-10-08,Bangalore,Electronics,Smart watch,Store,2,₹5999,0%,No
+ORD-01715,2026-10-08,Delhi,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-01716,2026-10-08,Mumbai,Fashion,Running shoes,Website,2,₹2999,5%,No
+ORD-01717,2026-10-08,Mumbai,Fashion,Running shoes,Website,2,₹2999,10%,No
+ORD-01718,2026-10-09,Hyderabad,Books,Cookbook,Website,1,₹699,15%,No
+ORD-01719,2026-10-09,Bangalore,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-01720,2026-10-09,Chennai,Fashion,Running shoes,Website,1,₹2999,10%,No
+ORD-01721,2026-10-09,Mumbai,Fashion,Running shoes,Website,3,₹2999,0%,No
+ORD-01722,2026-10-09,Pune,Fashion,Running shoes,Store,2,₹2999,15%,No
+ORD-01723,2026-10-09,Hyderabad,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-01724,2026-10-09,Pune,Books,Cookbook,Store,3,₹699,0%,No
+ORD-01725,2026-10-09,Chennai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01726,2026-10-09,Bangalore,Electronics,Headphones,Store,3,₹2499,0%,No
+ORD-01727,2026-10-09,Delhi,Books,Cookbook,Website,1,₹699,10%,No
+ORD-01728,2026-10-10,Delhi,Electronics,Smart watch,Store,1,₹5999,5%,No
+ORD-01729,2026-10-10,Bangalore,Electronics,Keyboard,App,1,₹1799,15%,No
+ORD-01730,2026-10-10,Mumbai,Books,Notebook pack,Website,1,₹349,10%,No
+ORD-01731,2026-10-10,Chennai,Fashion,Denim jacket,Website,2,₹2199,10%,Yes
+ORD-01732,2026-10-10,Chennai,Fashion,Backpack,Store,4,₹1599,0%,No
+ORD-01733,2026-10-10,Mumbai,Electronics,Smart watch,Website,3,₹5999,10%,No
+ORD-01734,2026-10-10,Chennai,Electronics,Smart watch,App,1,₹5999,10%,No
+ORD-01735,2026-10-10,Bangalore,Home,Table lamp,Website,4,₹1299,0%,No
+ORD-01736,2026-10-10,Bangalore,Books,Novel,Website,3,₹399,5%,No
+ORD-01737,2026-10-10,Delhi,Home,Mixer,Store,1,₹4299,0%,No
+ORD-01738,2026-10-10,Delhi,Books,Notebook pack,App,1,₹349,0%,Yes
+ORD-01739,2026-10-11,Bangalore,Books,Novel,App,1,₹399,0%,No
+ORD-01740,2026-10-11,Hyderabad,Books,Cookbook,Store,1,₹699,10%,No
+ORD-01741,2026-10-11,Hyderabad,Electronics,Keyboard,Website,4,₹1799,0%,No
+ORD-01742,2026-10-11,Pune,Home,Mixer,Website,3,₹4299,10%,No
+ORD-01743,2026-10-11,Bangalore,Fashion,Denim jacket,Store,1,₹2199,15%,No
+ORD-01744,2026-10-11,Chennai,Electronics,Smart watch,Website,2,₹5999,10%,No
+ORD-01745,2026-10-11,Bangalore,Home,Mixer,App,1,₹4299,5%,No
+ORD-01746,2026-10-11,Bangalore,Fashion,Running shoes,App,2,₹2999,5%,No
+ORD-01747,2026-10-11,Delhi,Books,Novel,Website,3,₹399,5%,No
+ORD-01748,2026-10-11,Hyderabad,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01749,2026-10-12,Delhi,Fashion,Backpack,Store,1,₹1599,10%,No
+ORD-01750,2026-10-12,Chennai,Fashion,Backpack,Store,1,₹1599,15%,No
+ORD-01751,2026-10-12,Mumbai,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-01752,2026-10-12,Mumbai,Home,Table lamp,App,3,₹1299,10%,No
+ORD-01753,2026-10-12,Mumbai,Home,Mixer,Store,2,₹4299,15%,No
+ORD-01754,2026-10-12,Bangalore,Home,Cookware set,Website,3,₹3499,0%,No
+ORD-01755,2026-10-12,Chennai,Electronics,Keyboard,App,2,₹1799,0%,Yes
+ORD-01756,2026-10-12,Mumbai,Books,Cookbook,Website,4,₹699,5%,No
+ORD-01757,2026-10-12,Chennai,Electronics,Smart watch,App,3,₹5999,0%,No
+ORD-01758,2026-10-12,Chennai,Home,Cookware set,App,2,₹3499,5%,No
+ORD-01759,2026-10-12,Mumbai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-01760,2026-10-12,Bangalore,Fashion,Backpack,Website,2,₹1599,0%,No
+ORD-01761,2026-10-12,Mumbai,Home,Mixer,App,1,₹4299,10%,No
+ORD-01762,2026-10-13,Hyderabad,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01763,2026-10-13,Mumbai,Fashion,Denim jacket,App,1,₹2199,10%,No
+ORD-01764,2026-10-13,Hyderabad,Electronics,Keyboard,App,1,₹1799,5%,No
+ORD-01765,2026-10-13,Pune,Electronics,Smart watch,App,3,₹5999,0%,No
+ORD-01766,2026-10-13,Bangalore,Fashion,Denim jacket,Store,1,₹2199,15%,No
+ORD-01767,2026-10-14,Bangalore,Fashion,Running shoes,App,2,₹2999,10%,No
+ORD-01768,2026-10-14,Bangalore,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-01769,2026-10-14,Bangalore,Home,Cookware set,App,1,₹3499,5%,No
+ORD-01770,2026-10-14,Bangalore,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01771,2026-10-14,Mumbai,Home,Mixer,Website,2,₹4299,15%,No
+ORD-01772,2026-10-14,Delhi,Fashion,Denim jacket,Website,4,₹2199,0%,No
+ORD-01773,2026-10-15,Chennai,Fashion,Backpack,Store,2,₹1599,0%,No
+ORD-01774,2026-10-15,Delhi,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-01775,2026-10-15,Mumbai,Home,Table lamp,App,1,₹1299,10%,No
+ORD-01776,2026-10-15,Hyderabad,Fashion,Backpack,Website,1,₹1599,15%,No
+ORD-01777,2026-10-15,Chennai,Fashion,Denim jacket,App,1,₹2199,5%,No
+ORD-01778,2026-10-15,Chennai,Home,Mixer,Store,1,₹4299,0%,No
+ORD-01779,2026-10-15,Mumbai,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-01780,2026-10-15,Bangalore,Fashion,Denim jacket,Store,3,₹2199,0%,Yes
+ORD-01781,2026-10-15,Delhi,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-01782,2026-10-16,Delhi,Home,Mixer,App,1,₹4299,5%,No
+ORD-01783,2026-10-16,Delhi,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-01784,2026-10-16,Mumbai,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-01785,2026-10-16,Delhi,Fashion,Running shoes,Website,2,₹2999,15%,No
+ORD-01786,2026-10-16,Bangalore,Fashion,Denim jacket,App,4,₹2199,10%,No
+ORD-01787,2026-10-16,Delhi,Home,Mixer,App,3,₹4299,0%,No
+ORD-01788,2026-10-16,Mumbai,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-01789,2026-10-16,Hyderabad,Electronics,Headphones,Store,1,₹2499,10%,No
+ORD-01790,2026-10-16,Chennai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01791,2026-10-16,Mumbai,Books,Novel,Website,2,₹399,0%,No
+ORD-01792,2026-10-16,Mumbai,Electronics,Headphones,Website,3,₹2499,5%,No
+ORD-01793,2026-10-16,Chennai,Electronics,Headphones,Website,1,₹2499,10%,No
+ORD-01794,2026-10-16,Chennai,Books,Novel,Store,1,₹399,15%,No
+ORD-01795,2026-10-16,Chennai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01796,2026-10-16,Pune,Books,Novel,App,1,₹399,0%,No
+ORD-01797,2026-10-17,Hyderabad,Books,Novel,Store,2,₹399,0%,No
+ORD-01798,2026-10-17,Mumbai,Fashion,Denim jacket,App,1,₹2199,10%,No
+ORD-01799,2026-10-17,Mumbai,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-01800,2026-10-17,Bangalore,Home,Table lamp,App,2,₹1299,5%,No
+ORD-01801,2026-10-17,Chennai,Home,Mixer,Store,2,₹4299,0%,No
+ORD-01802,2026-10-17,Bangalore,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-01803,2026-10-17,Bangalore,Fashion,Denim jacket,App,2,₹2199,15%,No
+ORD-01804,2026-10-17,Chennai,Fashion,Running shoes,Website,3,₹2999,0%,Yes
+ORD-01805,2026-10-18,Mumbai,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01806,2026-10-18,Bangalore,Home,Table lamp,Website,3,₹1299,0%,No
+ORD-01807,2026-10-18,Delhi,Home,Mixer,App,1,₹4299,0%,No
+ORD-01808,2026-10-18,Mumbai,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-01809,2026-10-18,Hyderabad,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-01810,2026-10-18,Mumbai,Books,Cookbook,Store,2,₹699,0%,No
+ORD-01811,2026-10-19,Bangalore,Electronics,Smart watch,App,4,₹5999,0%,No
+ORD-01812,2026-10-19,Bangalore,Home,Mixer,Website,1,₹4299,5%,No
+ORD-01813,2026-10-19,Bangalore,Books,Cookbook,Store,1,₹699,0%,No
+ORD-01814,2026-10-19,Bangalore,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-01815,2026-10-19,Bangalore,Books,Notebook pack,App,1,₹349,5%,No
+ORD-01816,2026-10-19,Mumbai,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-01817,2026-10-19,Delhi,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-01818,2026-10-19,Pune,Electronics,Headphones,Website,2,₹2499,15%,No
+ORD-01819,2026-10-19,Chennai,Fashion,Backpack,Store,2,₹1599,0%,No
+ORD-01820,2026-10-19,Mumbai,Electronics,Smart watch,App,4,₹5999,0%,No
+ORD-01821,2026-10-19,Pune,Books,Notebook pack,Website,1,₹349,0%,No
+ORD-01822,2026-10-19,Hyderabad,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-01823,2026-10-20,Chennai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-01824,2026-10-20,Chennai,Electronics,Smart watch,App,3,₹5999,0%,No
+ORD-01825,2026-10-20,Bangalore,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-01826,2026-10-20,Pune,Home,Cookware set,Website,1,₹3499,5%,No
+ORD-01827,2026-10-20,Mumbai,Books,Novel,Website,2,₹399,10%,Yes
+ORD-01828,2026-10-20,Chennai,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-01829,2026-10-20,Bangalore,Electronics,Smart watch,Store,2,₹5999,5%,No
+ORD-01830,2026-10-20,Chennai,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01831,2026-10-20,Hyderabad,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-01832,2026-10-20,Bangalore,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-01833,2026-10-21,Mumbai,Home,Mixer,Store,3,₹4299,0%,No
+ORD-01834,2026-10-21,Mumbai,Fashion,Running shoes,App,2,₹2999,10%,No
+ORD-01835,2026-10-21,Mumbai,Fashion,Running shoes,Store,2,₹2999,0%,Yes
+ORD-01836,2026-10-21,Mumbai,Home,Mixer,Store,2,₹4299,15%,No
+ORD-01837,2026-10-21,Pune,Home,Mixer,Website,1,₹4299,0%,No
+ORD-01838,2026-10-21,Chennai,Electronics,Smart watch,Website,2,₹5999,10%,No
+ORD-01839,2026-10-21,Delhi,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-01840,2026-10-21,Delhi,Fashion,Backpack,Website,1,₹1599,15%,No
+ORD-01841,2026-10-21,Chennai,Home,Mixer,App,4,₹4299,15%,No
+ORD-01842,2026-10-21,Delhi,Fashion,Denim jacket,Website,2,₹2199,0%,No
+ORD-01843,2026-10-22,Pune,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-01844,2026-10-22,Mumbai,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-01845,2026-10-22,Chennai,Books,Notebook pack,App,4,₹349,0%,No
+ORD-01846,2026-10-22,Pune,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-01847,2026-10-22,Hyderabad,Fashion,Denim jacket,App,4,₹2199,0%,No
+ORD-01848,2026-10-22,Mumbai,Fashion,Denim jacket,Store,1,₹2199,0%,Yes
+ORD-01849,2026-10-22,Mumbai,Electronics,Smart watch,Store,1,₹5999,0%,Yes
+ORD-01850,2026-10-22,Mumbai,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-01851,2026-10-22,Pune,Electronics,Keyboard,Store,3,₹1799,0%,No
+ORD-01852,2026-10-22,Chennai,Fashion,Denim jacket,Website,1,₹2199,15%,Yes
+ORD-01853,2026-10-22,Delhi,Home,Cookware set,Store,1,₹3499,10%,No
+ORD-01854,2026-10-22,Mumbai,Fashion,Running shoes,App,3,₹2999,0%,Yes
+ORD-01855,2026-10-23,Pune,Fashion,Backpack,Store,2,₹1599,5%,No
+ORD-01856,2026-10-23,Chennai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-01857,2026-10-23,Bangalore,Home,Mixer,App,1,₹4299,0%,No
+ORD-01858,2026-10-23,Mumbai,Fashion,Backpack,Website,3,₹1599,10%,No
+ORD-01859,2026-10-23,Hyderabad,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01860,2026-10-23,Delhi,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01861,2026-10-23,Pune,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-01862,2026-10-23,Mumbai,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-01863,2026-10-24,Mumbai,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-01864,2026-10-24,Chennai,Electronics,Headphones,Website,4,₹2499,0%,No
+ORD-01865,2026-10-24,Bangalore,Home,Mixer,Website,1,₹4299,0%,No
+ORD-01866,2026-10-24,Mumbai,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-01867,2026-10-24,Mumbai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01868,2026-10-24,Mumbai,Home,Cookware set,Store,2,₹3499,0%,No
+ORD-01869,2026-10-24,Delhi,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01870,2026-10-24,Hyderabad,Electronics,Keyboard,Website,3,₹1799,5%,No
+ORD-01871,2026-10-24,Pune,Fashion,Running shoes,Website,2,₹2999,0%,Yes
+ORD-01872,2026-10-25,Hyderabad,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-01873,2026-10-25,Pune,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01874,2026-10-25,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01875,2026-10-25,Bangalore,Fashion,Denim jacket,Store,3,₹2199,0%,No
+ORD-01876,2026-10-25,Hyderabad,Fashion,Backpack,App,3,₹1599,15%,No
+ORD-01877,2026-10-25,Mumbai,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-01878,2026-10-25,Chennai,Electronics,Headphones,App,3,₹2499,15%,No
+ORD-01879,2026-10-25,Mumbai,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-01880,2026-10-25,Pune,Home,Mixer,App,1,₹4299,15%,No
+ORD-01881,2026-10-25,Bangalore,Home,Cookware set,App,3,₹3499,0%,No
+ORD-01882,2026-10-25,Bangalore,Home,Cookware set,App,3,₹3499,5%,No
+ORD-01883,2026-10-25,Mumbai,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-01884,2026-10-25,Chennai,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-01885,2026-10-26,Delhi,Home,Mixer,Store,1,₹4299,0%,No
+ORD-01886,2026-10-26,Chennai,Home,Mixer,Store,3,₹4299,10%,No
+ORD-01887,2026-10-26,Mumbai,Electronics,Keyboard,Store,2,₹1799,0%,Yes
+ORD-01888,2026-10-26,Pune,Electronics,Keyboard,Store,4,₹1799,5%,No
+ORD-01889,2026-10-26,Mumbai,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-01890,2026-10-26,Bangalore,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-01891,2026-10-26,Pune,Fashion,Backpack,Website,2,₹1599,10%,No
+ORD-01892,2026-10-26,Mumbai,Fashion,Running shoes,App,1,₹2999,5%,No
+ORD-01893,2026-10-26,Mumbai,Fashion,Denim jacket,App,3,₹2199,0%,No
+ORD-01894,2026-10-26,Bangalore,Fashion,Denim jacket,Website,3,₹2199,10%,No
+ORD-01895,2026-10-27,Bangalore,Electronics,Headphones,App,1,₹2499,0%,Yes
+ORD-01896,2026-10-27,Bangalore,Books,Novel,App,3,₹399,0%,No
+ORD-01897,2026-10-27,Mumbai,Books,Cookbook,Website,2,₹699,0%,No
+ORD-01898,2026-10-27,Mumbai,Home,Table lamp,Website,3,₹1299,15%,No
+ORD-01899,2026-10-27,Delhi,Home,Cookware set,Store,1,₹3499,10%,No
+ORD-01900,2026-10-27,Mumbai,Fashion,Denim jacket,Store,3,₹2199,5%,No
+ORD-01901,2026-10-27,Bangalore,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-01902,2026-10-27,Pune,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01903,2026-10-27,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01904,2026-10-27,Delhi,Home,Mixer,Website,3,₹4299,5%,No
+ORD-01905,2026-10-28,Bangalore,Fashion,Backpack,Website,2,₹1599,0%,No
+ORD-01906,2026-10-28,Bangalore,Electronics,Smart watch,Website,2,₹5999,5%,No
+ORD-01907,2026-10-28,Chennai,Home,Cookware set,Store,1,₹3499,15%,No
+ORD-01908,2026-10-28,Mumbai,Home,Mixer,Website,3,₹4299,5%,No
+ORD-01909,2026-10-29,Bangalore,Fashion,Running shoes,App,1,₹2999,0%,Yes
+ORD-01910,2026-10-29,Mumbai,Fashion,Running shoes,Website,1,₹2999,0%,Yes
+ORD-01911,2026-10-29,Chennai,Electronics,Keyboard,App,1,₹1799,10%,No
+ORD-01912,2026-10-29,Bangalore,Fashion,Running shoes,Website,1,₹2999,10%,No
+ORD-01913,2026-10-29,Bangalore,Books,Novel,App,3,₹399,0%,No
+ORD-01914,2026-10-29,Chennai,Books,Notebook pack,Website,2,₹349,15%,No
+ORD-01915,2026-10-29,Chennai,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-01916,2026-10-29,Hyderabad,Electronics,Headphones,App,2,₹2499,10%,No
+ORD-01917,2026-10-29,Hyderabad,Fashion,Denim jacket,App,1,₹2199,15%,No
+ORD-01918,2026-10-29,Hyderabad,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-01919,2026-10-29,Mumbai,Home,Cookware set,Store,2,₹3499,10%,No
+ORD-01920,2026-10-29,Pune,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-01921,2026-10-29,Chennai,Fashion,Denim jacket,Store,1,₹2199,5%,No
+ORD-01922,2026-10-29,Chennai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01923,2026-10-30,Mumbai,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-01924,2026-10-30,Bangalore,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01925,2026-10-30,Bangalore,Electronics,Keyboard,Website,1,₹1799,10%,No
+ORD-01926,2026-10-30,Mumbai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01927,2026-10-30,Chennai,Fashion,Running shoes,Store,1,₹2999,0%,Yes
+ORD-01928,2026-10-30,Bangalore,Electronics,Keyboard,Website,3,₹1799,15%,No
+ORD-01929,2026-10-30,Mumbai,Home,Table lamp,Website,1,₹1299,15%,No
+ORD-01930,2026-10-30,Chennai,Electronics,Smart watch,Website,1,₹5999,5%,No
+ORD-01931,2026-10-30,Delhi,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-01932,2026-10-30,Hyderabad,Fashion,Denim jacket,App,3,₹2199,5%,No
+ORD-01933,2026-10-30,Hyderabad,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-01934,2026-10-31,Mumbai,Books,Notebook pack,Store,3,₹349,0%,No
+ORD-01935,2026-10-31,Bangalore,Fashion,Denim jacket,App,1,₹2199,5%,No
+ORD-01936,2026-10-31,Mumbai,Electronics,Keyboard,Website,3,₹1799,10%,No
+ORD-01937,2026-10-31,Bangalore,Home,Table lamp,Website,1,₹1299,10%,No
+ORD-01938,2026-10-31,Bangalore,Books,Cookbook,App,1,₹699,15%,No
+ORD-01939,2026-10-31,Delhi,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-01940,2026-10-31,Chennai,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-01941,2026-10-31,Chennai,Electronics,Headphones,App,1,₹2499,5%,No
+ORD-01942,2026-10-31,Bangalore,Books,Notebook pack,Store,3,₹349,5%,No
+ORD-01943,2026-10-31,Delhi,Home,Table lamp,Website,4,₹1299,0%,No
+ORD-01944,2026-10-31,Hyderabad,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-01945,2026-10-31,Delhi,Books,Notebook pack,Website,1,₹349,0%,No
+ORD-01946,2026-10-31,Mumbai,Electronics,Headphones,Website,3,₹2499,10%,No
+ORD-01947,2026-10-31,Delhi,Electronics,Headphones,Store,2,₹2499,5%,No
+ORD-01948,2026-10-31,Mumbai,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-01949,2026-10-31,Bangalore,Fashion,Denim jacket,Website,2,₹2199,0%,Yes
+ORD-01950,2026-10-31,Mumbai,Electronics,Smart watch,Website,3,₹5999,15%,No
+ORD-01951,2026-11-01,Bangalore,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01952,2026-11-01,Hyderabad,Electronics,Smart watch,Website,1,₹5999,0%,Yes
+ORD-01953,2026-11-01,Pune,Home,Table lamp,App,2,₹1299,0%,No
+ORD-01954,2026-11-01,Mumbai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01955,2026-11-01,Delhi,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-01956,2026-11-01,Mumbai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01957,2026-11-01,Delhi,Home,Mixer,Website,1,₹4299,5%,No
+ORD-01958,2026-11-01,Delhi,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-01959,2026-11-01,Hyderabad,Fashion,Denim jacket,App,1,₹2199,0%,Yes
+ORD-01960,2026-11-01,Delhi,Electronics,Keyboard,App,1,₹1799,5%,No
+ORD-01961,2026-11-01,Pune,Home,Mixer,Store,1,₹4299,5%,No
+ORD-01962,2026-11-02,Mumbai,Fashion,Running shoes,Website,1,₹2999,10%,No
+ORD-01963,2026-11-02,Pune,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-01964,2026-11-02,Bangalore,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-01965,2026-11-02,Chennai,Electronics,Headphones,Website,2,₹2499,15%,No
+ORD-01966,2026-11-02,Bangalore,Home,Table lamp,App,1,₹1299,15%,No
+ORD-01967,2026-11-02,Mumbai,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-01968,2026-11-02,Pune,Books,Cookbook,Website,2,₹699,0%,Yes
+ORD-01969,2026-11-02,Delhi,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-01970,2026-11-02,Chennai,Home,Table lamp,Store,2,₹1299,0%,No
+ORD-01971,2026-11-02,Chennai,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01972,2026-11-02,Delhi,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01973,2026-11-02,Chennai,Books,Cookbook,App,1,₹699,15%,No
+ORD-01974,2026-11-02,Chennai,Home,Mixer,App,4,₹4299,10%,No
+ORD-01975,2026-11-02,Delhi,Books,Cookbook,App,1,₹699,0%,No
+ORD-01976,2026-11-02,Pune,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-01977,2026-11-02,Hyderabad,Electronics,Smart watch,Website,1,₹5999,15%,No
+ORD-01978,2026-11-03,Chennai,Electronics,Headphones,App,2,₹2499,0%,Yes
+ORD-01979,2026-11-03,Bangalore,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01980,2026-11-03,Hyderabad,Electronics,Smart watch,Store,1,₹5999,10%,No
+ORD-01981,2026-11-03,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-01982,2026-11-03,Delhi,Home,Mixer,Store,1,₹4299,0%,No
+ORD-01983,2026-11-03,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-01984,2026-11-04,Bangalore,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01985,2026-11-04,Pune,Fashion,Backpack,Website,1,₹1599,15%,No
+ORD-01986,2026-11-04,Hyderabad,Books,Novel,Website,1,₹399,0%,No
+ORD-01987,2026-11-04,Bangalore,Fashion,Running shoes,Website,1,₹2999,0%,No
+ORD-01988,2026-11-04,Pune,Fashion,Backpack,App,1,₹1599,15%,Yes
+ORD-01989,2026-11-04,Bangalore,Electronics,Headphones,Website,2,₹2499,0%,No
+ORD-01990,2026-11-04,Chennai,Fashion,Backpack,App,1,₹1599,5%,No
+ORD-01991,2026-11-05,Mumbai,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-01992,2026-11-05,Mumbai,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-01993,2026-11-05,Bangalore,Fashion,Running shoes,Website,3,₹2999,15%,No
+ORD-01994,2026-11-05,Mumbai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-01995,2026-11-05,Mumbai,Fashion,Running shoes,App,4,₹2999,15%,No
+ORD-01996,2026-11-05,Bangalore,Home,Cookware set,App,1,₹3499,0%,No
+ORD-01997,2026-11-05,Bangalore,Electronics,Headphones,Store,2,₹2499,0%,No
+ORD-01998,2026-11-06,Chennai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-01999,2026-11-06,Delhi,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-02000,2026-11-06,Mumbai,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-02001,2026-11-06,Mumbai,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-02002,2026-11-06,Delhi,Electronics,Headphones,App,2,₹2499,0%,No
+ORD-02003,2026-11-06,Bangalore,Fashion,Denim jacket,Store,2,₹2199,0%,No
+ORD-02004,2026-11-06,Delhi,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-02005,2026-11-06,Mumbai,Home,Table lamp,Website,1,₹1299,15%,No
+ORD-02006,2026-11-07,Bangalore,Electronics,Headphones,Website,4,₹2499,0%,No
+ORD-02007,2026-11-07,Hyderabad,Books,Novel,Website,1,₹399,5%,No
+ORD-02008,2026-11-07,Hyderabad,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-02009,2026-11-07,Delhi,Home,Cookware set,Website,1,₹3499,15%,No
+ORD-02010,2026-11-07,Bangalore,Electronics,Keyboard,Store,3,₹1799,0%,No
+ORD-02011,2026-11-07,Chennai,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-02012,2026-11-07,Hyderabad,Home,Mixer,App,1,₹4299,5%,No
+ORD-02013,2026-11-07,Chennai,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-02014,2026-11-07,Mumbai,Fashion,Running shoes,App,2,₹2999,15%,No
+ORD-02015,2026-11-07,Pune,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-02016,2026-11-07,Pune,Home,Mixer,App,2,₹4299,0%,No
+ORD-02017,2026-11-07,Bangalore,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-02018,2026-11-07,Bangalore,Books,Cookbook,Website,4,₹699,0%,No
+ORD-02019,2026-11-08,Bangalore,Fashion,Running shoes,Website,2,₹2999,0%,No
+ORD-02020,2026-11-08,Bangalore,Home,Cookware set,Website,3,₹3499,0%,No
+ORD-02021,2026-11-08,Mumbai,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-02022,2026-11-08,Chennai,Fashion,Denim jacket,App,4,₹2199,15%,No
+ORD-02023,2026-11-08,Mumbai,Books,Notebook pack,Store,2,₹349,0%,Yes
+ORD-02024,2026-11-08,Bangalore,Home,Cookware set,App,3,₹3499,0%,No
+ORD-02025,2026-11-08,Chennai,Electronics,Keyboard,App,1,₹1799,15%,No
+ORD-02026,2026-11-08,Hyderabad,Fashion,Denim jacket,Website,1,₹2199,5%,No
+ORD-02027,2026-11-08,Hyderabad,Home,Cookware set,Store,1,₹3499,10%,No
+ORD-02028,2026-11-09,Mumbai,Fashion,Denim jacket,App,1,₹2199,5%,No
+ORD-02029,2026-11-09,Mumbai,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-02030,2026-11-09,Chennai,Electronics,Headphones,Store,1,₹2499,5%,No
+ORD-02031,2026-11-09,Bangalore,Home,Cookware set,Store,2,₹3499,0%,No
+ORD-02032,2026-11-09,Mumbai,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-02033,2026-11-09,Chennai,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-02034,2026-11-09,Hyderabad,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-02035,2026-11-09,Mumbai,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-02036,2026-11-09,Hyderabad,Home,Table lamp,App,1,₹1299,15%,Yes
+ORD-02037,2026-11-09,Hyderabad,Fashion,Backpack,Website,3,₹1599,5%,Yes
+ORD-02038,2026-11-09,Bangalore,Home,Table lamp,App,2,₹1299,0%,No
+ORD-02039,2026-11-09,Hyderabad,Electronics,Headphones,Website,1,₹2499,10%,No
+ORD-02040,2026-11-09,Hyderabad,Home,Table lamp,Website,1,₹1299,15%,No
+ORD-02041,2026-11-10,Hyderabad,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-02042,2026-11-10,Bangalore,Books,Cookbook,Website,3,₹699,5%,No
+ORD-02043,2026-11-10,Bangalore,Electronics,Smart watch,App,2,₹5999,10%,No
+ORD-02044,2026-11-10,Delhi,Fashion,Denim jacket,Website,4,₹2199,15%,Yes
+ORD-02045,2026-11-10,Mumbai,Books,Novel,Website,1,₹399,0%,No
+ORD-02046,2026-11-10,Bangalore,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-02047,2026-11-10,Delhi,Home,Mixer,Website,1,₹4299,15%,No
+ORD-02048,2026-11-11,Chennai,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-02049,2026-11-11,Delhi,Home,Table lamp,Website,1,₹1299,5%,No
+ORD-02050,2026-11-11,Chennai,Home,Table lamp,App,4,₹1299,5%,No
+ORD-02051,2026-11-11,Mumbai,Books,Cookbook,Website,3,₹699,0%,No
+ORD-02052,2026-11-11,Mumbai,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-02053,2026-11-11,Hyderabad,Fashion,Denim jacket,App,1,₹2199,0%,Yes
+ORD-02054,2026-11-11,Delhi,Fashion,Backpack,Website,2,₹1599,5%,No
+ORD-02055,2026-11-11,Bangalore,Home,Mixer,Store,1,₹4299,15%,No
+ORD-02056,2026-11-11,Bangalore,Electronics,Keyboard,App,1,₹1799,5%,No
+ORD-02057,2026-11-11,Pune,Books,Novel,Store,1,₹399,10%,No
+ORD-02058,2026-11-11,Hyderabad,Books,Notebook pack,Store,4,₹349,15%,No
+ORD-02059,2026-11-11,Hyderabad,Books,Novel,Website,2,₹399,10%,No
+ORD-02060,2026-11-11,Chennai,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-02061,2026-11-12,Bangalore,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-02062,2026-11-12,Hyderabad,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-02063,2026-11-12,Mumbai,Fashion,Running shoes,App,1,₹2999,5%,Yes
+ORD-02064,2026-11-12,Delhi,Home,Cookware set,App,1,₹3499,0%,No
+ORD-02065,2026-11-12,Bangalore,Electronics,Keyboard,App,1,₹1799,5%,No
+ORD-02066,2026-11-13,Mumbai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-02067,2026-11-13,Chennai,Electronics,Keyboard,Website,1,₹1799,10%,No
+ORD-02068,2026-11-13,Hyderabad,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-02069,2026-11-13,Mumbai,Electronics,Keyboard,App,2,₹1799,5%,No
+ORD-02070,2026-11-13,Bangalore,Books,Novel,Store,2,₹399,15%,No
+ORD-02071,2026-11-14,Mumbai,Fashion,Backpack,Website,2,₹1599,15%,No
+ORD-02072,2026-11-14,Delhi,Books,Novel,App,2,₹399,0%,No
+ORD-02073,2026-11-14,Mumbai,Fashion,Running shoes,App,1,₹2999,15%,No
+ORD-02074,2026-11-14,Mumbai,Home,Cookware set,Store,1,₹3499,5%,No
+ORD-02075,2026-11-14,Pune,Home,Table lamp,App,1,₹1299,0%,No
+ORD-02076,2026-11-14,Mumbai,Home,Table lamp,Website,1,₹1299,10%,No
+ORD-02077,2026-11-14,Delhi,Fashion,Backpack,Website,1,₹1599,15%,No
+ORD-02078,2026-11-14,Delhi,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-02079,2026-11-14,Mumbai,Books,Notebook pack,App,1,₹349,10%,No
+ORD-02080,2026-11-14,Pune,Electronics,Smart watch,Website,3,₹5999,15%,No
+ORD-02081,2026-11-14,Hyderabad,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-02082,2026-11-14,Mumbai,Fashion,Running shoes,Website,1,₹2999,15%,No
+ORD-02083,2026-11-14,Mumbai,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-02084,2026-11-15,Delhi,Fashion,Running shoes,Website,4,₹2999,0%,No
+ORD-02085,2026-11-15,Delhi,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-02086,2026-11-15,Hyderabad,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-02087,2026-11-15,Mumbai,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-02088,2026-11-15,Mumbai,Home,Cookware set,Store,1,₹3499,15%,No
+ORD-02089,2026-11-15,Mumbai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-02090,2026-11-15,Delhi,Electronics,Smart watch,Website,4,₹5999,10%,No
+ORD-02091,2026-11-15,Chennai,Fashion,Backpack,Website,1,₹1599,5%,No
+ORD-02092,2026-11-16,Mumbai,Books,Notebook pack,Website,1,₹349,10%,No
+ORD-02093,2026-11-16,Mumbai,Home,Cookware set,Website,1,₹3499,10%,No
+ORD-02094,2026-11-16,Mumbai,Electronics,Keyboard,Website,4,₹1799,5%,No
+ORD-02095,2026-11-16,Bangalore,Fashion,Running shoes,Website,3,₹2999,0%,Yes
+ORD-02096,2026-11-16,Hyderabad,Electronics,Smart watch,Website,3,₹5999,15%,No
+ORD-02097,2026-11-16,Mumbai,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-02098,2026-11-16,Chennai,Fashion,Backpack,Store,4,₹1599,15%,No
+ORD-02099,2026-11-16,Chennai,Home,Mixer,Store,1,₹4299,0%,No
+ORD-02100,2026-11-16,Mumbai,Books,Cookbook,Store,3,₹699,0%,No
+ORD-02101,2026-11-16,Delhi,Home,Mixer,Store,1,₹4299,15%,No
+ORD-02102,2026-11-16,Pune,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-02103,2026-11-16,Bangalore,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-02104,2026-11-16,Hyderabad,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-02105,2026-11-16,Delhi,Home,Table lamp,Website,1,₹1299,15%,No
+ORD-02106,2026-11-16,Delhi,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-02107,2026-11-16,Delhi,Home,Mixer,Store,1,₹4299,5%,No
+ORD-02108,2026-11-16,Delhi,Home,Mixer,App,1,₹4299,0%,No
+ORD-02109,2026-11-17,Hyderabad,Fashion,Denim jacket,App,1,₹2199,0%,Yes
+ORD-02110,2026-11-17,Hyderabad,Electronics,Keyboard,Website,2,₹1799,5%,No
+ORD-02111,2026-11-17,Mumbai,Electronics,Keyboard,Store,2,₹1799,15%,No
+ORD-02112,2026-11-17,Delhi,Books,Notebook pack,Store,2,₹349,5%,No
+ORD-02113,2026-11-17,Pune,Electronics,Smart watch,App,3,₹5999,10%,No
+ORD-02114,2026-11-17,Delhi,Electronics,Smart watch,Website,1,₹5999,15%,No
+ORD-02115,2026-11-17,Chennai,Fashion,Backpack,App,2,₹1599,15%,No
+ORD-02116,2026-11-17,Chennai,Fashion,Running shoes,Website,3,₹2999,0%,No
+ORD-02117,2026-11-17,Chennai,Electronics,Smart watch,Store,1,₹5999,15%,No
+ORD-02118,2026-11-17,Mumbai,Fashion,Denim jacket,App,3,₹2199,0%,No
+ORD-02119,2026-11-17,Bangalore,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-02120,2026-11-18,Delhi,Home,Cookware set,App,1,₹3499,0%,No
+ORD-02121,2026-11-18,Bangalore,Electronics,Smart watch,App,2,₹5999,10%,No
+ORD-02122,2026-11-18,Delhi,Electronics,Headphones,Store,2,₹2499,0%,No
+ORD-02123,2026-11-18,Delhi,Electronics,Smart watch,Store,1,₹5999,15%,No
+ORD-02124,2026-11-18,Chennai,Fashion,Backpack,App,3,₹1599,0%,No
+ORD-02125,2026-11-18,Delhi,Books,Cookbook,Website,1,₹699,5%,No
+ORD-02126,2026-11-18,Mumbai,Fashion,Running shoes,Website,1,₹2999,5%,No
+ORD-02127,2026-11-18,Hyderabad,Books,Novel,App,2,₹399,5%,No
+ORD-02128,2026-11-19,Delhi,Electronics,Smart watch,Website,4,₹5999,0%,No
+ORD-02129,2026-11-19,Chennai,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-02130,2026-11-19,Bangalore,Home,Mixer,Store,3,₹4299,0%,No
+ORD-02131,2026-11-19,Bangalore,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-02132,2026-11-19,Mumbai,Fashion,Backpack,App,2,₹1599,0%,No
+ORD-02133,2026-11-19,Delhi,Electronics,Headphones,App,1,₹2499,15%,No
+ORD-02134,2026-11-19,Bangalore,Home,Table lamp,Website,4,₹1299,0%,No
+ORD-02135,2026-11-19,Bangalore,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-02136,2026-11-19,Hyderabad,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-02137,2026-11-19,Mumbai,Home,Cookware set,App,2,₹3499,5%,No
+ORD-02138,2026-11-19,Chennai,Fashion,Running shoes,App,2,₹2999,10%,No
+ORD-02139,2026-11-19,Bangalore,Home,Cookware set,App,1,₹3499,0%,No
+ORD-02140,2026-11-19,Mumbai,Electronics,Smart watch,App,4,₹5999,10%,No
+ORD-02141,2026-11-20,Chennai,Electronics,Keyboard,Store,1,₹1799,0%,No
+ORD-02142,2026-11-20,Mumbai,Books,Cookbook,App,1,₹699,5%,No
+ORD-02143,2026-11-20,Chennai,Fashion,Denim jacket,App,2,₹2199,10%,No
+ORD-02144,2026-11-20,Hyderabad,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-02145,2026-11-20,Hyderabad,Books,Cookbook,Website,1,₹699,10%,No
+ORD-02146,2026-11-20,Mumbai,Books,Notebook pack,Website,2,₹349,10%,No
+ORD-02147,2026-11-20,Mumbai,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-02148,2026-11-20,Bangalore,Electronics,Smart watch,Store,4,₹5999,10%,No
+ORD-02149,2026-11-20,Delhi,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-02150,2026-11-20,Delhi,Home,Mixer,Store,4,₹4299,5%,No
+ORD-02151,2026-11-20,Chennai,Fashion,Backpack,Website,2,₹1599,0%,No
+ORD-02152,2026-11-21,Bangalore,Home,Table lamp,App,2,₹1299,15%,No
+ORD-02153,2026-11-21,Pune,Home,Mixer,App,1,₹4299,10%,No
+ORD-02154,2026-11-21,Chennai,Fashion,Denim jacket,Website,1,₹2199,5%,No
+ORD-02155,2026-11-21,Delhi,Fashion,Denim jacket,Store,1,₹2199,0%,No
+ORD-02156,2026-11-21,Pune,Books,Notebook pack,Website,2,₹349,0%,No
+ORD-02157,2026-11-21,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-02158,2026-11-21,Bangalore,Electronics,Headphones,Website,1,₹2499,10%,Yes
+ORD-02159,2026-11-21,Hyderabad,Home,Table lamp,App,3,₹1299,0%,No
+ORD-02160,2026-11-21,Chennai,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-02161,2026-11-21,Pune,Electronics,Smart watch,Website,2,₹5999,15%,No
+ORD-02162,2026-11-22,Mumbai,Fashion,Backpack,Store,1,₹1599,0%,Yes
+ORD-02163,2026-11-22,Chennai,Fashion,Backpack,App,2,₹1599,10%,No
+ORD-02164,2026-11-22,Mumbai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-02165,2026-11-22,Bangalore,Home,Table lamp,Website,2,₹1299,0%,No
+ORD-02166,2026-11-22,Bangalore,Electronics,Headphones,App,4,₹2499,0%,No
+ORD-02167,2026-11-22,Hyderabad,Fashion,Denim jacket,App,2,₹2199,10%,No
+ORD-02168,2026-11-22,Pune,Fashion,Denim jacket,Website,2,₹2199,10%,No
+ORD-02169,2026-11-22,Bangalore,Fashion,Denim jacket,App,2,₹2199,5%,Yes
+ORD-02170,2026-11-22,Mumbai,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-02171,2026-11-22,Mumbai,Books,Novel,App,1,₹399,0%,No
+ORD-02172,2026-11-22,Pune,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-02173,2026-11-22,Delhi,Books,Cookbook,App,1,₹699,10%,No
+ORD-02174,2026-11-23,Chennai,Home,Cookware set,Store,2,₹3499,15%,No
+ORD-02175,2026-11-23,Bangalore,Home,Table lamp,Website,1,₹1299,5%,No
+ORD-02176,2026-11-23,Mumbai,Electronics,Smart watch,Store,2,₹5999,0%,No
+ORD-02177,2026-11-23,Chennai,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-02178,2026-11-23,Mumbai,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-02179,2026-11-24,Mumbai,Fashion,Denim jacket,Store,2,₹2199,5%,No
+ORD-02180,2026-11-24,Bangalore,Books,Novel,App,1,₹399,0%,No
+ORD-02181,2026-11-24,Mumbai,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-02182,2026-11-24,Delhi,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-02183,2026-11-24,Bangalore,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-02184,2026-11-24,Mumbai,Electronics,Keyboard,Website,1,₹1799,10%,No
+ORD-02185,2026-11-24,Bangalore,Home,Table lamp,App,2,₹1299,0%,No
+ORD-02186,2026-11-24,Delhi,Electronics,Smart watch,Website,3,₹5999,0%,Yes
+ORD-02187,2026-11-24,Hyderabad,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-02188,2026-11-24,Mumbai,Fashion,Backpack,App,1,₹1599,15%,No
+ORD-02189,2026-11-24,Delhi,Books,Notebook pack,Website,1,₹349,15%,No
+ORD-02190,2026-11-24,Hyderabad,Home,Table lamp,Website,1,₹1299,10%,No
+ORD-02191,2026-11-24,Mumbai,Books,Novel,Website,2,₹399,0%,No
+ORD-02192,2026-11-24,Chennai,Fashion,Backpack,Store,2,₹1599,10%,No
+ORD-02193,2026-11-25,Bangalore,Home,Table lamp,App,2,₹1299,0%,No
+ORD-02194,2026-11-25,Delhi,Fashion,Backpack,Store,1,₹1599,10%,No
+ORD-02195,2026-11-25,Chennai,Electronics,Smart watch,App,2,₹5999,15%,No
+ORD-02196,2026-11-25,Pune,Home,Mixer,App,1,₹4299,5%,No
+ORD-02197,2026-11-25,Bangalore,Home,Mixer,App,1,₹4299,0%,No
+ORD-02198,2026-11-25,Bangalore,Books,Notebook pack,Website,2,₹349,0%,No
+ORD-02199,2026-11-25,Chennai,Fashion,Running shoes,Website,3,₹2999,10%,No
+ORD-02200,2026-11-25,Bangalore,Fashion,Backpack,App,1,₹1599,0%,Yes
+ORD-02201,2026-11-25,Pune,Home,Cookware set,Store,1,₹3499,15%,No
+ORD-02202,2026-11-25,Mumbai,Electronics,Smart watch,Website,2,₹5999,0%,No
+ORD-02203,2026-11-25,Delhi,Books,Novel,App,1,₹399,10%,No
+ORD-02204,2026-11-25,Bangalore,Fashion,Backpack,App,2,₹1599,10%,No
+ORD-02205,2026-11-26,Mumbai,Home,Cookware set,Website,1,₹3499,5%,No
+ORD-02206,2026-11-26,Pune,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-02207,2026-11-26,Chennai,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-02208,2026-11-26,Delhi,Electronics,Keyboard,Store,1,₹1799,15%,Yes
+ORD-02209,2026-11-26,Mumbai,Home,Cookware set,App,1,₹3499,0%,No
+ORD-02210,2026-11-27,Bangalore,Home,Table lamp,App,1,₹1299,0%,No
+ORD-02211,2026-11-27,Delhi,Fashion,Running shoes,Website,1,₹2999,5%,Yes
+ORD-02212,2026-11-27,Hyderabad,Home,Mixer,Store,3,₹4299,10%,No
+ORD-02213,2026-11-27,Delhi,Books,Notebook pack,Website,1,₹349,15%,No
+ORD-02214,2026-11-27,Delhi,Fashion,Running shoes,App,1,₹2999,10%,Yes
+ORD-02215,2026-11-27,Pune,Fashion,Backpack,Website,2,₹1599,0%,No
+ORD-02216,2026-11-27,Chennai,Home,Cookware set,Store,3,₹3499,0%,No
+ORD-02217,2026-11-27,Chennai,Home,Cookware set,Store,2,₹3499,10%,No
+ORD-02218,2026-11-27,Mumbai,Books,Notebook pack,Website,2,₹349,5%,No
+ORD-02219,2026-11-27,Mumbai,Home,Cookware set,App,1,₹3499,5%,No
+ORD-02220,2026-11-28,Bangalore,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-02221,2026-11-28,Mumbai,Fashion,Denim jacket,App,3,₹2199,5%,No
+ORD-02222,2026-11-28,Pune,Electronics,Smart watch,App,1,₹5999,5%,No
+ORD-02223,2026-11-28,Pune,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-02224,2026-11-28,Bangalore,Home,Table lamp,App,1,₹1299,5%,No
+ORD-02225,2026-11-28,Hyderabad,Home,Cookware set,Website,1,₹3499,5%,No
+ORD-02226,2026-11-28,Delhi,Home,Cookware set,Store,1,₹3499,0%,No
+ORD-02227,2026-11-28,Pune,Home,Mixer,Store,2,₹4299,15%,Yes
+ORD-02228,2026-11-28,Bangalore,Electronics,Keyboard,Store,1,₹1799,10%,No
+ORD-02229,2026-11-28,Mumbai,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-02230,2026-11-28,Bangalore,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-02231,2026-11-28,Pune,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-02232,2026-11-28,Delhi,Home,Cookware set,Store,1,₹3499,15%,No
+ORD-02233,2026-11-28,Hyderabad,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-02234,2026-11-29,Hyderabad,Books,Cookbook,App,1,₹699,15%,No
+ORD-02235,2026-11-29,Pune,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-02236,2026-11-29,Chennai,Home,Mixer,Website,1,₹4299,0%,No
+ORD-02237,2026-11-29,Hyderabad,Electronics,Keyboard,App,2,₹1799,10%,Yes
+ORD-02238,2026-11-29,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-02239,2026-11-29,Mumbai,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-02240,2026-11-29,Mumbai,Electronics,Smart watch,Website,1,₹5999,15%,No
+ORD-02241,2026-11-29,Hyderabad,Home,Table lamp,App,2,₹1299,0%,No
+ORD-02242,2026-11-29,Hyderabad,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-02243,2026-11-30,Bangalore,Electronics,Smart watch,Website,3,₹5999,0%,No
+ORD-02244,2026-11-30,Bangalore,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-02245,2026-11-30,Mumbai,Home,Cookware set,App,2,₹3499,0%,No
+ORD-02246,2026-11-30,Bangalore,Home,Mixer,App,1,₹4299,5%,No
+ORD-02247,2026-11-30,Bangalore,Books,Cookbook,Website,2,₹699,5%,No
+ORD-02248,2026-11-30,Hyderabad,Fashion,Backpack,Website,1,₹1599,15%,No
+ORD-02249,2026-11-30,Mumbai,Fashion,Running shoes,App,4,₹2999,0%,No
+ORD-02250,2026-11-30,Pune,Fashion,Backpack,Store,1,₹1599,10%,No
+ORD-02251,2026-12-01,Chennai,Home,Cookware set,Store,2,₹3499,15%,No
+ORD-02252,2026-12-01,Pune,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-02253,2026-12-01,Bangalore,Electronics,Smart watch,Store,1,₹5999,10%,No
+ORD-02254,2026-12-01,Hyderabad,Fashion,Backpack,App,1,₹1599,10%,No
+ORD-02255,2026-12-01,Delhi,Home,Mixer,App,4,₹4299,0%,No
+ORD-02256,2026-12-01,Bangalore,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-02257,2026-12-01,Delhi,Home,Cookware set,Store,4,₹3499,10%,No
+ORD-02258,2026-12-02,Chennai,Electronics,Keyboard,App,2,₹1799,10%,Yes
+ORD-02259,2026-12-02,Chennai,Home,Table lamp,App,1,₹1299,15%,No
+ORD-02260,2026-12-02,Chennai,Fashion,Backpack,Website,2,₹1599,10%,No
+ORD-02261,2026-12-02,Bangalore,Home,Table lamp,Store,1,₹1299,15%,No
+ORD-02262,2026-12-02,Chennai,Books,Cookbook,App,1,₹699,0%,No
+ORD-02263,2026-12-02,Pune,Fashion,Running shoes,Website,1,₹2999,10%,No
+ORD-02264,2026-12-02,Bangalore,Books,Novel,App,1,₹399,0%,No
+ORD-02265,2026-12-02,Mumbai,Electronics,Smart watch,Store,1,₹5999,10%,No
+ORD-02266,2026-12-03,Mumbai,Electronics,Headphones,Store,1,₹2499,5%,No
+ORD-02267,2026-12-03,Chennai,Fashion,Denim jacket,Website,2,₹2199,0%,No
+ORD-02268,2026-12-03,Mumbai,Fashion,Running shoes,App,2,₹2999,15%,No
+ORD-02269,2026-12-03,Hyderabad,Electronics,Keyboard,Website,3,₹1799,10%,No
+ORD-02270,2026-12-03,Bangalore,Electronics,Headphones,Store,1,₹2499,15%,No
+ORD-02271,2026-12-03,Mumbai,Electronics,Smart watch,Website,1,₹5999,5%,No
+ORD-02272,2026-12-03,Mumbai,Books,Novel,App,1,₹399,0%,No
+ORD-02273,2026-12-03,Mumbai,Books,Notebook pack,Store,2,₹349,0%,No
+ORD-02274,2026-12-04,Delhi,Electronics,Keyboard,App,1,₹1799,10%,No
+ORD-02275,2026-12-04,Chennai,Electronics,Smart watch,Store,2,₹5999,15%,No
+ORD-02276,2026-12-04,Mumbai,Electronics,Headphones,Website,1,₹2499,15%,No
+ORD-02277,2026-12-04,Bangalore,Fashion,Denim jacket,Website,2,₹2199,0%,Yes
+ORD-02278,2026-12-04,Chennai,Electronics,Keyboard,Store,2,₹1799,15%,Yes
+ORD-02279,2026-12-04,Pune,Home,Table lamp,App,2,₹1299,5%,No
+ORD-02280,2026-12-04,Mumbai,Fashion,Backpack,Store,1,₹1599,0%,Yes
+ORD-02281,2026-12-04,Bangalore,Books,Notebook pack,Store,2,₹349,10%,No
+ORD-02282,2026-12-05,Bangalore,Books,Novel,App,1,₹399,15%,No
+ORD-02283,2026-12-05,Bangalore,Fashion,Denim jacket,Website,2,₹2199,15%,No
+ORD-02284,2026-12-05,Chennai,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-02285,2026-12-05,Mumbai,Books,Cookbook,Store,1,₹699,0%,No
+ORD-02286,2026-12-05,Chennai,Home,Cookware set,Website,1,₹3499,0%,No
+ORD-02287,2026-12-05,Bangalore,Electronics,Smart watch,App,4,₹5999,0%,No
+ORD-02288,2026-12-05,Mumbai,Home,Cookware set,Website,1,₹3499,5%,No
+ORD-02289,2026-12-05,Mumbai,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-02290,2026-12-06,Pune,Electronics,Keyboard,Website,3,₹1799,10%,No
+ORD-02291,2026-12-06,Pune,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-02292,2026-12-06,Delhi,Fashion,Running shoes,Website,2,₹2999,15%,Yes
+ORD-02293,2026-12-06,Mumbai,Fashion,Running shoes,Website,1,₹2999,0%,Yes
+ORD-02294,2026-12-06,Bangalore,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-02295,2026-12-06,Chennai,Electronics,Keyboard,App,1,₹1799,10%,No
+ORD-02296,2026-12-06,Bangalore,Home,Table lamp,Store,1,₹1299,15%,No
+ORD-02297,2026-12-06,Chennai,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-02298,2026-12-06,Bangalore,Electronics,Headphones,Website,3,₹2499,10%,No
+ORD-02299,2026-12-06,Chennai,Electronics,Headphones,Website,3,₹2499,10%,No
+ORD-02300,2026-12-07,Delhi,Electronics,Smart watch,Store,3,₹5999,0%,No
+ORD-02301,2026-12-07,Delhi,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-02302,2026-12-07,Pune,Home,Table lamp,Website,2,₹1299,0%,Yes
+ORD-02303,2026-12-07,Delhi,Home,Cookware set,Store,2,₹3499,0%,No
+ORD-02304,2026-12-08,Mumbai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-02305,2026-12-08,Delhi,Electronics,Smart watch,Store,1,₹5999,15%,No
+ORD-02306,2026-12-08,Hyderabad,Electronics,Headphones,App,1,₹2499,15%,No
+ORD-02307,2026-12-08,Bangalore,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-02308,2026-12-09,Chennai,Electronics,Smart watch,Store,1,₹5999,10%,No
+ORD-02309,2026-12-09,Chennai,Home,Mixer,Store,1,₹4299,15%,No
+ORD-02310,2026-12-09,Chennai,Books,Notebook pack,Website,1,₹349,10%,No
+ORD-02311,2026-12-09,Pune,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-02312,2026-12-09,Chennai,Electronics,Smart watch,Store,1,₹5999,10%,No
+ORD-02313,2026-12-09,Bangalore,Electronics,Headphones,Store,1,₹2499,10%,No
+ORD-02314,2026-12-09,Hyderabad,Home,Mixer,Website,2,₹4299,0%,No
+ORD-02315,2026-12-09,Mumbai,Fashion,Backpack,App,1,₹1599,5%,Yes
+ORD-02316,2026-12-10,Bangalore,Fashion,Denim jacket,Website,1,₹2199,0%,No
+ORD-02317,2026-12-10,Bangalore,Electronics,Headphones,Store,1,₹2499,0%,No
+ORD-02318,2026-12-10,Mumbai,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-02319,2026-12-10,Mumbai,Electronics,Headphones,Website,3,₹2499,15%,No
+ORD-02320,2026-12-10,Mumbai,Fashion,Running shoes,Website,1,₹2999,0%,Yes
+ORD-02321,2026-12-11,Hyderabad,Home,Table lamp,Website,1,₹1299,0%,No
+ORD-02322,2026-12-11,Mumbai,Fashion,Running shoes,App,4,₹2999,10%,No
+ORD-02323,2026-12-11,Chennai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-02324,2026-12-11,Bangalore,Home,Mixer,Store,4,₹4299,15%,No
+ORD-02325,2026-12-11,Chennai,Fashion,Denim jacket,Website,1,₹2199,0%,Yes
+ORD-02326,2026-12-12,Bangalore,Electronics,Smart watch,Website,4,₹5999,5%,No
+ORD-02327,2026-12-12,Bangalore,Electronics,Headphones,Store,1,₹2499,10%,No
+ORD-02328,2026-12-12,Pune,Electronics,Keyboard,App,3,₹1799,0%,No
+ORD-02329,2026-12-12,Bangalore,Books,Notebook pack,App,2,₹349,0%,No
+ORD-02330,2026-12-12,Bangalore,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-02331,2026-12-12,Mumbai,Books,Novel,Store,1,₹399,0%,No
+ORD-02332,2026-12-13,Mumbai,Home,Mixer,App,3,₹4299,15%,No
+ORD-02333,2026-12-13,Bangalore,Fashion,Running shoes,Website,1,₹2999,15%,No
+ORD-02334,2026-12-13,Delhi,Electronics,Smart watch,Store,1,₹5999,5%,No
+ORD-02335,2026-12-13,Pune,Fashion,Backpack,Website,1,₹1599,5%,No
+ORD-02336,2026-12-13,Hyderabad,Fashion,Denim jacket,Website,1,₹2199,15%,No
+ORD-02337,2026-12-13,Pune,Fashion,Backpack,Website,1,₹1599,10%,No
+ORD-02338,2026-12-13,Chennai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-02339,2026-12-13,Chennai,Home,Mixer,Website,1,₹4299,10%,No
+ORD-02340,2026-12-14,Chennai,Fashion,Denim jacket,App,3,₹2199,10%,No
+ORD-02341,2026-12-14,Hyderabad,Home,Cookware set,Store,1,₹3499,5%,No
+ORD-02342,2026-12-14,Mumbai,Electronics,Headphones,Store,4,₹2499,15%,No
+ORD-02343,2026-12-14,Hyderabad,Books,Cookbook,App,3,₹699,15%,No
+ORD-02344,2026-12-14,Bangalore,Home,Cookware set,Website,2,₹3499,0%,No
+ORD-02345,2026-12-14,Bangalore,Fashion,Running shoes,Store,1,₹2999,0%,No
+ORD-02346,2026-12-14,Chennai,Electronics,Headphones,Website,2,₹2499,0%,No
+ORD-02347,2026-12-14,Bangalore,Home,Mixer,App,2,₹4299,0%,No
+ORD-02348,2026-12-14,Chennai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-02349,2026-12-15,Hyderabad,Home,Mixer,Store,2,₹4299,15%,No
+ORD-02350,2026-12-15,Bangalore,Home,Cookware set,Website,1,₹3499,5%,No
+ORD-02351,2026-12-15,Delhi,Home,Table lamp,App,1,₹1299,15%,No
+ORD-02352,2026-12-15,Mumbai,Books,Novel,Store,1,₹399,5%,No
+ORD-02353,2026-12-15,Mumbai,Electronics,Headphones,Website,1,₹2499,15%,Yes
+ORD-02354,2026-12-15,Bangalore,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-02355,2026-12-15,Pune,Fashion,Running shoes,Store,2,₹2999,5%,No
+ORD-02356,2026-12-15,Delhi,Fashion,Backpack,Website,2,₹1599,5%,No
+ORD-02357,2026-12-15,Pune,Home,Table lamp,Store,2,₹1299,10%,No
+ORD-02358,2026-12-15,Pune,Home,Mixer,Store,1,₹4299,0%,No
+ORD-02359,2026-12-15,Bangalore,Fashion,Backpack,App,2,₹1599,0%,No
+ORD-02360,2026-12-15,Hyderabad,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-02361,2026-12-16,Chennai,Fashion,Running shoes,Store,1,₹2999,0%,Yes
+ORD-02362,2026-12-16,Chennai,Electronics,Keyboard,App,2,₹1799,0%,No
+ORD-02363,2026-12-16,Bangalore,Fashion,Backpack,Website,3,₹1599,10%,No
+ORD-02364,2026-12-16,Mumbai,Books,Cookbook,Website,1,₹699,0%,No
+ORD-02365,2026-12-16,Delhi,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-02366,2026-12-16,Bangalore,Home,Mixer,Website,1,₹4299,10%,No
+ORD-02367,2026-12-17,Bangalore,Electronics,Headphones,Website,2,₹2499,15%,No
+ORD-02368,2026-12-17,Hyderabad,Fashion,Backpack,Store,1,₹1599,15%,No
+ORD-02369,2026-12-17,Delhi,Electronics,Headphones,Website,3,₹2499,0%,No
+ORD-02370,2026-12-17,Bangalore,Home,Table lamp,Website,1,₹1299,5%,No
+ORD-02371,2026-12-17,Chennai,Electronics,Smart watch,App,3,₹5999,10%,No
+ORD-02372,2026-12-17,Mumbai,Home,Mixer,Store,2,₹4299,0%,No
+ORD-02373,2026-12-17,Hyderabad,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-02374,2026-12-17,Mumbai,Home,Cookware set,App,1,₹3499,10%,No
+ORD-02375,2026-12-17,Chennai,Books,Cookbook,App,2,₹699,0%,No
+ORD-02376,2026-12-18,Delhi,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-02377,2026-12-18,Chennai,Electronics,Smart watch,Store,2,₹5999,5%,No
+ORD-02378,2026-12-18,Mumbai,Books,Cookbook,Website,1,₹699,0%,No
+ORD-02379,2026-12-18,Delhi,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-02380,2026-12-18,Delhi,Electronics,Keyboard,Website,1,₹1799,15%,No
+ORD-02381,2026-12-19,Chennai,Electronics,Smart watch,App,2,₹5999,0%,No
+ORD-02382,2026-12-19,Mumbai,Books,Notebook pack,Website,3,₹349,10%,No
+ORD-02383,2026-12-19,Bangalore,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-02384,2026-12-19,Chennai,Fashion,Running shoes,Store,1,₹2999,0%,Yes
+ORD-02385,2026-12-19,Hyderabad,Fashion,Denim jacket,Website,2,₹2199,15%,No
+ORD-02386,2026-12-19,Bangalore,Fashion,Backpack,Store,2,₹1599,5%,No
+ORD-02387,2026-12-19,Bangalore,Electronics,Keyboard,Website,2,₹1799,0%,No
+ORD-02388,2026-12-19,Bangalore,Electronics,Keyboard,Store,2,₹1799,0%,No
+ORD-02389,2026-12-19,Mumbai,Fashion,Denim jacket,App,2,₹2199,0%,Yes
+ORD-02390,2026-12-20,Chennai,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-02391,2026-12-20,Delhi,Home,Table lamp,Store,1,₹1299,15%,No
+ORD-02392,2026-12-20,Pune,Fashion,Running shoes,Website,2,₹2999,0%,Yes
+ORD-02393,2026-12-20,Mumbai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-02394,2026-12-20,Mumbai,Fashion,Backpack,App,1,₹1599,10%,No
+ORD-02395,2026-12-20,Mumbai,Home,Table lamp,Store,4,₹1299,0%,No
+ORD-02396,2026-12-20,Chennai,Home,Table lamp,Store,4,₹1299,15%,No
+ORD-02397,2026-12-21,Chennai,Electronics,Keyboard,Website,3,₹1799,10%,No
+ORD-02398,2026-12-21,Hyderabad,Electronics,Keyboard,Website,1,₹1799,0%,No
+ORD-02399,2026-12-21,Bangalore,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-02400,2026-12-21,Mumbai,Electronics,Headphones,Store,2,₹2499,0%,No
+ORD-02401,2026-12-21,Bangalore,Electronics,Keyboard,App,1,₹1799,0%,No
+ORD-02402,2026-12-21,Mumbai,Books,Cookbook,Store,1,₹699,0%,No
+ORD-02403,2026-12-21,Mumbai,Home,Cookware set,App,1,₹3499,5%,No
+ORD-02404,2026-12-22,Chennai,Electronics,Smart watch,App,1,₹5999,15%,No
+ORD-02405,2026-12-22,Bangalore,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-02406,2026-12-22,Chennai,Home,Table lamp,App,1,₹1299,10%,No
+ORD-02407,2026-12-22,Delhi,Electronics,Headphones,Website,1,₹2499,10%,No
+ORD-02408,2026-12-22,Hyderabad,Electronics,Keyboard,Store,2,₹1799,15%,No
+ORD-02409,2026-12-22,Delhi,Home,Mixer,App,1,₹4299,10%,No
+ORD-02410,2026-12-23,Mumbai,Home,Table lamp,Store,1,₹1299,5%,No
+ORD-02411,2026-12-23,Hyderabad,Books,Novel,App,1,₹399,5%,Yes
+ORD-02412,2026-12-23,Bangalore,Fashion,Running shoes,Store,1,₹2999,5%,No
+ORD-02413,2026-12-23,Bangalore,Home,Mixer,Website,1,₹4299,10%,No
+ORD-02414,2026-12-23,Pune,Fashion,Denim jacket,Website,1,₹2199,0%,Yes
+ORD-02415,2026-12-23,Chennai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-02416,2026-12-23,Chennai,Fashion,Denim jacket,Website,1,₹2199,10%,No
+ORD-02417,2026-12-23,Delhi,Fashion,Denim jacket,App,1,₹2199,15%,No
+ORD-02418,2026-12-23,Hyderabad,Electronics,Smart watch,Website,3,₹5999,0%,Yes
+ORD-02419,2026-12-24,Mumbai,Electronics,Headphones,App,1,₹2499,0%,No
+ORD-02420,2026-12-24,Mumbai,Electronics,Keyboard,App,1,₹1799,0%,Yes
+ORD-02421,2026-12-24,Delhi,Fashion,Running shoes,Website,1,₹2999,5%,No
+ORD-02422,2026-12-24,Delhi,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-02423,2026-12-24,Delhi,Fashion,Backpack,Store,1,₹1599,15%,Yes
+ORD-02424,2026-12-24,Bangalore,Books,Notebook pack,App,2,₹349,10%,No
+ORD-02425,2026-12-24,Mumbai,Home,Cookware set,Website,1,₹3499,10%,No
+ORD-02426,2026-12-25,Hyderabad,Fashion,Backpack,Store,1,₹1599,0%,No
+ORD-02427,2026-12-25,Chennai,Electronics,Smart watch,Store,1,₹5999,0%,No
+ORD-02428,2026-12-25,Mumbai,Electronics,Smart watch,App,4,₹5999,0%,No
+ORD-02429,2026-12-25,Mumbai,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-02430,2026-12-26,Mumbai,Home,Mixer,Website,2,₹4299,0%,No
+ORD-02431,2026-12-26,Mumbai,Home,Mixer,Website,1,₹4299,5%,No
+ORD-02432,2026-12-26,Pune,Home,Table lamp,Store,2,₹1299,0%,No
+ORD-02433,2026-12-26,Bangalore,Books,Novel,App,1,₹399,5%,No
+ORD-02434,2026-12-26,Bangalore,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-02435,2026-12-26,Delhi,Fashion,Running shoes,App,1,₹2999,0%,No
+ORD-02436,2026-12-26,Bangalore,Home,Table lamp,Store,1,₹1299,0%,No
+ORD-02437,2026-12-26,Bangalore,Electronics,Headphones,Website,4,₹2499,5%,No
+ORD-02438,2026-12-26,Chennai,Home,Cookware set,Store,1,₹3499,10%,No
+ORD-02439,2026-12-26,Delhi,Fashion,Running shoes,Store,3,₹2999,15%,No
+ORD-02440,2026-12-27,Delhi,Books,Cookbook,Website,2,₹699,5%,No
+ORD-02441,2026-12-27,Chennai,Fashion,Running shoes,App,2,₹2999,10%,No
+ORD-02442,2026-12-27,Mumbai,Home,Mixer,Website,1,₹4299,0%,Yes
+ORD-02443,2026-12-27,Delhi,Electronics,Headphones,Website,1,₹2499,0%,No
+ORD-02444,2026-12-27,Chennai,Fashion,Denim jacket,Website,2,₹2199,0%,Yes
+ORD-02445,2026-12-27,Delhi,Fashion,Denim jacket,Store,1,₹2199,5%,Yes
+ORD-02446,2026-12-27,Hyderabad,Electronics,Headphones,App,1,₹2499,10%,No
+ORD-02447,2026-12-28,Delhi,Fashion,Denim jacket,Website,4,₹2199,15%,No
+ORD-02448,2026-12-28,Hyderabad,Fashion,Denim jacket,App,1,₹2199,0%,No
+ORD-02449,2026-12-28,Bangalore,Fashion,Backpack,Website,1,₹1599,0%,Yes
+ORD-02450,2026-12-28,Chennai,Books,Novel,Store,2,₹399,5%,No
+ORD-02451,2026-12-28,Mumbai,Electronics,Smart watch,App,1,₹5999,0%,No
+ORD-02452,2026-12-29,Mumbai,Fashion,Running shoes,App,2,₹2999,5%,No
+ORD-02453,2026-12-29,Pune,Fashion,Backpack,Website,3,₹1599,0%,No
+ORD-02454,2026-12-29,Hyderabad,Electronics,Smart watch,App,1,₹5999,10%,No
+ORD-02455,2026-12-29,Delhi,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-02456,2026-12-29,Delhi,Electronics,Keyboard,Store,2,₹1799,5%,No
+ORD-02457,2026-12-30,Bangalore,Home,Cookware set,App,2,₹3499,5%,No
+ORD-02458,2026-12-30,Hyderabad,Fashion,Denim jacket,Store,3,₹2199,0%,Yes
+ORD-02459,2026-12-30,Delhi,Electronics,Headphones,Website,1,₹2499,5%,No
+ORD-02460,2026-12-30,Bangalore,Home,Mixer,Store,3,₹4299,15%,No
+ORD-02461,2026-12-30,Hyderabad,Electronics,Headphones,Website,4,₹2499,10%,No
+ORD-02462,2026-12-30,Mumbai,Electronics,Keyboard,Store,3,₹1799,0%,No
+ORD-02463,2026-12-30,Bangalore,Electronics,Smart watch,Website,1,₹5999,0%,No
+ORD-02464,2026-12-31,Bangalore,Electronics,Smart watch,Website,3,₹5999,15%,No
+ORD-02465,2026-12-31,Chennai,Fashion,Denim jacket,Website,1,₹2199,0%,Yes
+ORD-02466,2026-12-31,Hyderabad,Fashion,Backpack,App,1,₹1599,0%,No
+ORD-02467,2026-12-31,Bangalore,Electronics,Headphones,Website,1,₹2499,10%,No
+ORD-02468,2026-12-31,Bangalore,Fashion,Backpack,Website,1,₹1599,0%,No
+ORD-02469,2026-12-31,Mumbai,Electronics,Smart watch,Website,1,₹5999,10%,No
+ORD-02470,2026-12-31,Chennai,Books,Notebook pack,App,2,₹349,0%,No

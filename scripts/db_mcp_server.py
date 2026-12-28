@@ -2,14 +2,19 @@
 import os
 import json
 import re
+import sys
+from pathlib import Path
 
 import psycopg
-import sqlglot
 
 from psycopg.rows import dict_row
 from dotenv import load_dotenv
-from sqlglot import exp
 from mcp.server.fastmcp import FastMCP
+
+# This file runs as a script, so Python must be told where the project is
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from agent.sql_guard import validate_sql
 
 load_dotenv()
 
@@ -147,50 +152,6 @@ def describe_table(table_name: str) -> str:
 # SQL VALIDATION
 # -----------------------------
 
-def validate_sql(sql: str):
-
-    try:
-        statements = sqlglot.parse(sql,read="postgres")
-        
-        if len(statements) != 1 or statements[0] is None:
-            return False, "Only one SQL statement is allowed."
-        
-        expression = statements[0]
-        
-        if not isinstance(
-            expression,
-            (exp.Select,exp.Union,exp.Intersect,exp.Except)
-        ):
-            return False, "Only SELECT queries are allowed."
-        
-        forbidden = (
-            exp.Insert,
-            exp.Update,
-            exp.Delete,
-            exp.Create,
-            exp.Drop,
-            exp.Alter,
-            exp.Command,
-            exp.Merge,
-            exp.Transaction,
-            exp.Commit,
-            exp.Rollback,
-            exp.Set,
-            exp.Use,
-            exp.Copy,
-        )
-            
-        if any(expression.find_all(*forbidden)):
-            return False, "Unsafe SQL operation detected."
-        
-        if any(expression.find_all(exp.Into)):
-            return False, "SELECT INTO is not allowed."
-        
-        return True, "SQL validation successful."
-    
-    except Exception as error:
-        return False, f"Invalid SQL : {str(error)}"
-
 def validate_query_schema(sql:str):
     try:
         with get_connection() as conn:
@@ -201,7 +162,7 @@ def validate_query_schema(sql:str):
             return True, "Schema validation successful."
         
     except psycopg.Error as error:
-        return False, f"Query validation failed: {error.sqlstate}"
+        return False, f"Query validation failed ({error.sqlstate}): {error}"
     
 # -----------------------------
 # TOOL 3: EXECUTE READ-ONLY SQL
@@ -257,7 +218,7 @@ def run_readonly_query(sql: str) -> str:
         return json.dumps({
             "success": False,
             "stage": "execution",
-            "error": "PostgreSQL query execution failed.",
+            "error": f"PostgreSQL query execution failed: {error}",
             "sqlstate": error.sqlstate
         })
 

@@ -101,12 +101,12 @@ def failure_node(state:AnalystState):
         ]
     }
 
-def build_graph(tools):
+def build_graph(tools, system_prompt=SYSTEM_PROMPT):
     llm_with_tools = llm.bind_tools(tools)
 
     async def analyst_node(state: AnalystState):
         messages = [
-            SystemMessage(content=SYSTEM_PROMPT),
+            SystemMessage(content=system_prompt),
             *state["messages"]
         ]
 
