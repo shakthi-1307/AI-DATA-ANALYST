@@ -16,6 +16,7 @@ from starlette.concurrency import run_in_threadpool
 from agent import llm as llm_module
 from backend.ai_errors import AIProblem, can_retry, explain
 from backend.charts import choose_chart, describe_result
+from backend.claim_check import find_wrong_claims
 from backend.config import TABLE_NAME, ai_is_ready
 from backend.facts import could_be_chance, find_facts
 from backend.number_check import check_numbers, tidy_numbers
@@ -231,7 +232,9 @@ async def find_ideas(dataset: dict, goal: str = "") -> dict:
             find_facts(evidence[idea.evidence - 1]) + find_facts(proof)
         )
 
-        if check_numbers(f"{idea.title}. {idea.finding}", [proof], facts=facts)["unmatched"]:
+        if check_numbers(f"{idea.title}. {idea.finding}", [proof], facts=facts)["unmatched"] or (
+            find_wrong_claims(idea.finding, [proof])
+        ):
             dropped += 1
             continue
 

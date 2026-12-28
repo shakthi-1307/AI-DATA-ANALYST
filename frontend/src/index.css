@@ -1,51 +1,71 @@
-/* The look comes from ledger paper: green rules, one red margin line, slab figures. */
+/* The look: a clean white sheet whose cells light up in bright colors, like a
+   spreadsheet turning into a chart. Dark mode is a choice, not a surprise. */
 :root {
   color-scheme: light;
-  --page: #edf3ee;
+  --page: #f6faf8;
   --sheet: #ffffff;
-  --wash: #f3f8f4;
-  --ink: #15302a;
-  --ink-soft: #526860;
-  --rule: #dbe7df;
-  --rule-strong: #b3c9bc;
-  --green: #14563c;
-  --green-deep: #0d402c;
+  --wash: #f3f9f6;
+  --ink: #12302a;
+  --ink-soft: #50665f;
+  --rule: #e3ece7;
+  --rule-strong: #c3d5cb;
+  --green: #08724a;
+  --green-deep: #055a3a;
   --on-green: #ffffff;
-  --margin: #cf5a48;
+  --margin: #f2583e;
   --warning-ink: #8a3a12;
-  --warning-wash: #fdf1e6;
+  --warning-wash: #fff1e3;
   --series-1: #1c7c54;
   --series-2: #f47230;
   --series-3: #257de0;
   --series-4: #ee7fac;
   --series-5: #f2a600;
-  --width: 74rem;
+  /* Bright fills for the home page. Text on them is always --on-bright. */
+  --bright-green: #2fd08a;
+  --bright-sun: #ffcf33;
+  --bright-sky: #5fb8ff;
+  --bright-coral: #ff8061;
+  --bright-pink: #ffa3d1;
+  --on-bright: #12302a;
+  --soft-green: #e2f8ed;
+  --soft-sun: #fff6d6;
+  --soft-sky: #e4f3ff;
+  --soft-pink: #ffeaf5;
+  --width: 78rem;
   --slab: 'Besley Variable', 'Rockwell', 'Georgia', serif;
   --sans: 'Public Sans Variable', 'Segoe UI', system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --page: #0d1814;
-    --sheet: #14211d;
-    --wash: #1a2a24;
-    --ink: #e3ede7;
-    --ink-soft: #9db3a8;
-    --rule: #263a32;
-    --rule-strong: #41594e;
-    --green: #2fa577;
-    --green-deep: #46bb8d;
-    --on-green: #06160f;
-    --margin: #d9705f;
-    --warning-ink: #f3b48a;
-    --warning-wash: #33231a;
-    --series-1: #2fa577;
-    --series-2: #e76624;
-    --series-3: #4a8fee;
-    --series-4: #e24d8b;
-    --series-5: #c98a00;
-  }
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --page: #0d1814;
+  --sheet: #14211d;
+  --wash: #1a2a24;
+  --ink: #e3ede7;
+  --ink-soft: #9db3a8;
+  --rule: #263a32;
+  --rule-strong: #41594e;
+  --green: #35b684;
+  --green-deep: #52cd9d;
+  --on-green: #06160f;
+  --margin: #f0705a;
+  --warning-ink: #f3b48a;
+  --warning-wash: #33231a;
+  --series-1: #2fa577;
+  --series-2: #e76624;
+  --series-3: #4a8fee;
+  --series-4: #e24d8b;
+  --series-5: #c98a00;
+  --soft-green: #17322a;
+  --soft-sun: #2f2a17;
+  --soft-sky: #172b39;
+  --soft-pink: #33212c;
+}
+
+/* On laptops with display scaling the window is narrow, so type gets a little
+   smaller there. The size is a percentage, so a larger browser font still works. */
+html {
+  font-size: clamp(87.5%, 72% + 0.27vw, 100%);
 }
 
 *,
@@ -58,7 +78,7 @@ body {
   margin: 0;
   background: var(--page);
   color: var(--ink);
-  font: 400 1rem/1.55 var(--sans);
+  font: 400 1rem/1.6 var(--sans);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -108,10 +128,10 @@ textarea {
 }
 
 button {
-  min-height: 2.5rem;
-  padding: 0.4rem 0.9rem;
+  min-height: 2.6rem;
+  padding: 0.45rem 1.05rem;
   border: 1px solid var(--rule-strong);
-  border-radius: 3px;
+  border-radius: 6px;
   background: var(--sheet);
   text-align: left;
   cursor: pointer;
@@ -167,7 +187,7 @@ input,
 select,
 textarea {
   border: 1px solid var(--rule-strong);
-  border-radius: 3px;
+  border-radius: 6px;
   background: var(--sheet);
 }
 
@@ -186,7 +206,7 @@ table {
 th,
 td {
   max-width: 22rem;
-  padding: 0.4rem 0.75rem;
+  padding: 0.6rem 1rem;
   overflow: hidden;
   border-bottom: 1px solid var(--rule);
   text-align: left;

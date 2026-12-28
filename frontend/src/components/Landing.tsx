@@ -1,15 +1,37 @@
 import { useEffect, useRef, useState } from 'react'
-import type { DragEvent } from 'react'
+import type { CSSProperties, DragEvent } from 'react'
 import { getDatasets, openSample, uploadFile } from '../api'
 import { count } from '../format'
-import type { Dataset, DatasetSummary, Health } from '../types'
+import type { Dataset, DatasetSummary, Health, Result } from '../types'
+import RankedBars from './RankedBars'
 
 const SAMPLES = [
-  { name: 'sales', label: 'Store sales' },
-  { name: 'employees', label: 'Employees' },
-  { name: 'marketing', label: 'Marketing campaigns' },
+  { name: 'sales', label: 'Store sales', question: 'Which city sells the most?', color: 'sun' },
+  { name: 'employees', label: 'Employees', question: 'Which team are people leaving?', color: 'sky' },
+  {
+    name: 'marketing',
+    label: 'Marketing campaigns',
+    question: 'Which channel earns its money back?',
+    color: 'pink',
+  },
 ]
-const COLUMNS = ['A', 'B', 'C', 'D', 'E', 'F']
+
+/** Real figures from the store sales sample, so that the example can be checked. */
+const EXAMPLE: Result = {
+  columns: [
+    { name: 'city', label: 'City', kind: 'text', unit: null },
+    { name: 'total_sales', label: 'Total sales', kind: 'number', unit: '₹' },
+  ],
+  rows: [
+    { city: 'Mumbai', total_sales: 2606036 },
+    { city: 'Bangalore', total_sales: 2536597 },
+    { city: 'Delhi', total_sales: 1762654 },
+    { city: 'Chennai', total_sales: 1742007 },
+  ],
+  truncated: false,
+  sql: '',
+  chart: { type: 'bar', label: 'city', value: 'total_sales', series: null },
+}
 
 interface Props {
   health: Health | null
@@ -70,57 +92,49 @@ export default function Landing({ health, message, onOpen, onOpenRecent }: Props
   }
 
   return (
-    <main className="landing">
-      <div className="landing-intro">
-        <h1>
-          <span>Ask your spreadsheet.</span> <span>Check every answer.</span>
-        </h1>
-        <p>
-          Upload a CSV or Excel file to get an overview, answers in plain language, and ideas to
-          try. Each number comes with the query that produced it.
-        </p>
-      </div>
-
-      <div
-        className={`pad${dragging ? ' pad-over' : ''}${reading ? ' pad-busy' : ''}`}
-        onDragOver={(event) => {
-          event.preventDefault()
-          setDragging(true)
-        }}
-        onDragLeave={(event) => {
-          if (!event.currentTarget.contains(event.relatedTarget as Node)) setDragging(false)
-        }}
-        onDrop={drop}
-      >
-        <div className="pad-columns" aria-hidden="true">
-          <span />
-          {COLUMNS.map((letter) => (
-            <span key={letter}>{letter}</span>
-          ))}
-        </div>
-        <div className="pad-body">
-          <div className="pad-numbers" aria-hidden="true">
-            {[1, 2, 3, 4, 5, 6, 7].map((number) => (
-              <span key={number}>{number}</span>
-            ))}
-          </div>
-          <div className="pad-sheet">
+    <main
+      className={`landing${dragging ? ' over' : ''}${reading ? ' busy' : ''}`}
+      onDragOver={(event) => {
+        event.preventDefault()
+        setDragging(true)
+      }}
+      onDragLeave={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget as Node)) setDragging(false)
+      }}
+      onDrop={drop}
+    >
+      <div className="hero">
+        <div className="hero-text">
+          <h1>
+            <span>Ask your spreadsheet.</span> <span>Check every answer.</span>
+          </h1>
+          <p>
+            Upload a CSV or Excel file. You get an overview, answers in plain language, and ideas
+            to try. Each number comes with the query that produced it.
+          </p>
+          <div className="hero-action">
             {reading ? (
-              <div className="pad-message" role="status">
-                <strong>Reading {reading}</strong>
-                <span>Finding the columns, dates and totals.</span>
-              </div>
+              <span className="waiting" role="status">
+                Reading {reading}
+              </span>
             ) : (
-              <div className="pad-message">
-                <strong>{dragging ? 'Drop it here' : 'Drop a file on the sheet'}</strong>
+              <>
                 <button className="primary" onClick={() => input.current?.click()}>
                   Choose a file
                 </button>
-                <span>CSV or Excel, up to {limit} MB</span>
-              </div>
+                <span>
+                  {dragging ? 'Drop it to start' : `or drop it on this page, up to ${limit} MB`}
+                </span>
+              </>
             )}
           </div>
+          {(error ?? message) && (
+            <p className="problem" role="alert">
+              {error ?? message}
+            </p>
+          )}
         </div>
+        <SheetArt raised={dragging} />
         <input
           ref={input}
           type="file"
@@ -130,26 +144,51 @@ export default function Landing({ health, message, onOpen, onOpenRecent }: Props
         />
       </div>
 
-      {(error ?? message) && (
-        <p className="problem" role="alert">
-          {error ?? message}
-        </p>
-      )}
+      <section className="samples">
+        <h2>No file at hand? Open a sample</h2>
+        <div className="sample-list">
+          {SAMPLES.map((sample) => (
+            <button
+              key={sample.name}
+              style={{ '--fill': `var(--bright-${sample.color})` } as CSSProperties}
+              disabled={reading !== null}
+              onClick={() => open(sample.label, () => openSample(sample.name), null)}
+            >
+              <strong>{sample.label}</strong>
+              <span>{sample.question}</span>
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <section className="example">
+        <div className="example-text">
+          <h2>Every answer shows its working</h2>
+          <p>
+            The AI writes a query, and the app runs it on your file. The app then compares the
+            figures in the answer with the result, and warns you if one does not match.
+          </p>
+        </div>
+        <div className="example-answer">
+          <h3>Which city has the highest total sales?</h3>
+          <p>Mumbai has the highest total sales, ₹26,06,036. Bangalore is close behind.</p>
+          <RankedBars result={EXAMPLE} />
+          <p className="check">
+            <span aria-hidden="true">✓</span>
+            The figure in this answer matches the query result.
+          </p>
+        </div>
+      </section>
 
       <div className="landing-more">
         <section>
-          <h2>Try it with a sample</h2>
-          <div className="row">
-            {SAMPLES.map((sample) => (
-              <button
-                key={sample.name}
-                disabled={reading !== null}
-                onClick={() => open(sample.label, () => openSample(sample.name), null)}
-              >
-                {sample.label}
-              </button>
-            ))}
-          </div>
+          <h2>What happens to your file</h2>
+          <p>
+            Only this browser can open it, and it is deleted after{' '}
+            {health?.keep_files_hours ?? 24} hours. When you ask a question or look for ideas, the
+            column names, common values and query results go to Groq, the AI service that writes the
+            answer. Leave out anything you may not share.
+          </p>
         </section>
 
         {recent.length > 0 && (
@@ -167,17 +206,58 @@ export default function Landing({ health, message, onOpen, onOpenRecent }: Props
             </ul>
           </section>
         )}
-
-        <section>
-          <h2>What happens to your file</h2>
-          <p>
-            Only this browser can open it, and it is deleted after{' '}
-            {health?.keep_files_hours ?? 24} hours. When you ask a question or look for ideas, the
-            column names, common values and query results go to Groq, the AI service that writes the
-            answer. Leave out anything you may not share.
-          </p>
-        </section>
       </div>
     </main>
+  )
+}
+
+const BARS = [
+  { height: 3, color: 'sky' },
+  { height: 5, color: 'coral' },
+  { height: 2, color: 'sun' },
+  { height: 4, color: 'pink' },
+  { height: 6, color: 'green' },
+  { height: 5, color: 'sky' },
+]
+
+/** A sheet whose cells form a bar chart. */
+function SheetArt({ raised }: { raised: boolean }) {
+  const cells = [<span key="corner" className="head" />]
+
+  BARS.forEach((_, column) =>
+    cells.push(
+      <span key={`head-${column}`} className="head">
+        {'ABCDEF'[column]}
+      </span>,
+    ),
+  )
+
+  for (let row = 1; row <= 7; row++) {
+    cells.push(
+      <span key={`row-${row}`} className="head">
+        {row}
+      </span>,
+    )
+    BARS.forEach(({ height, color }, column) => {
+      const on = row > 7 - height - (raised ? 1 : 0)
+      cells.push(
+        <span
+          key={`${row}-${column}`}
+          className={on ? 'cell on' : 'cell'}
+          style={
+            {
+              '--column': column,
+              backgroundColor: on ? `var(--bright-${color})` : undefined,
+            } as CSSProperties
+          }
+        />,
+      )
+    })
+  }
+
+  return (
+    <div className="sheet-art" aria-hidden="true">
+      {cells}
+    </div>
   )
 }

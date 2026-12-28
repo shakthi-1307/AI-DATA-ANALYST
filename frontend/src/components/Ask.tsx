@@ -124,6 +124,16 @@ function AnswerView({ answer }: { answer: Answer }) {
 }
 
 function NumberCheck({ check }: { check: NonNullable<Answer['check']> }) {
+  // Conversations saved before this check existed have no "wrong" list
+  if (check.wrong?.length) {
+    return (
+      <p className="check check-warning">
+        <span aria-hidden="true">!</span>
+        Part of this answer does not match your data. {check.wrong.join(' ')}
+      </p>
+    )
+  }
+
   if (check.unmatched.length) {
     return (
       <p className="check check-warning">

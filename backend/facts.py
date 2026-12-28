@@ -62,6 +62,16 @@ def find_facts(result: dict) -> list[str]:
         f"for {best[series]} in {best[label]}."
     )
 
+    for name, points in groups.items():
+        (top_label, top), (low_label, low) = (
+            max(points, key=lambda item: item[1]),
+            min(points, key=lambda item: item[1]),
+        )
+        facts.append(
+            f"{name}: highest {format_number(top, unit)} in {top_label}, "
+            f"lowest {format_number(low, unit)} in {low_label}."
+        )
+
     # "Mumbai leads" and "Mumbai leads every month" are different claims
     winners = {}
     for period in sorted({str(row[label]) for row in rows}):
