@@ -1,151 +1,123 @@
-# AI Data Analyst Agent
+# Analyst AI
 
-### An Agentic AI System for Autonomous Database Analytics
+**Ask your spreadsheet. Check every answer.**
 
-**Turn natural-language business questions into validated SQL queries and actionable business insights.**
+Upload a CSV or Excel file to get an automatic overview, answers to questions in plain language, and business ideas to try. Every number comes with the SQL query that produced it.
 
-AI Data Analyst Agent is an end-to-end agentic analytics application that enables users to interact with relational databases using natural language. Instead of manually writing SQL, users can ask business questions and let an AI-powered agent discover database schemas, generate context-aware SQL, validate queries, execute them securely, and translate query results into meaningful business insights.
+## What it does
 
-Built using **Python, LangGraph, LangChain, Model Context Protocol (MCP), FastMCP, and PostgreSQL**, the system combines LLM-powered reasoning with deterministic database tools to create a structured and controlled analytics workflow.
+- **Reads messy files.** It handles title rows, total rows, `₹1,20,500`, `5%`, day-first dates, several encodings and Excel workbooks with many sheets. It lists what it changed.
+- **Builds an overview without AI.** Headline figures, trends, rankings and a distribution come from rules and SQL.
+- **Answers questions.** An agent writes one query, runs it, corrects it if it fails, and explains the result. Follow-up questions work.
+- **Suggests ideas with evidence.** Each idea is linked to a query result.
+- **Leaves out luck.** A high rate in a small group is tested statistically before it can become an idea.
+- **Calculates comparisons in code.** Who leads, by how much, and how a value changed are worked out by code and given to the AI, because AI models often misread tables.
+- **Checks the AI's numbers.** Plain code compares every figure in an answer with the query result. Answers with an unknown figure get a warning, and ideas with one are left out.
 
-The goal is to bridge the gap between business intelligence and database engineering through an intelligent, tool-using AI agent.
+## Start on Windows
 
----
+You need [Python 3.11 or newer](https://www.python.org/downloads/) and [Node.js 20.19 or newer](https://nodejs.org/).
 
-## Key Capabilities
+1. Copy `.env.example` to `.env` and add your [Groq API key](https://console.groq.com/keys).
+2. Double-click `start.bat`. The first start takes a few minutes.
+3. The app opens at <http://127.0.0.1:8000>.
 
-- **Natural Language to SQL:** Converts business questions into executable SQL queries using LLM-powered reasoning.
-- **Autonomous Schema Discovery:** Dynamically discovers database tables and retrieves schema information before generating queries.
-- **MCP-Based Tool Integration:** Connects the AI agent to database operations through standardized Model Context Protocol tools.
-- **Schema-Aware SQL Generation:** Uses actual database structure and column metadata to generate contextually relevant queries.
-- **SQL Validation and Guardrails:** Validates generated SQL using SQLGlot and enforces SELECT-only query execution.
-- **Read-Only Database Execution:** Executes analytical queries through a restricted PostgreSQL connection.
-- **Business Insight Generation:** Interprets query results and converts raw database output into human-readable business insights.
-- **Agent Orchestration:** Uses LangGraph to coordinate LLM reasoning, tool invocation, and analytical workflows.
-- **Automated Evaluation:** Includes an evaluation framework for testing SQL generation and analytical correctness against predefined business questions.
+## Start on macOS or Linux
 
-## System Architecture
+```bash
+cp .env.example .env        # then add your GROQ_API_KEY
+python3 -m venv venv
+venv/bin/pip install -r requirements.txt
+(cd frontend && npm install && npm run build)
+venv/bin/python -m uvicorn backend.main:app --port 8000
+```
 
-The application follows a tool-driven agent architecture in which the LLM handles reasoning while deterministic tools handle database discovery, validation, and execution.
+To work on the frontend, keep the server running and start `npm run dev` in `frontend/`. Open <http://localhost:5173>.
+
+## How it works
 
 ```mermaid
 flowchart TD
-    A["User Business Question"] --> B["LangGraph Agent"]
-    B --> C["LLM Reasoning"]
-    C --> D["MCP Tool Discovery"]
-    D --> E["Schema Inspection"]
-    E --> F["Context-Aware SQL Generation"]
-    F --> G["SQLGlot Validation"]
-    G --> H{"Query Valid?"}
-    H -->|No| I["Validation Error"]
-    H -->|Yes| J["Read-Only Query Execution"]
-    J --> K["PostgreSQL Database"]
-    K --> L["Query Results"]
-    L --> M["Business Insight Generation"]
-    M --> N["Natural Language Response"]
+    U["React app"] --> API["FastAPI backend"]
+    API --> IN["Read and clean the file"]
+    IN --> DB["DuckDB: one database per file"]
+    API --> OV["Overview: rules and SQL"]
+    OV --> DB
+    API --> AG["LangGraph agent"]
+    AG <--> LLM["Groq LLM"]
+    AG --> CHECK["SQL safety check"]
+    CHECK --> DB
+    API --> ID["Ideas"]
+    ID <--> LLM
+    ID --> CHECK
+    AG --> NUM["Number check"]
+    ID --> NUM
 ```
 
-### Agent Workflow
+| Part | File |
+| --- | --- |
+| API, sessions and website | `backend/main.py` |
+| File reading and type detection | `backend/ingest.py` |
+| Storage and deletion | `backend/datasets.py` |
+| Meaning of each column | `backend/profile.py` |
+| Automatic overview | `backend/overview.py` |
+| Safe query execution | `backend/query.py`, `agent/sql_guard.py` |
+| Question agent | `backend/dataset_agent.py`, `agent/graph.py` |
+| Business ideas | `backend/ideas.py` |
+| Comparisons for the AI | `backend/facts.py` |
+| Number check | `backend/number_check.py` |
+| Chart choice | `backend/charts.py` |
+| Settings | `backend/config.py` |
 
-1. **Question Understanding:** The agent receives a natural-language business question and determines the required analytical operation.
-2. **Schema Discovery:** It uses MCP tools to discover available database tables and inspect their structures.
-3. **SQL Generation:** The LLM generates SQL based on the question and retrieved schema information.
-4. **Query Validation:** SQLGlot validates the generated query, while schema validation checks referenced database objects.
-5. **Safe Execution:** Validated analytical queries are executed against PostgreSQL using a read-only database connection.
-6. **Result Interpretation:** The agent analyzes the returned data and produces a natural-language business response.
+## Security and privacy
 
-## Technology Stack
+- The AI only writes SQL. It never chooses which file is opened.
+- Only one `SELECT` on the uploaded table is allowed. DuckDB also runs read-only, with access to other files turned off, a 10 second limit and a 500 row limit.
+- A random cookie links a file to the browser that uploaded it. There are no accounts, so clearing cookies means losing access.
+- Files are deleted after 24 hours, or at once with **Delete file**.
+- Groq receives column names, common values, value ranges and up to 40 rows of each query result. Common values are left out for columns whose name suggests personal data, such as email or phone. Query results can still contain them.
 
-| Category                 | Technologies                      |
-| ------------------------ | --------------------------------- |
-| Programming Language     | Python                            |
-| Agent Framework          | LangGraph                         |
-| LLM Integration          | LangChain                         |
-| Agent Communication      | Model Context Protocol (MCP)      |
-| MCP Server               | FastMCP                           |
-| Database                 | PostgreSQL                        |
-| Query Language           | SQL                               |
-| SQL Parsing & Validation | SQLGlot                           |
-| Evaluation               | Python-based evaluation framework |
-| Testing                  | Pytest                            |
+## Tests and accuracy
 
-## MCP Database Tools
+```bash
+venv/Scripts/python -m pytest tests                       # no AI key needed
+venv/Scripts/python -m evaluations.upload_runner          # uses your Groq key
+```
 
-The application exposes database functionality through three MCP tools:
+The second command asks 12 questions about three different files (sales, HR and marketing). It compares the agent's results with reference queries and saves a report in `evaluations/reports/`.
 
-| Tool                 | Responsibility                                    |
-| -------------------- | ------------------------------------------------- |
-| `list_tables`        | Discovers available database tables.              |
-| `describe_table`     | Retrieves table structure and column information. |
-| `run_readonly_query` | Validates and executes read-only SQL queries.     |
+On macOS and Linux, use `venv/bin/python`.
 
-This separation allows the agent to interact with the database through structured tool calls rather than unrestricted database access.
+## Put it online
 
-## Database Design
+The `Dockerfile` builds the website and the server into one image:
 
-The project uses a PostgreSQL e-commerce analytics database named `ecommerce_analytics`.
+```bash
+docker build -t analyst-ai .
+docker run -p 8000:8000 --env-file .env analyst-ai
+```
 
-It contains five relational tables:
+Any host that runs a Docker image works. Before you share the link:
 
-| Table         | Description                                                |
-| ------------- | ---------------------------------------------------------- |
-| `customers`   | Customer information and attributes.                       |
-| `products`    | Product details and categories.                            |
-| `orders`      | Order records and transaction information.                 |
-| `order_items` | Individual products, quantities, and prices within orders. |
-| `payments`    | Payment records and payment statuses.                      |
+- Set `GROQ_API_KEY` in the host's secret settings, and set `COOKIE_SECURE=true` because the site uses https.
+- Run one instance only. Files and usage limits live on that instance.
+- Check the limits in `.env.example`. `AI_REQUESTS_PER_DAY` protects your Groq account.
 
-The relational structure supports analytical questions involving product performance, customer behavior, sales trends, and payment-based revenue calculations.
+## The PostgreSQL and MCP benchmark
 
-## Database Security & SQL Guardrails
+The first version of this project asks a PostgreSQL database through an MCP server. It is still available at `POST /api/analytics/ask` when `DB_HOST` is set.
 
-Generated SQL is treated as untrusted input. The application implements multiple layers of protection before executing database queries.
+```bash
+psql -U postgres -c "CREATE DATABASE ecommerce_analytics"
+psql -U postgres -d ecommerce_analytics -f scripts/schema.sql
+venv/Scripts/python scripts/generate_data.py
+venv/Scripts/python -m evaluations.runner
+```
 
-- **SQLGlot validation:** Parses generated SQL and enforces SELECT-only query restrictions.
-- **Schema validation:** Checks generated queries against actual database structures.
-- **Read-only database access:** Uses a restricted PostgreSQL database role and read-only transaction execution.
-- **Query timeout:** Enforces a 10-second query execution timeout.
-- **Result limiting:** Restricts query output to a maximum of 500 rows.
-- **Controlled tool access:** Database operations are exposed through explicitly defined MCP tools.
+Set `POSTGRES_DEMO=false` to turn it off on a public site.
 
-These safeguards are designed to reduce unsafe query execution and prevent the AI agent from performing unintended database modifications.
+## Known limits
 
-## Example Use Cases
-
-The agent is designed to answer business analytics questions such as:
-
-| Business Question                                         | Analytical Task                       |
-| --------------------------------------------------------- | ------------------------------------- |
-| Which product category generates the highest gross sales? | Product category revenue aggregation  |
-| What is the total revenue from completed payments?        | Payment-status-based revenue analysis |
-| Which products generate the highest sales?                | Product performance analysis          |
-| How does customer purchasing behavior vary?               | Customer-level aggregation            |
-
-**Example interaction**
-
-**User:**
-
-> Which product category generates the highest gross sales?
-
-**Agent workflow:**
-
-- Discovers the `order_items` and `products` table structures.
-- Generates a SQL query joining product and order item data.
-- Validates the generated SQL.
-- Executes the query using the read-only database tool.
-- Identifies and explains the highest-performing product category.
-
-The response includes the analytical result rather than simply returning an SQL statement.
-
-## Evaluation & Testing
-
-The project includes a dedicated evaluation framework to assess the reliability of the agent's analytical workflow.
-
-The evaluation suite is designed around predefined business questions and expected analytical outcomes.
-
-Key evaluation areas include:
-
-- Natural-language question understanding.
-- SQL query generation.
-- Correct table and column selection.
-- SQL
+- One table per question. Questions across several files are not supported.
+- Old `.xls` files must be saved as `.xlsx` first.
+- The number check proves that a figure is in the query result. It cannot prove that the query or the wording is right, so **Show working** is always there.

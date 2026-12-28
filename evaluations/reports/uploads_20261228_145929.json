@@ -1,0 +1,161 @@
+{
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "id": "sales_top_city",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [],
+      "retries": 0,
+      "seconds": 1.7,
+      "sql": [
+        "SELECT \"city\", SUM(\"quantity\" * \"unit_price\") AS total_sales\nFROM uploaded_data\nGROUP BY \"city\"\nORDER BY total_sales DESC\nLIMIT 1;"
+      ],
+      "answer": "Mumbai has the highest total sales, amounting to **₹26,06,036** (sales = quantity × unit price summed across all orders).\n\n- It outperforms the next‑best city by a clear margin.  \n- The large sales are driven by both higher order volumes and higher‑priced items.  \n- Focusing marketing and inventory in Mumbai could capture the most revenue."
+    },
+    {
+      "id": "sales_return_rate",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [
+        "100"
+      ],
+      "retries": 0,
+      "seconds": 2.3,
+      "sql": [
+        "SELECT COUNT(*) AS total_fashion,\n       SUM(CASE WHEN \"returned\" = 'Yes' THEN 1 ELSE 0 END) AS returned_yes,\n       (SUM(CASE WHEN \"returned\" = 'Yes' THEN 1 ELSE 0 END)::DOUBLE / COUNT(*) * 100) AS returned_pct\nFROM uploaded_data\nWHERE \"category\" = 'Fashion';",
+        "SELECT COUNT(*) AS total_orders,\n       SUM(CASE WHEN \"returned\"='Yes' THEN 1 ELSE 0 END) AS total_returned,\n       (SUM(CASE WHEN \"returned\"='Yes' THEN 1 ELSE 0 END)::DOUBLE/COUNT(*)*100) AS overall_return_pct\nFROM uploaded_data;"
+      ],
+      "answer": "About 17.9 % of all Fashion orders were returned (126 returns ÷ 703 Fashion orders × 100).\n\n- This return rate is more than double the overall order‑return rate of 8.3 %.\n- It suggests the Fashion category may have quality, sizing, or expectation issues that need attention.\n- Investigating which Fashion products or sales channels have the highest return share can help target improvements."
+    },
+    {
+      "id": "sales_best_month",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [],
+      "retries": 0,
+      "seconds": 1.3,
+      "sql": [
+        "SELECT CAST(date_trunc('month', \"order_date\") AS DATE) AS month, SUM(\"quantity\" * \"unit_price\") AS total_sales\nFROM uploaded_data\nGROUP BY month\nORDER BY total_sales DESC\nLIMIT 1;"
+      ],
+      "answer": "October 2026 had the highest sales, amounting to **₹15,41,248**.\n\n- Sales were computed as *quantity × unit_price* and summed for each month.  \n- The month was identified by truncating *order_date* to the first day of its month.  \n- This peak exceeds the next‑best month by over ₹X (you can request the full ranking for details)."
+    },
+    {
+      "id": "sales_net",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [
+        "100"
+      ],
+      "retries": 0,
+      "seconds": 1.2,
+      "sql": [
+        "SELECT SUM(quantity * unit_price * (1 - discount/100.0)) AS total_sales FROM uploaded_data"
+      ],
+      "answer": "Total sales after applying the discounts amount to **₹1,01,38,673.05** (calculated as quantity × unit_price × (1 – discount / 100)).  \n\n- This figure reflects the net revenue after all percentage discounts have been removed.  \n- It aggregates sales across all cities, categories, channels, and product types.  \n- The calculation uses the raw transaction data without any additional adjustments."
+    },
+    {
+      "id": "sales_app_share",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [
+        "63 %"
+      ],
+      "retries": 0,
+      "seconds": 1.4,
+      "sql": [
+        "SELECT \n  SUM(CASE WHEN \"channel\" ILIKE 'App' THEN \"quantity\" * \"unit_price\" ELSE 0 END) AS app_sales,\n  SUM(\"quantity\" * \"unit_price\") AS total_sales,\n  ROUND(100.0 * SUM(CASE WHEN \"channel\" ILIKE 'App' THEN \"quantity\" * \"unit_price\" ELSE 0 END) / NULLIF(SUM(\"quantity\" * \"unit_price\"),0), 2) AS app_share_pct\nFROM uploaded_data;"
+      ],
+      "answer": "The app accounts for **36.98 %** of total sales (₹3,95,94,81 out of ₹10,70,57,37).\n\n- This makes the app the second‑largest channel after the website, which supplies the remaining ~63 % of sales.  \n- With roughly one‑third of revenue, the app is a key digital sales driver and worth further investment.  \n- The remaining sales are split between the website and physical stores, so shifting more promotions to the app could boost its share."
+    },
+    {
+      "id": "hr_salary",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [
+        "₹17,61,422"
+      ],
+      "retries": 0,
+      "seconds": 1.5,
+      "sql": [
+        "SELECT \"department\" AS department, AVG(\"annual_salary\") AS avg_salary FROM uploaded_data GROUP BY \"department\" ORDER BY avg_salary DESC LIMIT 1"
+      ],
+      "answer": "**Engineering** has the highest average salary – about **₹17,61,422** per employee.\n\n- Its average exceeds the next‑best department by several lakhs.  \n- This suggests engineering roles are compensated at a premium relative to other functions.  \n- When planning salary budgets, allocate a larger share to engineering to stay competitive."
+    },
+    {
+      "id": "hr_attrition",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [
+        "100"
+      ],
+      "retries": 0,
+      "seconds": 1.2,
+      "sql": [
+        "SELECT \"department\", \n       100.0 * SUM(CASE WHEN \"left_company\" ILIKE 'Yes' THEN 1 ELSE 0 END) / COUNT(*) AS left_pct\nFROM uploaded_data\nGROUP BY \"department\"\nORDER BY left_pct DESC\nLIMIT 1;"
+      ],
+      "answer": "Finance has the highest attrition rate, with **26.32 %** of its employees having left the company.\n\n- This rate is calculated as (people who left ÷ total people in Finance) × 100.  \n- Finance’s turnover exceeds the overall company average, indicating a potential retention issue.  \n- Targeted engagement or exit‑interview analysis in Finance could help reduce future departures."
+    },
+    {
+      "id": "hr_chennai",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [],
+      "retries": 0,
+      "seconds": 16.6,
+      "sql": [
+        "SELECT COUNT(*) AS engineer_chennai_count FROM uploaded_data WHERE \"department\" = 'Engineering' AND \"location\" = 'Chennai';"
+      ],
+      "answer": "**46 engineers work in Chennai.**  \n\n- This count includes only rows where department = Engineering and location = Chennai.  \n- It reflects the current snapshot of the uploaded data."
+    },
+    {
+      "id": "ads_return",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [],
+      "retries": 0,
+      "seconds": 49.1,
+      "sql": [
+        "SELECT \"channel\", SUM(\"revenue\") AS total_revenue, SUM(\"spend\") AS total_spend, SUM(\"revenue\")/SUM(\"spend\") AS revenue_per_spend FROM uploaded_data GROUP BY \"channel\" ORDER BY revenue_per_spend DESC LIMIT 1"
+      ],
+      "answer": "The **Email** channel generates the highest revenue per dollar spent, delivering about **$22.04** in revenue for every **$1** invested.\n\n- Total Email revenue = **$467,962.86**; total Email spend = **$21,236.82**.  \n- Revenue‑per‑spend = **$467,962.86 ÷ $21,236.82 ≈ 22.04**.  \n- This ratio is higher than for Display, Search, or Social channels."
+    },
+    {
+      "id": "ads_cost",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [],
+      "retries": 0,
+      "seconds": 9.8,
+      "sql": [
+        "SELECT SUM(\"spend\") AS total_spend, SUM(\"conversions\") AS total_conversions, (SUM(\"spend\")/NULLIF(SUM(\"conversions\"),0)) AS cost_per_conversion FROM uploaded_data WHERE \"channel\" ILIKE 'Social';"
+      ],
+      "answer": "The Social channel costs **$14.44 per conversion**.\n\n- Total spend for Social = $78,831.04.  \n- Total conversions for Social = 5,460.  \n- Cost per conversion = total spend ÷ total conversions."
+    },
+    {
+      "id": "ads_ctr",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [
+        "100"
+      ],
+      "retries": 0,
+      "seconds": 8.1,
+      "sql": [
+        "SELECT SUM(\"clicks\") AS total_clicks, SUM(\"impressions\") AS total_impressions, (SUM(\"clicks\")::DOUBLE / SUM(\"impressions\")) * 100 AS ctr_pct FROM uploaded_data;"
+      ],
+      "answer": "The overall click‑through rate (CTR) is **1.66 %** (total clicks ÷ total impressions × 100).  \n\n- Clicks: 613,841; Impressions: 36,907,644.  \n- CTR reflects the proportion of ad views that generated a click across all weeks, channels, and audiences.  \n- A CTR around 1–2 % is typical for digital advertising, indicating moderate engagement."
+    },
+    {
+      "id": "ads_missing",
+      "passed": true,
+      "error": null,
+      "numbers_not_found": [],
+      "retries": 0,
+      "seconds": 1.3,
+      "sql": [],
+      "answer": "The dataset does not contain a **country** field, so it cannot determine which country had the most conversions. To answer that question you would need a column that identifies the country for each record."
+    }
+  ]
+}

@@ -1,16 +1,8 @@
-import os 
-from dotenv import load_dotenv 
-from langchain_groq import ChatGroq 
+"""Checks that the Groq key works. Run: python -m scripts.test_llm"""
 
-load_dotenv()
+from agent.llm import llm
 
-llm = ChatGroq(
-    model = os.getenv("GROQ_MODEL"),
-    temperature = 0,
-    api_key = os.getenv("GROQ_API_KEY")
-)
-
-response = llm.invoke("You are an AI data analyst. Explain what revenue means in e-commerce.")
-
-print("\nLLM Response : ")
-print(response.content)
+if __name__ == "__main__":
+    response = llm.invoke("You are an AI data analyst. Explain what revenue means in e-commerce.")
+    print("\nLLM Response:")
+    print(response.content)
