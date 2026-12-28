@@ -3,6 +3,7 @@ import { getDataset, getHealth, uploadFile } from './api'
 import Landing from './components/Landing'
 import Workspace from './components/Workspace'
 import { TABS } from './types'
+import { applyTheme, readTheme } from './theme'
 import type { Dataset, Health, Tab } from './types'
 
 /** The address holds the file and the view, so refresh and Back work: #/<id>/ask */
@@ -20,7 +21,14 @@ export default function App() {
   const [file, setFile] = useState<File | null>(null)
   const [health, setHealth] = useState<Health | null>(null)
   const [message, setMessage] = useState<string | null>(null)
+  const [theme, setTheme] = useState(readTheme)
   const { id, tab } = address
+
+  function switchTheme() {
+    const next = theme === 'dark' ? 'light' : 'dark'
+    applyTheme(next)
+    setTheme(next)
+  }
 
   useEffect(() => {
     getHealth().then(setHealth, (error: Error) => setMessage(error.message))
@@ -91,8 +99,10 @@ export default function App() {
             close()
           }}
         >
+          <img src="/favicon.svg" alt="" />
           Analyst AI
         </a>
+        <button onClick={switchTheme}>{theme === 'dark' ? 'Light mode' : 'Dark mode'}</button>
       </header>
       {shown ? (
         <Workspace

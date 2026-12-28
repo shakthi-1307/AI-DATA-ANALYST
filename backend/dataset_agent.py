@@ -3,14 +3,16 @@
 import json
 import re
 
-from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
+from langchain_core.messages import AIMessage, HumanMessage, SystemMessage, ToolMessage
 from langchain_core.tools import StructuredTool
 import sqlglot
 from sqlglot import exp
 
+import agent.graph as graph_module
 from agent.graph import build_graph, has_sql_error
 from backend.ai_errors import AIProblem, can_retry, explain
 from backend.charts import describe_result
+from backend.claim_check import find_wrong_claims
 from backend.config import MAX_LLM_ROWS, TABLE_NAME, ai_is_ready
 from backend.facts import find_facts
 from backend.number_check import check_numbers, tidy_numbers
@@ -48,7 +50,8 @@ ANSWER RULES:
    calculated, for example "sales = quantity × unit price".
 3. Every comparison must come from the "facts" in the query result. They are
    calculated by code and are right. Never say who leads, how large a gap is or
-   how something changed unless a fact or the rows shown say so.
+   how something changed unless a fact or the rows shown say so. Never call a
+   change steady or consistent, because no fact says that.
 4. Never write a table and never list the rows. The user already sees the full
    table and a chart. Do not show SQL, do not suggest next steps, and do not
    comment on how exact the figures are.
@@ -202,10 +205,6 @@ async def answer_question(dataset: dict, question: str, history: list[dict]) -> 
     failed = has_sql_error(new_messages) and not results
     answer = _final_text(new_messages)
 
-    if results:
-        units = {column["unit"] for column in dataset["columns"]}
-        answer = tidy_numbers(remove_tables(answer), units, question)
-
     if failed:
         answer = (
             "I could not find a working query for this question. "
@@ -217,14 +216,62 @@ async def answer_question(dataset: dict, question: str, history: list[dict]) -> 
         turn["question"] + " " + turn["answer"] for turn in history
     )
 
+    check = None
+
+    if results and not failed:
+        units = {column["unit"] for column in dataset["columns"]}
+
+        def review(text: str) -> tuple[str, dict]:
+            text = tidy_numbers(remove_tables(text), units, question)
+            found = check_numbers(text, results, known, facts)
+            return text, {**found, "wrong": find_wrong_claims(text, results)}
+
+        def problems(found: dict) -> int:
+            return len(found["unmatched"]) + len(found["wrong"])
+
+        answer, check = review(answer)
+
+        # Tell the AI what is wrong and let it correct itself once
+        if problems(check):
+            corrected = await _correct(answer, check, facts)
+            if corrected:
+                new_answer, new_check = review(corrected)
+                if problems(new_check) < problems(check):
+                    answer, check = new_answer, new_check
+
     return {
         "question": question,
         "answer": answer,
         "status": "failed" if failed else "ok",
         "results": results,
         "retry_count": state.get("sql_retry_count", 0),
-        "check": check_numbers(answer, results, known, facts) if results else None,
+        "check": check,
     }
+
+
+CORRECTION_PROMPT = """
+You correct a short text about business data. Change only what is wrong, and
+keep the rest, the language and the format. Every number and every comparison
+must agree with the facts, which were calculated by code. If a point cannot be
+corrected with the facts, leave the point out. Reply with the corrected text only.
+"""
+
+
+async def _correct(answer: str, check: dict, facts: str) -> str | None:
+    wrong = list(check["wrong"])
+
+    if check["unmatched"]:
+        wrong.append(f"These numbers are not in the data: {', '.join(check['unmatched'])}.")
+
+    request = f"TEXT:\n{answer}\n\nWHAT IS WRONG:\n" + "\n".join(wrong) + f"\n\nFACTS:\n{facts}"
+
+    try:
+        reply = await graph_module.llm.ainvoke(
+            [SystemMessage(content=CORRECTION_PROMPT), HumanMessage(content=request)]
+        )
+        return _final_text([reply])
+    except Exception:
+        return None  # the first answer stays, together with its warning
 
 
 def _final_text(messages) -> str:

@@ -84,7 +84,7 @@ def test_answer_with_chart_and_check(client, uploaded, ai):
     fake = ai(sql(BY_CITY), AIMessage(content="Mumbai leads with 27,000."))
     answer = ask(client, uploaded).json()
     assert answer["status"] == "ok"
-    assert answer["check"] == {"matched": 1, "unmatched": []}
+    assert answer["check"] == {"matched": 1, "unmatched": [], "wrong": []}
     assert answer["results"][0]["chart"]["type"] == "bar"
     assert answer["results"][0]["rows"][0] == {"city": "Mumbai", "total_sales": 27000}
     prompt = fake.seen[0][0].content
@@ -289,3 +289,23 @@ def test_ideas_are_readable_and_chart_the_right_number(client, uploaded, ai):
     assert reply["ideas"][0]["finding"] == "average quantity is 3.5 in Mumbai."
     assert reply["ideas"][0]["evidence"]["chart"]["value"] == "average_quantity"
     assert reply["ideas"][0]["evidence"]["rows"][0]["city"] == "Mumbai"
+
+
+def test_a_wrong_claim_is_corrected_by_the_ai(client, uploaded, ai):
+    fake = ai(
+        sql(BY_CITY),
+        AIMessage(content="Delhi has the highest sales, 4,500."),
+        AIMessage(content="Mumbai has the highest sales, 27,000."),
+    )
+    answer = ask(client, uploaded).json()
+    assert answer["answer"].startswith("Mumbai")
+    assert answer["check"]["wrong"] == []
+    assert "The highest is Mumbai at 27,000" in fake.seen[-1][1].content
+
+
+def test_a_wrong_claim_that_stays_is_shown(client, uploaded, ai):
+    wrong = "Delhi has the highest sales, 4,500."
+    ai(sql(BY_CITY), AIMessage(content=wrong), AIMessage(content=wrong))
+    assert ask(client, uploaded).json()["check"]["wrong"] == [
+        "The highest is Mumbai at 27,000, not Delhi at 4,500."
+    ]

@@ -99,7 +99,7 @@ export interface Answer {
   status: 'ok' | 'failed'
   results: Result[]
   retry_count: number
-  check: { matched: number; unmatched: string[] } | null
+  check: { matched: number; unmatched: string[]; wrong: string[] } | null
 }
 
 export interface Turn {

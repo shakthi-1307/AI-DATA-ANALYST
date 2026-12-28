@@ -4,6 +4,28 @@
 
 Upload a CSV or Excel file to get an automatic overview, answers to questions in plain language, and business ideas to try. Every number comes with the SQL query that produced it.
 
+![Demo: open a sample file, look at the overview, ask a question, show the working, and find an idea](docs/images/demo.gif)
+
+<sub>The demo uses the store sales sample. The answer and the idea are real replies from the Groq model, with the waiting time shortened.</sub>
+
+## Screenshots
+
+**The home page**
+
+![Home page with a colorful sheet, three sample files and a file button](docs/images/home.png)
+
+**The overview, made with rules and SQL only**
+
+![Overview with key figures, a monthly trend and rankings](docs/images/overview.png)
+
+**An answer with its working: the table and the query behind it**
+
+![Answer to a question, with a chart, a number check, the result table and the SQL query](docs/images/answer.png)
+
+**An idea that starts from a figure in the file**
+
+![Idea about fashion returns, with the finding, a suggestion and the evidence chart](docs/images/ideas.png)
+
 ## What it does
 
 - **Reads messy files.** It handles title rows, total rows, `₹1,20,500`, `5%`, day-first dates, several encodings and Excel workbooks with many sheets. It lists what it changed.
@@ -12,7 +34,7 @@ Upload a CSV or Excel file to get an automatic overview, answers to questions in
 - **Suggests ideas with evidence.** Each idea is linked to a query result.
 - **Leaves out luck.** A high rate in a small group is tested statistically before it can become an idea.
 - **Calculates comparisons in code.** Who leads, by how much, and how a value changed are worked out by code and given to the AI, because AI models often misread tables.
-- **Checks the AI's numbers.** Plain code compares every figure in an answer with the query result. Answers with an unknown figure get a warning, and ideas with one are left out.
+- **Checks the AI's numbers.** Plain code compares every figure in an answer with the query result. It also catches claims such as "Bangalore peaked in September" when the data says October. The AI gets one chance to correct itself. If a problem stays, the answer shows a warning, and an idea is left out.
 
 ## Start on Windows
 
@@ -64,6 +86,7 @@ flowchart TD
 | Safe query execution | `backend/query.py`, `agent/sql_guard.py` |
 | Question agent | `backend/dataset_agent.py`, `agent/graph.py` |
 | Business ideas | `backend/ideas.py` |
+| Wrong-claim check | `backend/claim_check.py` |
 | Comparisons for the AI | `backend/facts.py` |
 | Number check | `backend/number_check.py` |
 | Chart choice | `backend/charts.py` |
@@ -120,4 +143,4 @@ Set `POSTGRES_DEMO=false` to turn it off on a public site.
 
 - One table per question. Questions across several files are not supported.
 - Old `.xls` files must be saved as `.xlsx` first.
-- The number check proves that a figure is in the query result. It cannot prove that the query or the wording is right, so **Show working** is always there.
+- The checks cover figures and simple claims about the highest and lowest values. They cannot prove that the query or every sentence is right, so **Show working** is always there.
