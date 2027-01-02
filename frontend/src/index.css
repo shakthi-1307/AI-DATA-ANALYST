@@ -31,6 +31,9 @@
   --soft-sun: #fff6d6;
   --soft-sky: #e4f3ff;
   --soft-pink: #ffeaf5;
+  --code-keyword: #0a5ea8;
+  --code-text: #9a3412;
+  --code-number: #08724a;
   --width: 78rem;
   --slab: 'Besley Variable', 'Rockwell', 'Georgia', serif;
   --sans: 'Public Sans Variable', 'Segoe UI', system-ui, sans-serif;
@@ -60,6 +63,9 @@
   --soft-sun: #2f2a17;
   --soft-sky: #172b39;
   --soft-pink: #33212c;
+  --code-keyword: #7fb8ff;
+  --code-text: #f3b48a;
+  --code-number: #52cd9d;
 }
 
 /* On laptops with display scaling the window is narrow, so type gets a little

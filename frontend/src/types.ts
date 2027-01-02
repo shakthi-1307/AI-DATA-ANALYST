@@ -27,6 +27,12 @@ export interface Result {
   chart: ChartSpec | null
 }
 
+/** The result of a query that the user wrote. */
+export interface SqlResult extends Result {
+  seconds: number
+  version: string
+}
+
 export interface OverviewChart extends Result {
   id: string
   title: string
@@ -55,6 +61,86 @@ export interface Column {
   max: Cell
   mean: number | null
   top: { value: Cell; count: number }[]
+  formula: string | null
+}
+
+export type MissingAction =
+  | 'median'
+  | 'mean'
+  | 'zero'
+  | 'unknown'
+  | 'common'
+  | 'value'
+  | 'remove'
+  | 'drop'
+
+export interface SpellingGroup {
+  kind: 'case' | 'known' | 'typo'
+  to: string
+  values: { value: string; count: number }[]
+}
+
+interface ProblemBase {
+  id: string
+  title: string
+  detail: string
+  count: number
+}
+
+export type SpellingProblem = ProblemBase & {
+  type: 'spelling'
+  column: string
+  groups: SpellingGroup[]
+}
+export type MissingProblem = ProblemBase & {
+  type: 'missing'
+  column: string
+  label: string
+  kind: Column['kind']
+  actions: MissingAction[]
+}
+export type OutlierProblem = ProblemBase & {
+  type: 'outliers'
+  column: string
+  unit: string | null
+  examples: number[]
+  low: number
+  high: number
+}
+export type Problem =
+  | (ProblemBase & { type: 'duplicates' })
+  | SpellingProblem
+  | MissingProblem
+  | OutlierProblem
+
+export type Step =
+  | { type: 'duplicates' }
+  | { type: 'spelling'; column: string; groups: { to: string; values: string[] }[] }
+  | { type: 'missing'; column: string; action: MissingAction; value: string }
+  | { type: 'outliers'; column: string; low: number; high: number; action: 'empty' | 'remove' }
+  | { type: 'column'; label: string; formula: string }
+
+export interface Preparation {
+  version: string
+  problems: Problem[]
+  steps: { id: string; type: Step['type']; summary: string }[]
+}
+
+interface PreviewTable {
+  columns: string[]
+  units: (string | null)[]
+  rows: Cell[][]
+}
+
+export interface Preview {
+  summary: string
+  rows_before: number
+  rows_after: number
+  removed: PreviewTable | null
+  changed: PreviewTable | null
+  added: PreviewTable | null
+  empty?: number
+  numbers: { label: string; unit: string | null; before: number | null; after: number | null }[]
 }
 
 export interface Idea {
@@ -84,6 +170,9 @@ export interface Dataset {
   sheet: string | null
   overview: { kpis: Kpi[]; charts: OverviewChart[]; questions: string[] }
   ideas: Ideas | null
+  /** Changes with every cleaning step. Empty for the file as it was uploaded. */
+  version: string
+  problem_count: number
 }
 
 export interface DatasetSummary {
@@ -107,6 +196,8 @@ export interface Turn {
   question: string
   answer: Answer | null
   error: string | null
+  /** The version of the data that was asked. Missing in older conversations. */
+  version?: string
 }
 
 export interface Health {
@@ -115,5 +206,5 @@ export interface Health {
   keep_files_hours: number
 }
 
-export const TABS = ['overview', 'ask', 'ideas', 'data'] as const
+export const TABS = ['overview', 'ask', 'ideas', 'prepare', 'data'] as const
 export type Tab = (typeof TABS)[number]

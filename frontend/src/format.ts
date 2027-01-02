@@ -66,5 +66,15 @@ export function formatCell(value: Cell, column?: ResultColumn) {
   return String(value)
 }
 
+/** Save data from the page as a file. */
+export function saveFile(content: Blob, name: string) {
+  const url = URL.createObjectURL(content)
+  const link = document.createElement('a')
+  link.href = url
+  link.download = name
+  link.click()
+  setTimeout(() => URL.revokeObjectURL(url), 1000)
+}
+
 export const count = (value: number, word: string) =>
   `${value.toLocaleString('en-US')} ${word}${value === 1 ? '' : 's'}`

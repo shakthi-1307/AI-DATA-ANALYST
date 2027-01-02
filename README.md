@@ -14,9 +14,13 @@ Upload a CSV or Excel file to get an automatic overview, answers to questions in
 
 ![Home page with a colorful sheet, three sample files and a file button](docs/images/home.png)
 
-**The overview, made with rules and SQL only**
+**The overview of a file, with your own SQL beside it**
 
-![Overview with key figures, a monthly trend and rankings](docs/images/overview.png)
+![Key figures and a monthly trend on the left, and an SQL editor with its result on the right](docs/images/overview.png)
+
+**Cleaning, with a preview of every change**
+
+![Prepare tab with two spellings of a city, the change to make and a preview of the result](docs/images/prepare.png)
 
 **An answer with its working: the table and the query behind it**
 
@@ -29,6 +33,9 @@ Upload a CSV or Excel file to get an automatic overview, answers to questions in
 ## What it does
 
 - **Reads messy files.** It handles title rows, total rows, `₹1,20,500`, `5%`, day-first dates, several encodings and Excel workbooks with many sheets. It lists what it changed.
+- **Helps you clean the data.** The **Prepare** tab finds copied rows, different spellings, missing values and unusual numbers. You see the effect of each change before you make it, and you can undo it later. The uploaded data itself is never changed.
+- **Adds calculated columns.** Create sales from quantity and price, the month of a date, price groups, or your own formula. New columns work in the overview, questions and ideas.
+- **Runs your own SQL.** The **Overview** has an SQL editor beside it, with your columns, their types and suggestions. Results come as a table, a chart and a CSV download of every row. Queries can only read the data.
 - **Builds an overview without AI.** Headline figures, trends, rankings and a distribution come from rules and SQL.
 - **Answers questions.** An agent writes one query, runs it, corrects it if it fails, and explains the result. Follow-up questions work.
 - **Suggests ideas with evidence.** Each idea is linked to a query result.
@@ -63,12 +70,16 @@ flowchart TD
     U["React app"] --> API["FastAPI backend"]
     API --> IN["Read and clean the file"]
     IN --> DB["DuckDB: one database per file"]
+    API --> PR["Prepare: replay your changes on the original"]
+    PR --> DB
     API --> OV["Overview: rules and SQL"]
     OV --> DB
     API --> AG["LangGraph agent"]
     AG <--> LLM["Groq LLM"]
     AG --> CHECK["SQL safety check"]
     CHECK --> DB
+    API --> SQL["SQL editor: a separate process for each query"]
+    SQL --> CHECK
     API --> ID["Ideas"]
     ID <--> LLM
     ID --> CHECK
@@ -81,9 +92,13 @@ flowchart TD
 | API, sessions and website | `backend/main.py` |
 | File reading and type detection | `backend/ingest.py` |
 | Storage and deletion | `backend/datasets.py` |
+| Cleaning steps, preview and undo | `backend/prepare.py` |
+| Finding problems in the data | `backend/problems.py` |
+| Safe formulas for new columns | `backend/formula.py` |
 | Meaning of each column | `backend/profile.py` |
 | Automatic overview | `backend/overview.py` |
 | Safe query execution | `backend/query.py`, `agent/sql_guard.py` |
+| SQL editor | `backend/console.py`, `backend/sql_worker.py` |
 | Question agent | `backend/dataset_agent.py`, `agent/graph.py` |
 | Business ideas | `backend/ideas.py` |
 | Wrong-claim check | `backend/claim_check.py` |
@@ -96,6 +111,7 @@ flowchart TD
 
 - The AI only writes SQL. It never chooses which file is opened.
 - Only one `SELECT` on the uploaded table is allowed. DuckDB also runs read-only, with access to other files turned off, a 10 second limit and a 500 row limit.
+- SQL that a user writes runs in a process of its own, without the AI key. It is stopped after 10 seconds, or 30 for a download. On Linux it can use at most 1.5 GB of memory. Windows has no such memory limit, so host a public site on Linux, for example with the `Dockerfile`.
 - A random cookie links a file to the browser that uploaded it. There are no accounts, so clearing cookies means losing access.
 - Files are deleted after 24 hours, or at once with **Delete file**.
 - Groq receives column names, common values, value ranges and up to 40 rows of each query result. Common values are left out for columns whose name suggests personal data, such as email or phone. Query results can still contain them.
@@ -141,6 +157,8 @@ Set `POSTGRES_DEMO=false` to turn it off on a public site.
 
 ## Known limits
 
+- Cleaning uses rules, not AI, so it cannot know that two different names mean the same thing. Use **Merge or rename values** for those.
+- A new column is calculated row by row. Totals and averages belong in a question.
 - One table per question. Questions across several files are not supported.
 - Old `.xls` files must be saved as `.xlsx` first.
 - The checks cover figures and simple claims about the highest and lowest values. They cannot prove that the query or every sentence is right, so **Show working** is always there.

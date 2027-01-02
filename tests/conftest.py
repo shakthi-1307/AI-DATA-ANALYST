@@ -5,6 +5,8 @@ os.environ["GROQ_API_KEY"] = "test-key"
 os.environ["UPLOADS_PER_HOUR"] = "1000"
 os.environ["QUESTIONS_PER_HOUR"] = "1000"
 os.environ["IDEAS_PER_HOUR"] = "1000"
+os.environ["CHANGES_PER_HOUR"] = "5000"
+os.environ["QUERIES_PER_HOUR"] = "5000"
 
 import pytest
 

@@ -1,4 +1,16 @@
-import type { Answer, Dataset, DatasetSummary, Health, Ideas, Row, Turn } from './types'
+import type {
+  Answer,
+  Dataset,
+  DatasetSummary,
+  Health,
+  Ideas,
+  Preparation,
+  Preview,
+  Row,
+  SqlResult,
+  Step,
+  Turn,
+} from './types'
 
 export class ApiError extends Error {
   status: number
@@ -9,7 +21,7 @@ export class ApiError extends Error {
   }
 }
 
-async function call<T>(path: string, options?: RequestInit): Promise<T> {
+async function send(path: string, options?: RequestInit): Promise<Response> {
   let response: Response
 
   try {
@@ -19,11 +31,8 @@ async function call<T>(path: string, options?: RequestInit): Promise<T> {
     throw new ApiError('The server could not be reached. Check that it is running.', 0)
   }
 
-  if (response.status === 204) return undefined as T
-
-  const body = await response.json().catch(() => null)
-
   if (!response.ok) {
+    const body = await response.json().catch(() => null)
     const detail = typeof body?.detail === 'string' ? body.detail : null
     throw new ApiError(
       detail ??
@@ -34,7 +43,17 @@ async function call<T>(path: string, options?: RequestInit): Promise<T> {
     )
   }
 
-  return body as T
+  return response
+}
+
+async function call<T>(path: string, options?: RequestInit): Promise<T> {
+  const response = await send(path, options)
+  if (response.status === 204) return undefined as T
+
+  return response.json().catch((error) => {
+    if (error instanceof DOMException && error.name === 'AbortError') throw error
+    throw new ApiError('The server had a problem. Try again.', response.status)
+  })
 }
 
 const json = (body: unknown, signal?: AbortSignal): RequestInit => ({
@@ -61,14 +80,42 @@ export function uploadFile(file: File, sheet?: string) {
   return call<Dataset>('/datasets', { method: 'POST', body: form })
 }
 
-export function askQuestion(id: string, question: string, turns: Turn[], signal: AbortSignal) {
+export const getPreparation = (id: string) => call<Preparation>(`/datasets/${id}/prepare`)
+export const getValues = (id: string, column: string) =>
+  call<{ value: string; count: number }[]>(
+    `/datasets/${id}/prepare/values?column=${encodeURIComponent(column)}`,
+  )
+export const previewStep = (id: string, step: Step) =>
+  call<Preview>(`/datasets/${id}/prepare/preview`, json({ step }))
+export const applyStep = (id: string, version: string, step: Step) =>
+  call<Dataset>(`/datasets/${id}/prepare/apply`, json({ version, step }))
+export const undoStep = (id: string, version: string, stepId: string | null) =>
+  call<Dataset>(`/datasets/${id}/prepare/undo`, json({ version, step_id: stepId }))
+export const downloadAddress = (id: string) => `/api/datasets/${id}/download`
+
+export const runSql = (id: string, sql: string, signal: AbortSignal) =>
+  call<SqlResult>(`/datasets/${id}/sql`, json({ sql }, signal))
+export const downloadSql = (id: string, sql: string) =>
+  send(`/datasets/${id}/sql/download`, json({ sql })).then((response) => response.blob())
+
+export function askQuestion(
+  id: string,
+  version: string,
+  question: string,
+  turns: Turn[],
+  signal: AbortSignal,
+) {
   // Earlier answers make follow-up questions work
   const history = turns
     .filter((turn) => turn.answer?.status === 'ok')
     .slice(-4)
     .map((turn) => ({
       question: turn.question,
-      answer: turn.answer!.answer.slice(0, 3000),
+      // Old numbers must not be repeated after the data was changed
+      answer:
+        (turn.version ?? '') === version
+          ? turn.answer!.answer.slice(0, 3000)
+          : '(The data was changed after this answer, so its numbers are out of date.)',
       sql: turn.answer!.results.at(-1)?.sql.slice(0, 4000) ?? null,
     }))
 

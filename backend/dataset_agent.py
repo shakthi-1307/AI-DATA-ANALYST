@@ -18,7 +18,7 @@ from backend.facts import find_facts
 from backend.number_check import check_numbers, tidy_numbers
 from backend.overview import find_measures
 from backend.profile import describe_for_ai
-from backend.query import QueryError, run_query, shorten
+from backend.query import QueryError, data_key, run_query, shorten
 
 DATASET_PROMPT = """
 You are an AI Data Analyst. The user uploaded a file, and you answer
@@ -80,6 +80,10 @@ def _build_prompt(dataset: dict) -> str:
             f"sales = {measures[0]['sql']}.\n"
         )
 
+    if dataset.get("steps"):
+        changes = "; ".join(step["summary"][:200] for step in dataset["steps"][:15])
+        hints += f"\nThe user already cleaned this data: {changes}.\n"
+
     return DATASET_PROMPT.format(
         table=TABLE_NAME,
         row_count=dataset["row_count"],
@@ -127,7 +131,7 @@ def build_dataset_graph(dataset: dict):
         sql = show_more_than_the_winner(sql)
 
         try:
-            result = run_query(dataset["id"], sql)
+            result = run_query(data_key(dataset), sql)
         except QueryError as error:
             return (
                 json.dumps(

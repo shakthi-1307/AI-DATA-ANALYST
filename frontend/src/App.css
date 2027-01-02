@@ -298,9 +298,20 @@
 .workspace {
   display: grid;
   gap: 1.75rem;
-  max-width: var(--width);
+  max-width: 150rem;
   margin: 0 auto;
-  padding: 1rem clamp(1.25rem, 5vw, 4rem) 6rem;
+  padding: 1rem clamp(1.25rem, 2.5vw, 3rem) 4rem;
+}
+
+/* Only the overview needs the whole page. Long lines of text are hard to read. */
+#view > :not(.split, .ask, .ideas) {
+  max-width: var(--width);
+  margin-inline: auto;
+}
+
+.top-wide {
+  max-width: 150rem;
+  padding-inline: clamp(1.25rem, 2.5vw, 3rem);
 }
 
 .workspace > *,
@@ -346,6 +357,8 @@
 }
 
 #view {
+  /* Keeps the text in the middle while colors and lines reach the edges */
+  --side: max(2rem, calc((100% - var(--width)) / 2 + 2rem));
   margin-top: -1.75rem;
   border: 1px solid var(--rule-strong);
   border-top: 0;
@@ -468,7 +481,7 @@
 
 .panels {
   overflow: hidden;
-  border-radius: 0 0 10px 10px;
+  border-radius: 0 0 0 10px;
 }
 
 .panel .working {
@@ -477,6 +490,29 @@
 
 .empty {
   padding: 1.5rem;
+}
+
+/* Half a page is too narrow for two charts beside each other */
+@container (max-width: 52rem) {
+  .figures {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .figures > div {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .figures > div:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .panels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panels .panel.panel {
+    grid-column: auto;
+  }
 }
 
 /* ---------- Charts ---------- */
@@ -637,7 +673,7 @@
 .ask-empty {
   display: grid;
   gap: 1.1rem;
-  padding: clamp(2rem, 6vw, 4rem) 2rem;
+  padding: clamp(2rem, 6vw, 4rem) var(--side);
 }
 
 .ask-empty h2 {
@@ -647,7 +683,7 @@
 .turns article {
   display: grid;
   gap: 1.25rem;
-  padding: 2.5rem 2rem;
+  padding: 2.5rem var(--side);
   border-bottom: 1px solid var(--rule);
   scroll-margin-top: 1rem;
 }
@@ -719,7 +755,7 @@
   display: grid;
   justify-items: start;
   gap: 0.4rem;
-  padding: 1.35rem 2rem;
+  padding: 1.35rem var(--side);
   border-top: 1px solid var(--rule-strong);
   background: var(--wash);
   font-size: 0.9375rem;
@@ -732,19 +768,19 @@
 /* ---------- Ideas ---------- */
 
 .goal {
-  padding: 2.25rem 2rem;
+  padding: 2.25rem var(--side);
   background: var(--wash);
 }
 
 .ideas > p {
-  margin: 2rem;
+  margin: 2rem var(--side);
 }
 
 .idea {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
   gap: 2rem clamp(2rem, 5vw, 4.5rem);
-  padding: 2.75rem 2rem;
+  padding: 2.75rem var(--side);
   border-top: 1px solid var(--rule);
 }
 
@@ -804,6 +840,418 @@
   padding: 0 0.5rem;
 }
 
+/* ---------- Prepare ---------- */
+
+.to-check,
+.out-of-date {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.9rem;
+  max-width: none;
+  padding: 0.9rem 2rem;
+  background: var(--soft-sun);
+}
+
+.out-of-date {
+  padding: 0.6rem 0.9rem;
+  font-size: 0.9375rem;
+}
+
+.prepare {
+  display: grid;
+  gap: 3rem;
+  padding: 2.25rem 2rem 3rem;
+}
+
+.prepare section {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.prepare section > *,
+.to-fix > * {
+  max-width: 100%;
+}
+
+.prepare section > h2 {
+  font-size: 1.375rem;
+}
+
+.prepare .prepare-intro {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 1rem 2rem;
+}
+
+.prepare-intro > div {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.prepare-intro h2 {
+  font-size: 1.375rem;
+}
+
+a.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.6rem;
+  padding: 0.45rem 1.05rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+}
+
+a.button:hover {
+  border-color: var(--green);
+  background: var(--wash);
+}
+
+.done {
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  background: var(--soft-green);
+}
+
+.steps {
+  width: 100%;
+  padding: 0;
+  list-style: none;
+}
+
+.steps li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.steps span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.to-fix {
+  display: grid;
+  justify-items: start;
+  gap: 0.8rem;
+  width: 100%;
+  padding: 1.4rem 0;
+  border-top: 1px solid var(--rule);
+}
+
+.to-fix h3 {
+  font-size: 1.0625rem;
+  overflow-wrap: anywhere;
+}
+
+.prepare select,
+.prepare input:not([type='checkbox']),
+.prepare textarea {
+  min-height: 2.6rem;
+  max-width: 100%;
+  padding: 0.45rem 0.7rem;
+}
+
+.choice {
+  display: flex;
+  align-items: start;
+  gap: 0.65rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.choice > span {
+  min-width: 0;
+}
+
+.choice input {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0.25rem 0 0;
+  accent-color: var(--green);
+}
+
+.choice small {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.groups {
+  display: grid;
+  gap: 1.1rem;
+  width: 100%;
+  padding: 0.4rem 0;
+  list-style: none;
+}
+
+.groups li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 22rem);
+  gap: 0.5rem 2rem;
+}
+
+.new-name {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.new-name span {
+  flex: none;
+}
+
+.new-name input {
+  flex: 1;
+  min-width: 0;
+}
+
+.value-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 0.5rem 1.5rem;
+  width: 100%;
+  max-height: 19rem;
+  padding: 1rem;
+  overflow: auto;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+.modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.modes button[aria-pressed='true'] {
+  border-color: var(--green);
+  background: var(--soft-green);
+  font-weight: 650;
+}
+
+.fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 1rem;
+}
+
+.limits,
+.own-formula {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  width: 100%;
+}
+
+.own-formula .field {
+  width: 100%;
+}
+
+.own-formula textarea {
+  width: 100%;
+  font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.field > span {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.align-end {
+  align-items: end;
+}
+
+.preview {
+  display: grid;
+  justify-items: start;
+  gap: 1.1rem;
+  width: 100%;
+  min-width: 0;
+  padding: 1.35rem;
+  border-radius: 8px;
+  background: var(--soft-sky);
+}
+
+.preview > * {
+  max-width: 100%;
+}
+
+.preview table {
+  width: auto;
+  background: var(--sheet);
+}
+
+.preview caption {
+  padding: 0.55rem 1rem;
+  background: var(--sheet);
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+/* ---------- SQL ---------- */
+
+/* The overview on one side and SQL on the other. SQL stays in view while the
+   overview scrolls, and scrolls by itself when a result is long. */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+}
+
+.overview {
+  container-type: inline-size;
+  border-right: 1px solid var(--rule-strong);
+}
+
+.to-sql {
+  display: none;
+}
+
+.sql-panel {
+  position: sticky;
+  top: 0;
+  display: grid;
+  align-content: start;
+  align-self: start;
+  gap: 1.25rem;
+  max-height: 100vh;
+  padding: 1.75rem 2rem 2.5rem;
+  overflow-y: auto;
+}
+
+.sql-panel section {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.sql-panel h2 {
+  font-size: 1.375rem;
+}
+
+.sql-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  max-height: 13rem;
+  overflow-y: auto;
+}
+
+.sql-columns button {
+  min-height: 2.1rem;
+  padding: 0.25rem 0.7rem;
+  font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  font-size: 0.875rem;
+}
+
+.sql-columns span {
+  margin-left: 0.35rem;
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 0.8125rem;
+}
+
+.sql-editor {
+  min-height: 10rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 8px;
+  background: var(--wash);
+}
+
+.sql-editor:focus-within {
+  outline: 2px solid var(--green);
+  outline-offset: 1px;
+}
+
+.sql-editor .cm-editor {
+  outline: none;
+  color: var(--ink);
+}
+
+.sql-editor .cm-scroller {
+  min-height: 10rem;
+  max-height: 26rem;
+  padding: 0.6rem 0;
+  overflow: auto;
+  font: 0.9375rem/1.65 ui-monospace, 'Cascadia Code', Consolas, monospace;
+}
+
+.sql-editor .cm-gutters {
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+}
+
+.sql-editor .cm-cursor {
+  border-left-color: var(--ink);
+}
+
+.sql-editor .cm-editor .cm-selectionBackground,
+.sql-editor .cm-editor.cm-focused .cm-scroller .cm-selectionLayer .cm-selectionBackground {
+  background: color-mix(in srgb, var(--green) 26%, transparent);
+}
+
+.sql-editor .cm-tooltip {
+  border: 1px solid var(--rule-strong);
+  background: var(--sheet);
+  color: var(--ink);
+}
+
+.sql-editor .cm-tooltip-autocomplete ul li[aria-selected] {
+  background: var(--green);
+  color: var(--on-green);
+}
+
+@media (hover: none) {
+  .sql-keys {
+    display: none;
+  }
+}
+
+.sql-error {
+  overflow-x: auto;
+  margin: 0;
+  font: 0.9rem/1.6 ui-monospace, 'Cascadia Code', Consolas, monospace;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 1100px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .overview {
+    border-right: 0;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+
+  .to-sql {
+    display: block;
+    margin: 1rem 2rem;
+  }
+
+  .sql-panel {
+    position: static;
+    max-height: none;
+  }
+}
+
 @media (max-width: 860px) {
   .hero,
   .example {
@@ -826,6 +1274,17 @@
 }
 
 @media (max-width: 760px) {
+  .prepare .prepare-intro,
+  .groups li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tabs {
+    overflow-x: auto;
+  }
+
+  .prepare,
+  .sql-panel,
   .ask-first,
   .panel,
   .turns article,
@@ -833,6 +1292,10 @@
   .idea,
   .data {
     padding: 1.5rem 1.15rem;
+  }
+
+  .to-sql {
+    margin-inline: 1.15rem;
   }
 
   .panels,
@@ -858,8 +1321,8 @@
   }
 
   .tabs button {
-    flex: 1;
-    padding-inline: 0.4rem;
+    flex: 1 0 auto;
+    padding-inline: 0.7rem;
     text-align: center;
   }
 

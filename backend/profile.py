@@ -4,7 +4,7 @@ import re
 
 from backend.config import TABLE_NAME
 from backend.ingest import quote
-from backend.query import clean_value, column_kind
+from backend.values import clean_value, column_kind
 
 ID_WORDS = {
     "id", "ids", "uuid", "guid", "code", "sku", "zip", "zipcode", "pin", "pincode",
@@ -103,6 +103,7 @@ def _profile(conn, column: dict, type_name: str, row_count: int) -> dict:
         "role": role,
         "aggregate": aggregate,
         "personal": is_personal(column),
+        "formula": column.get("formula"),
         "missing": row_count - filled,
         "distinct": distinct,
         "min": clean_value(low) if kind != "text" else None,
@@ -137,6 +138,9 @@ def describe_for_ai(dataset: dict) -> str:
 
         if column["label"].lower().replace(" ", "_") != column["name"]:
             line += f" (header: {column['label'][:60]})"
+
+        if column.get("formula"):
+            line += f", calculated as {column['formula'][:120]}"
 
         # Very wide files would not fit, so later columns get a shorter line
         if position < 60:

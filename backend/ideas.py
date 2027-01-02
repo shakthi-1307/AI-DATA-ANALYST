@@ -22,7 +22,7 @@ from backend.facts import could_be_chance, find_facts
 from backend.number_check import check_numbers, tidy_numbers
 from backend.overview import find_measures
 from backend.profile import describe_for_ai, readable
-from backend.query import QueryError, run_query, shorten
+from backend.query import QueryError, data_key, run_query, shorten
 
 
 class Analysis(BaseModel):
@@ -202,7 +202,7 @@ async def find_ideas(dataset: dict, goal: str = "") -> dict:
 
     for analysis in plan.analyses[:6]:
         try:
-            result = await run_in_threadpool(run_query, dataset["id"], analysis.sql, 30)
+            result = await run_in_threadpool(run_query, data_key(dataset), analysis.sql, 30)
         except QueryError:
             continue  # the other analyses can still give good ideas
 

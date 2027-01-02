@@ -1,16 +1,12 @@
 """Runs SQL on one uploaded file, with no way to change it or read other files."""
 
-import math
-from datetime import date, datetime, timedelta
-from decimal import Decimal
 from threading import Timer
 
 import duckdb
 
 from agent.sql_guard import validate_sql
 from backend.config import MAX_ROWS, QUERY_TIMEOUT, TABLE_NAME, UPLOAD_DIR
-
-MAX_CELL_LENGTH = 300
+from backend.values import READ_ONLY_CONFIG, clean_value, name_columns
 
 
 class QueryError(Exception):
@@ -19,6 +15,15 @@ class QueryError(Exception):
     def __init__(self, message: str, stage: str):
         super().__init__(message)
         self.stage = stage
+
+
+def data_key(dataset: dict) -> str:
+    """The name of the database file with the current data of a dataset.
+
+    The upload itself is <id>.duckdb. Cleaned data is in <id>.<version>.duckdb.
+    """
+    version = dataset.get("version")
+    return f"{dataset['id']}.{version}" if version else dataset["id"]
 
 
 def open_dataset(dataset_id: str):
@@ -30,33 +35,8 @@ def open_dataset(dataset_id: str):
     return duckdb.connect(
         str(db_path),
         read_only=True,
-        config={
-            "enable_external_access": "false",
-            "memory_limit": "512MB",
-            "threads": "2",
-            "lock_configuration": "true",
-        },
+        config=READ_ONLY_CONFIG,
     )
-
-
-def clean_value(value):
-    """Turn a database value into something JSON can hold."""
-    if value is None or isinstance(value, (bool, int)):
-        return value
-    if isinstance(value, Decimal):
-        value = float(value)
-    if isinstance(value, float):
-        # JSON has no NaN or infinity
-        return value if math.isfinite(value) else None
-    if isinstance(value, datetime):
-        return value.isoformat(sep=" ", timespec="seconds")
-    if isinstance(value, date):
-        return value.isoformat()
-    if isinstance(value, timedelta):
-        return str(value)
-
-    text = str(value)
-    return text if len(text) <= MAX_CELL_LENGTH else text[:MAX_CELL_LENGTH] + "…"
 
 
 def shorten(value):
@@ -66,18 +46,6 @@ def shorten(value):
     if value.is_integer():
         return int(value)
     return round(value, 2) if abs(value) >= 1 else float(f"{value:.3g}")
-
-
-def column_kind(type_name: str) -> str:
-    type_name = type_name.upper()
-
-    if type_name.startswith(("DATE", "TIMESTAMP")):
-        return "date"
-    if type_name.startswith(("DECIMAL", "DOUBLE", "FLOAT", "REAL")):
-        return "number"
-    if type_name.endswith("INT") or type_name in {"INTEGER", "BIGNUM"}:
-        return "number"
-    return "text"
 
 
 def run_query(dataset_id: str, sql: str, max_rows: int = MAX_ROWS) -> dict:
@@ -108,16 +76,7 @@ def run_query(dataset_id: str, sql: str, max_rows: int = MAX_ROWS) -> dict:
         finally:
             timer.cancel()
 
-    columns, used = [], set()
-
-    for item in described:
-        name, number = item[0], 2
-        while name in used:  # two result columns can share a name
-            name = f"{item[0]}_{number}"
-            number += 1
-        used.add(name)
-        columns.append({"name": name, "kind": column_kind(str(item[1]))})
-
+    columns = name_columns(described)
     names = [column["name"] for column in columns]
 
     return {

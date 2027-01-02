@@ -91,7 +91,7 @@ export default function App() {
 
   return (
     <>
-      <header className="top">
+      <header className={shown ? 'top top-wide' : 'top'}>
         <a
           href="#/"
           onClick={(event) => {
@@ -114,6 +114,7 @@ export default function App() {
           onTab={(next) => goTo(shown.id, next)}
           onClose={close}
           onChangeSheet={changeSheet}
+          onChangeData={setDataset}
         />
       ) : id ? (
         <main className="workspace">

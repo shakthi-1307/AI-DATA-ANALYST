@@ -7,6 +7,7 @@ import { ResultChart, ResultTable, Working } from './ResultView'
 
 interface Props {
   turns: Turn[]
+  version: string
   busy: boolean
   aiReady: boolean
   questions: string[]
@@ -17,7 +18,7 @@ interface Props {
 }
 
 export default function Ask(props: Props) {
-  const { turns, busy, aiReady, questions, onAsk, onRetry, onStop, onClear } = props
+  const { turns, version, busy, aiReady, questions, onAsk, onRetry, onStop, onClear } = props
   const last = useRef<HTMLElement>(null)
 
   useEffect(() => {
@@ -46,6 +47,18 @@ export default function Ask(props: Props) {
           {turns.map((turn, index) => (
             <article key={turn.id} ref={index === turns.length - 1 ? last : undefined}>
               <h2>{turn.question}</h2>
+              {turn.answer && (turn.version ?? '') !== version && (
+                <p className="out-of-date">
+                  You changed the data after this answer.
+                  <button
+                    className="link"
+                    disabled={busy || !aiReady}
+                    onClick={() => onRetry(turn)}
+                  >
+                    Ask again
+                  </button>
+                </p>
+              )}
               {turn.answer ? (
                 <AnswerView answer={turn.answer} />
               ) : turn.error ? (

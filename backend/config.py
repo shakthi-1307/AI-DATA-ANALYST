@@ -40,6 +40,8 @@ QUERY_TIMEOUT = 10  # seconds
 QUESTIONS_PER_HOUR = _int("QUESTIONS_PER_HOUR", 60)
 IDEAS_PER_HOUR = _int("IDEAS_PER_HOUR", 10)
 UPLOADS_PER_HOUR = _int("UPLOADS_PER_HOUR", 30)
+CHANGES_PER_HOUR = _int("CHANGES_PER_HOUR", 300)
+QUERIES_PER_HOUR = _int("QUERIES_PER_HOUR", 300)
 # Limit for all visitors together, which protects your Groq account
 AI_REQUESTS_PER_DAY = _int("AI_REQUESTS_PER_DAY", 1000)
 

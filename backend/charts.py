@@ -47,8 +47,19 @@ def _find_units(sql: str, known: dict) -> dict:
     except sqlglot.errors.SqlglotError:
         return units
 
+    selects = list(tree.find_all(exp.Select))
+
+    # SELECT * keeps every column as it is, unless the query reuses the name
+    if any(item.is_star for select in selects for item in select.expressions):
+        made = {item.alias for select in selects for item in select.expressions if item.alias}
+        units = {
+            name: column["unit"]
+            for name, column in known.items()
+            if column["unit"] and name not in made
+        }
+
     # Look at inner queries first, so their units reach the outer query
-    for select in reversed(list(tree.find_all(exp.Select))):
+    for select in reversed(selects):
         for item in select.expressions:
             name = item.alias_or_name
 

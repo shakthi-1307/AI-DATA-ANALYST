@@ -1,5 +1,5 @@
 import { lazy, Suspense, useState } from 'react'
-import { formatCell } from '../format'
+import { formatCell, saveFile } from '../format'
 import type { Result } from '../types'
 import RankedBars from './RankedBars'
 
@@ -17,7 +17,16 @@ export function ResultChart({ result }: { result: Result }) {
   )
 }
 
-export function ResultTable({ result, limit = 10 }: { result: Result; limit?: number }) {
+export function ResultTable({
+  result,
+  limit = 10,
+  onDownload,
+}: {
+  result: Result
+  limit?: number
+  /** Replaces the download of only the rows on the page. */
+  onDownload?: () => void
+}) {
   const [all, setAll] = useState(false)
   const rows = all ? result.rows : result.rows.slice(0, limit)
 
@@ -55,8 +64,8 @@ export function ResultTable({ result, limit = 10 }: { result: Result; limit?: nu
             {all ? `Show the first ${limit}` : `Show all ${result.rows.length} rows`}
           </button>
         )}
-        <button className="link" onClick={() => downloadCsv(result)}>
-          Download table
+        <button className="link" onClick={onDownload ?? (() => downloadCsv(result))}>
+          {onDownload ? 'Download all rows (CSV)' : 'Download table'}
         </button>
       </div>
       {result.truncated && (
@@ -80,14 +89,8 @@ function downloadCsv(result: Result) {
     ...result.rows.map((row) => result.columns.map((column) => cell(row[column.name])).join(',')),
   ]
   // The first character tells Excel that the file is UTF-8
-  const url = URL.createObjectURL(
-    new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' }),
-  )
-  const link = document.createElement('a')
-  link.href = url
-  link.download = 'result.csv'
-  link.click()
-  setTimeout(() => URL.revokeObjectURL(url), 1000)
+  const content = ['\ufeff' + lines.join('\r\n')]
+  saveFile(new Blob(content, { type: 'text/csv;charset=utf-8' }), 'result.csv')
 }
 
 /** The part that lets a user check a number: the table and the query behind it. */

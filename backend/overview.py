@@ -11,7 +11,7 @@ from backend.config import TABLE_NAME
 from backend.ingest import quote
 from backend.number_check import group_digits
 from backend.profile import words_of
-from backend.query import run_query
+from backend.query import data_key, run_query
 
 # Better measures come first
 MEASURE_ORDER = [
@@ -42,6 +42,7 @@ def find_measures(columns: list[dict]) -> list[dict]:
             "aggregate": column["aggregate"],
             "unit": column["unit"],
             "formula": None,
+            "note": column.get("formula"),
         }
         for column in columns
         if column["role"] == "measure" and column["distinct"] > 1
@@ -134,11 +135,11 @@ def format_number(value, unit: str | None = None) -> str:
 class _Builder:
     def __init__(self, dataset: dict):
         self.dataset = dataset
-        self.id = dataset["id"]
+        self.key = data_key(dataset)
         self.charts = []
 
     def query(self, sql: str) -> dict:
-        return run_query(self.id, sql)
+        return run_query(self.key, sql)
 
     def add(self, title, sql, chart, takeaway=None, note=None, result=None, unit=None):
         result = result or self.query(sql)
@@ -217,7 +218,7 @@ def _build_kpis(builder, measures, groups, columns) -> list[dict]:
                     "label": title,
                     "value": value,
                     "unit": measure["unit"],
-                    "note": measure["formula"],
+                    "note": measure["formula"] or measure.get("note"),
                     "sql": sql,
                 },
             )

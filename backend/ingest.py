@@ -470,16 +470,20 @@ def _detect_date(conn, column: str, label: str, filled: int):
     return f"CAST({parsed} AS {'DATE' if only_dates else 'TIMESTAMP'})", notes
 
 
-def build_table(conn, raw: RawTable, csv_path: Path) -> tuple[list[dict], list[str]]:
-    """Create the typed table in DuckDB. Returns its columns and the notes."""
-    reserved = {
+def reserved_words(conn) -> set[str]:
+    """Words such as "order" that cannot be a column name without quotes."""
+    return {
         row[0]
         for row in conn.execute(
             "SELECT keyword_name FROM duckdb_keywords() "
             "WHERE keyword_category IN ('reserved', 'column_name')"
         ).fetchall()
     }
-    columns = make_columns(raw.header, reserved)
+
+
+def build_table(conn, raw: RawTable, csv_path: Path) -> tuple[list[dict], list[str]]:
+    """Create the typed table in DuckDB. Returns its columns and the notes."""
+    columns = make_columns(raw.header, reserved_words(conn))
     notes = list(raw.notes)
 
     with csv_path.open("w", encoding="utf-8", newline="") as file:
